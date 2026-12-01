@@ -1,0 +1,20 @@
+{
+  "createdAt": "2026-12-01T08:35:28.135Z",
+  "inversions": [
+    {
+      "previousIndex": 3167,
+      "index": 3168,
+      "delta": -0.3334839344024658
+    }
+  ],
+  "source": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\main-demo-actual-gameplay.mp4",
+  "output": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\main-demo-actual-gameplay-chronological.mp4",
+  "sourceFrames": 6206,
+  "outputFrames": 6206,
+  "allFramesPreserved": true,
+  "framePixelsModified": false,
+  "audioReplaced": false,
+  "method": "Stable ascending sort by original Chrome capture timestamps; retain original image files and original game audio. No gameplay acceleration, fixture, visual replacement, or hidden removal of pauses.",
+  "originalNegativeGapClampExtraSeconds": 0.3344839344024658,
+  "duration": 185.21631121635437
+}

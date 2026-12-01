@@ -58,7 +58,7 @@ powershell -ExecutionPolicy Bypass -File scripts/start-local.ps1 -Build
 
 脚本已核对：要求Node22.12+、构建dist/index.html、读取上述私有配置，默认监听127.0.0.1:8787。浏览器打开http://127.0.0.1:8787 ，在实际NPC界面确认“真实模型对话 / qwen3-npc”，分别检查记忆、关系、规则拒绝与获准行动。源码ZIP无权重时，单独执行npm不会自动下载或启动模型。
 
-1.5B失败响应保留为历史记录，不作为当前4B通过的反证或质量替代。当前通过的是特定测试情境，长期对话、任意输入、最终包复验和公网部署仍需分别验证。
+1.5B失败响应保留为历史记录，不作为当前4B通过的反证或质量替代。当前通过的是特定测试情境，长期对话、任意输入、用户接受和真实模型云端部署仍需分别验证。Pages静态试玩已发布，但不提供云端真实模型。
 
 
 
@@ -66,3 +66,10 @@ powershell -ExecutionPolicy Bypass -File scripts/start-local.ps1 -Build
 
 自然完整功能链路已通过：work/natural-npc-v14/report.json记录正常时钟、真实CDP键盘与三角色qwen3-npc对话，无fixture、手动advance、HP/权限/结果写入。档案线索与ZERO承诺生效；实际取得1权（tick652）后，模型提议accept_review，经规则校验写入world=true；最终3权、Boss0、HP88、27次Q更新，tick5523约92.0游戏秒实际走到出口z=-12.04786，进入公开复核结局，无浏览器异常。墙时116.409秒，含聊天及一次环境stall暂停，tick1792实际点击继续；这是可见计划自动操作，不能称为真人试玩、无人值守连续无顿。该证据对应v13b表现的功能链路，不替代v14商业动作复审或最终冻结包。
 
+
+
+## 16:43最终流程与下载边界
+
+源码main现已公开：https://github.com/libra-sys/betray-the-algorithm 。Pages https://libra-sys.github.io/betray-the-algorithm/ 仅静态离线NPC，不能替代本页两个本地服务。最终take03通过7次真实model回复、档案/承诺/1权后复核、三权与真实离场，HP48、31次Q更新；实际记录见`design/evidence-v12/FINAL_REAL_MODEL_PLAYTHROUGH.json`。该自动操作证据与旧v13b结果分别保留，不代表任意输入、人工听感或用户接受。
+
+下载权重与llama.cpp仍按上方来源、SHA256和各自许可核对；权重/推理程序不随源码ZIP或静态站分发。计划HTML/源码ZIP/MP4尚未正式复制打包，不能把计划文件名当现成下载链接。魔搭空间URL待用户提供。

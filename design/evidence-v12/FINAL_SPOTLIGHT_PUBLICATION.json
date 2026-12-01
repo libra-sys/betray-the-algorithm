@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "task": "匿名只读核验已发布的魔搭 Spotlight 手记",
+  "checked_at_local": "2026-12-01",
+  "target": {
+    "url": "https://www.modelscope.cn/posts/439634",
+    "title_expected": "《背叛算法》：让玩家用下一步，推翻算法对过去的判断"
+  },
+  "method": {
+    "browser": "Playwright",
+    "session": "新建匿名浏览器上下文，未复用登录态",
+    "interaction": "只读页面内容与资源；未点赞、评论或发送消息"
+  },
+  "result": {
+    "anonymous_http_status": 200,
+    "final_url": "https://www.modelscope.cn/posts/439634",
+    "page_title": "《背叛算法》：让玩家用下一步，推翻算法对过去的判断 · 课程/文章",
+    "author": "libra",
+    "updated_date": "2026-12-01",
+    "accessible_without_login": true,
+    "moderation_or_block_notice_found": false,
+    "status_terms_checked": [
+      "审核中",
+      "待审核",
+      "不可访问",
+      "下架"
+    ],
+    "key_content_visible": [
+      "本地频率预测和表格 Q-learning",
+      "锁定后不读取未来输入",
+      "三角色本机 Qwen3-4B 及规则执行边界",
+      "207 项检查和 Linux CI",
+      "实机完成情况"
+    ],
+    "links": {
+      "studio": "https://modelscope.cn/studios/libra4869/betray-the-algorithm",
+      "github": "https://github.com/libra-sys/betray-the-algorithm",
+      "static_playtest_present": true
+    },
+    "images": [
+      {
+        "url": "https://resources.modelscope.cn/race/image/a51e20ec-6b5d-41c1-a8d5-46bd37518498.png",
+        "http_status": 200,
+        "content_type": "image/webp",
+        "displayed_dimensions": "1366x768",
+        "screenshot": "outputs/modelscope-spotlight-public-439634-image-1-1366x768.png",
+        "description": "游戏菜单画面"
+      },
+      {
+        "url": "https://resources.modelscope.cn/race/image/e9ecbfcb-cb8a-4d2f-8468-54845b4e6c23.png",
+        "http_status": 200,
+        "content_type": "image/webp",
+        "displayed_dimensions": "1920x1080",
+        "screenshot": "outputs/modelscope-spotlight-public-439634-image-2-1366x768.png",
+        "description": "实际战斗画面"
+      }
+    ],
+    "initial_overlay": {
+      "appeared": true,
+      "auto_closed": true,
+      "text": [
+        "注册/登录，即享 200 魔粒值～",
+        "绑阿里云账号，每日再加 50 魔粒！",
+        "参与社区互动，赢每日礼包 🎁",
+        "3s... 自动关闭"
+      ],
+      "assessment": "短暂注册推广浮层，不影响之后的匿名阅读，不属于审核或访问限制",
+      "screenshot": "outputs/modelscope-spotlight-public-439634-1366x768.png"
+    },
+    "platform_level_noise": [
+      "Studio 页面触发匿名登录信息 401；不妨碍文章页面正文和两张配图公开读取",
+      "页面有平台 jQuery Permissions Policy 控制台警告"
+    ]
+  },
+  "evidence_files": [
+    {
+      "path": "outputs/modelscope-spotlight-public-439634-1366x768-after-wait.png",
+      "dimensions": "1366x768",
+      "bytes": 217953,
+      "role": "文章顶部和正文视口主要证据"
+    },
+    {
+      "path": "outputs/modelscope-spotlight-public-439634-1366x768.png",
+      "dimensions": "1366x768",
+      "bytes": 260159,
+      "role": "首次加载时注册浮层画面"
+    },
+    {
+      "path": "outputs/modelscope-spotlight-public-439634-anonymous-initial.png",
+      "dimensions": "1366x768",
+      "bytes": 5843,
+      "role": "仅记录加载早期状态；正文尚未加载，不作为通过证据"
+    },
+    {
+      "path": "outputs/modelscope-spotlight-public-439634-image-1-1366x768.png",
+      "dimensions": "1366x768",
+      "bytes": 700234,
+      "role": "第一张文章配图的可见画面"
+    },
+    {
+      "path": "outputs/modelscope-spotlight-public-439634-image-2-1366x768.png",
+      "dimensions": "1366x768",
+      "bytes": 743459,
+      "role": "第二张文章配图的可见画面"
+    }
+  ],
+  "conclusion": "文章在匿名浏览器中可访问，标题、关键内容、Space/GitHub 链接及两张配图均可核验；未发现审核或访问限制提示。"
+}

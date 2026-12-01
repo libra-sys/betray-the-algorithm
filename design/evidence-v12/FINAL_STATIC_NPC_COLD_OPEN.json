@@ -1,0 +1,275 @@
+{
+  "boundary": "Fresh production standalone file, actual public mouse/key events; no development hook, fixtures, manual advance or state writes.",
+  "requests": [],
+  "releaseBranding": "\"ZERO // 第零号裁决庭     V1.2  ·  DEMO\"",
+  "attack": {
+    "before": "先知裁决护盾 4200 / 4200",
+    "after": "先知裁决护盾 4168 / 4200"
+  },
+  "guide": {
+    "paused": "true",
+    "frozen": true
+  },
+  "fileNpc": "离线规则对话",
+  "layouts": [
+    {
+      "width": 1366,
+      "scroll": 1366,
+      "controls": [
+        {
+          "action": "attack",
+          "width": 66.453369140625,
+          "height": 66,
+          "hit": true
+        },
+        {
+          "action": "heavy",
+          "width": 66.453369140625,
+          "height": 66,
+          "hit": true
+        },
+        {
+          "action": "dodge",
+          "width": 47.54345703125,
+          "height": 35,
+          "hit": true
+        },
+        {
+          "action": "parry",
+          "width": 47.54345703125,
+          "height": 35,
+          "hit": true
+        },
+        {
+          "action": "guard",
+          "width": 47.54345703125,
+          "height": 35,
+          "hit": true
+        },
+        {
+          "action": "skill",
+          "width": 56.86962890625,
+          "height": 56,
+          "hit": true
+        },
+        {
+          "action": "frost",
+          "width": 56.86962890625,
+          "height": 56,
+          "hit": true
+        },
+        {
+          "action": "thermal",
+          "width": 56.86962890625,
+          "height": 56,
+          "hit": true
+        },
+        {
+          "action": "ultimate",
+          "width": 79.35400390625,
+          "height": 78,
+          "hit": true
+        },
+        {
+          "action": "feint",
+          "width": 47.54345703125,
+          "height": 35,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "controls": [
+        {
+          "action": "attack",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "heavy",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "dodge",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "parry",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "guard",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "skill",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "frost",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "thermal",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "ultimate",
+          "width": 40,
+          "height": 84,
+          "hit": true
+        },
+        {
+          "action": "feint",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "scroll": 844,
+      "controls": [
+        {
+          "action": "attack",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "heavy",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "dodge",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "parry",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "guard",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "skill",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "frost",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "thermal",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        },
+        {
+          "action": "ultimate",
+          "width": 40,
+          "height": 84,
+          "hit": true
+        },
+        {
+          "action": "feint",
+          "width": 40,
+          "height": 40,
+          "hit": true
+        }
+      ]
+    }
+  ],
+  "audioSamples": {
+    "decoded": [
+      {
+        "index": 0,
+        "duration": 0.16475,
+        "channels": 2
+      },
+      {
+        "index": 1,
+        "duration": 0.26885416666666667,
+        "channels": 2
+      },
+      {
+        "index": 2,
+        "duration": 0.6348958333333333,
+        "channels": 1
+      },
+      {
+        "index": 3,
+        "duration": 0.48864583333333333,
+        "channels": 2
+      },
+      {
+        "index": 4,
+        "duration": 0.34975,
+        "channels": 2
+      },
+      {
+        "index": 5,
+        "duration": 0.6490208333333334,
+        "channels": 2
+      },
+      {
+        "index": 6,
+        "duration": 0.954,
+        "channels": 1
+      },
+      {
+        "index": 7,
+        "duration": 0.7774583333333334,
+        "channels": 1
+      },
+      {
+        "index": 8,
+        "duration": 0.6092708333333333,
+        "channels": 2
+      }
+    ],
+    "played": [
+      4,
+      1,
+      8,
+      5,
+      4,
+      1,
+      8,
+      5
+    ]
+  },
+  "errors": [],
+  "passed": true
+}

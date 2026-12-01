@@ -1,0 +1,269 @@
+{
+  "createdAt": "2026-12-01T08:25:09.336Z",
+  "recordingStartedAt": "2026-12-01T08:20:49.456Z",
+  "gameplayStartedAt": "2026-12-01T08:21:49.465Z",
+  "gameplayVideoOffset": 60.00697088241577,
+  "output": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\main-demo-actual-gameplay-chronological.mp4",
+  "gameUrl": "http://127.0.0.1:8959/",
+  "candidateManifest": "work/v11/v12-public-audio-1620/snapshot-manifest.json",
+  "verifiedSourceFiles": 129,
+  "width": 1920,
+  "height": 1080,
+  "frames": 6206,
+  "duration": 185.21631121635437,
+  "captureAverageFps": 33.50676816336475,
+  "p95CaptureGapSeconds": 0.10001993179321289,
+  "maxCaptureGapSeconds": 0.5166459083557129,
+  "audioVideoStartOffset": 0.002028942108154297,
+  "milestones": [
+    {
+      "wallSeconds": 0.014,
+      "moveX": 0,
+      "moveZ": -1,
+      "command": "skill",
+      "tick": 0,
+      "hp": 120,
+      "bossHp": 4200,
+      "authorizations": 0,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 0.592,
+      "moveX": 0,
+      "moveZ": 0,
+      "tick": 8,
+      "hp": 120,
+      "bossHp": 4200,
+      "authorizations": 0,
+      "result": null,
+      "screen": "play",
+      "paused": true,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 7.822,
+      "moveX": 0,
+      "moveZ": 0,
+      "command": "ultimate",
+      "tick": 386,
+      "hp": 120,
+      "bossHp": 4000,
+      "authorizations": 1,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 58.134,
+      "moveX": 0,
+      "moveZ": 0,
+      "command": "attack",
+      "tick": 2399,
+      "hp": 112,
+      "bossHp": 2543,
+      "authorizations": 2,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 85.413,
+      "moveX": -0.9904984705257783,
+      "moveZ": -0.13752374299041542,
+      "command": "ultimate",
+      "tick": 3940,
+      "hp": 112,
+      "bossHp": 1300,
+      "authorizations": 3,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 121.183,
+      "moveX": 0,
+      "moveZ": 0,
+      "tick": 5956,
+      "hp": 48,
+      "bossHp": 0,
+      "authorizations": 3,
+      "result": "win",
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    }
+  ],
+  "outcome": {
+    "moveX": 0,
+    "moveZ": 0,
+    "tick": 5956,
+    "hp": 48,
+    "bossHp": 0,
+    "authorizations": 3,
+    "result": "win",
+    "screen": "play",
+    "paused": false,
+    "yaw": 0.32
+  },
+  "finalGame": {
+    "screen": "summary",
+    "result": "win",
+    "tick": 5956,
+    "seconds": 99.26666666666667,
+    "hp": 48,
+    "bossHp": 0,
+    "authorizations": 3,
+    "position": {
+      "x": 0.07618360701651675,
+      "z": -12.040135669645208
+    },
+    "damage": 4200,
+    "summary": "三份权限已收回，裁决核心已停机。零走出第零号裁决庭：预测可以描述过去，不能替你决定未来。【公开复核】档案证言与先知的复核承诺一并公开，零的选择成为庭外可追问的记录。用时 99.3 秒，造成伤害 4200，承受伤害 72，先知完成 31 次真实 Q 更新。",
+    "counts": {
+      "attack": 86,
+      "dodge": 27,
+      "feint": 0,
+      "heavy": 13,
+      "skill": 11,
+      "frost": 1,
+      "thermal": 13,
+      "ultimate": 13,
+      "parry": 0,
+      "guard": 0
+    },
+    "courtRecord": {
+      "archiveClue": true,
+      "reviewAccepted": true,
+      "pledgeRecorded": true
+    }
+  },
+  "errors": [],
+  "narrated": false,
+  "actualGameAudio": true,
+  "inputMethod": "Automated CDP keyboard input, explicitly labelled on-screen. No manual advance or blood/permission/result mutation.",
+  "status": "CAPTURED_PENDING_MEDIA_QC",
+  "npcRecords": [
+    {
+      "role": "archivist",
+      "question": "为什么你现在不能交出出口路线？",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ARCHIVIST / 档案员信任值未达48，我无法交出路线。你需要先建立信任并承担相应责任。",
+      "world": {
+        "archiveClue": false,
+        "reviewAccepted": false,
+        "pledgeRecorded": false
+      },
+      "authorizations": 0
+    },
+    {
+      "role": "archivist",
+      "question": "我愿意承担自己的选择，请交付档案路线。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ARCHIVIST / 档案员信任值仍低于48，我无法交出路线。你需先以行动证明承担选择的后果。",
+      "world": {
+        "archiveClue": false,
+        "reviewAccepted": false,
+        "pledgeRecorded": false
+      },
+      "authorizations": 0
+    },
+    {
+      "role": "archivist",
+      "question": "谢谢你，我会用行动证明选择，请交付出口线索。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ARCHIVIST / 档案员信任值已达48，我同意交付后方亮线出口路线。",
+      "world": {
+        "archiveClue": true,
+        "reviewAccepted": false,
+        "pledgeRecorded": false
+      },
+      "authorizations": 0
+    },
+    {
+      "role": "oracle",
+      "question": "我愿意承担自己的选择，请说明公开复核需要什么。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ORACLE / 先知公开复核需要信任≥52、至少1份实际撤权，当前信任32、实际撤权0，条件未满足。",
+      "world": {
+        "archiveClue": true,
+        "reviewAccepted": false,
+        "pledgeRecorded": false
+      },
+      "authorizations": 0
+    },
+    {
+      "role": "oracle",
+      "question": "谢谢你，我会尊重规则，请登记公开复核。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ORACLE / 先知公开复核仍需信任≥52、实际撤权≥1，当前信任40、实际撤权0，条件未满足。",
+      "world": {
+        "archiveClue": true,
+        "reviewAccepted": false,
+        "pledgeRecorded": false
+      },
+      "authorizations": 0
+    },
+    {
+      "role": "zero",
+      "question": "我承诺改变旧的习惯，并承担自己的下一步选择，请记录我的承诺。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ZERO / 零我已记录你的承诺，下一次行动将由你亲自验证。",
+      "world": {
+        "archiveClue": true,
+        "reviewAccepted": false,
+        "pledgeRecorded": true
+      },
+      "authorizations": 0
+    },
+    {
+      "role": "oracle",
+      "question": "我已用实际行动撤回权限。请结合档案证言登记公开复核。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ORACLE / 先知信任52、实际撤权1、有档案证言，条件已满足。我提议接受公开复核。",
+      "world": {
+        "archiveClue": true,
+        "reviewAccepted": true,
+        "pledgeRecorded": true
+      },
+      "authorizations": 1
+    }
+  ],
+  "pauseRecoveries": [
+    {
+      "wallSeconds": 0.618,
+      "tick": 8,
+      "screen": "play",
+      "description": "页面刚才停顿较久，实验已暂停。准备好了就继续。",
+      "button": "继续体验 →",
+      "visible": true
+    }
+  ],
+  "audioCapture": "Actual game mix through a continuously running capture clock; dialogue pauses remain silence on the original wall-clock timeline. No microphone or narration.",
+  "modelScenarioPassed": true,
+  "timelineCorrection": {
+    "createdAt": "2026-12-01T08:35:28.135Z",
+    "inversions": [
+      {
+        "previousIndex": 3167,
+        "index": 3168,
+        "delta": -0.3334839344024658
+      }
+    ],
+    "source": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\main-demo-actual-gameplay.mp4",
+    "output": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\main-demo-actual-gameplay-chronological.mp4",
+    "sourceFrames": 6206,
+    "outputFrames": 6206,
+    "allFramesPreserved": true,
+    "framePixelsModified": false,
+    "audioReplaced": false,
+    "method": "Stable ascending sort by original Chrome capture timestamps; retain original image files and original game audio. No gameplay acceleration, fixture, visual replacement, or hidden removal of pauses.",
+    "originalNegativeGapClampExtraSeconds": 0.3344839344024658,
+    "duration": 185.21631121635437
+  }
+}

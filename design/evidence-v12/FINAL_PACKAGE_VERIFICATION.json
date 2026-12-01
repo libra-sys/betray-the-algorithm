@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-01T09:30:45.7638992Z",
+  "zip": "G:\\ai创造者优秀\\outputs\\背叛算法-源码与网页-v1.2.0.zip",
+  "zipSha256": "4FE59DD14CB71BBD9A7FC29C7B90ACBED00955B56F9F3AC370564E8C99EEB88C",
+  "entries": 1051,
+  "privateEnvironmentFiles": 0,
+  "publicEnvironmentExamples": 1,
+  "forbiddenEntries": 0,
+  "unpackedProject": "J:\\app-data\\betray-release-verify-20261201-v120\\betray-the-algorithm",
+  "version": "1.2.0",
+  "htmlSha256": "FBE8B7E33AE2125598B74F2E381E2F6A24EE25F840DFC867B74627DECA6B7FB2",
+  "extractedHtmlMatches": true,
+  "rebuild": {
+    "status": "PASS",
+    "freshNodeModules": true,
+    "linkedExistingDependencies": false,
+    "npmCiExitCode": 0,
+    "buildExitCode": 0,
+    "htmlSha256": "fbe8b7e33ae2125598b74f2e381e2f6a24ee25f840dfc867b74627deca6b7fb2",
+    "matchesFinalHtml": true,
+    "installLog": "work/v12/final-rebuild-npm-ci.log",
+    "buildLog": "work/v12/final-rebuild-build.log"
+  },
+  "artifacts": [
+    {
+      "path": "G:\\ai创造者优秀\\outputs\\背叛算法-完整主线-v1.2.0.html",
+      "sha256": "fbe8b7e33ae2125598b74f2e381e2f6a24ee25f840dfc867b74627deca6b7fb2",
+      "bytes": 26018761
+    },
+    {
+      "path": "G:\\ai创造者优秀\\outputs\\背叛算法-源码与网页-v1.2.0.zip",
+      "sha256": "4fe59dd14cb71bbd9a7fc29c7b90acbed00955b56f9f3ac370564e8c99eeb88c",
+      "bytes": 436364742
+    },
+    {
+      "path": "G:\\ai创造者优秀\\outputs\\背叛算法-实机演示-v1.2.0.mp4",
+      "sha256": "e251562a0df0a662ea339ca1b196d995ce683d63b8f98fcdb42332e8a0999828",
+      "bytes": 147510427
+    }
+  ],
+  "audioSamples": 9,
+  "audioLicenseIncluded": true,
+  "publicAudioLicenseIncluded": true,
+  "githubWorkflowIncluded": true,
+  "runtimeCommit": "36ecfb2",
+  "packageDocumentationTiming": "Documents captured immediately before actual HTML/ZIP packaging; this external record confirms subsequent packaging and rebuild completion without repackaging.",
+  "secretBoundary": "Private environment files never read; archive paths exclude all private .env files and work; no credential values printed or included in this report.",
+  "mediaBoundary": "Final independent review READY only in its measured scope; strict adequateActualCaptureRate and technicalPassed remain false, P2 and visible opening pause retained; subjective listening and user acceptance not claimed.",
+  "submissionBoundary": "ModelScope static Running and canonical iframe checks completed; no cloud 4B service. Spotlight publication and formal submission are outside this package verification and not claimed complete.",
+  "completedAt": "2026-12-01T09:32:21.6084101Z"
+}

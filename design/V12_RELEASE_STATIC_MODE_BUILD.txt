@@ -1,0 +1,19 @@
+
+> betray-the-algorithm@1.2.0 build
+> tsc --noEmit && vite build && node scripts/standalone.mjs
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 42 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                      1.61 kB │ gzip:      1.05 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+dist/assets/index-DOheQR0N.css   3,100.40 kB │ gzip:  2,216.84 kB
+dist/assets/index-U2ZrB3cb.js   22,915.75 kB │ gzip: 12,253.34 kB
+✓ built in 3.46s
+Standalone HTML ready (25409 KB).

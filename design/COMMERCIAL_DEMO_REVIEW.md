@@ -1,6 +1,6 @@
 # 商业Demo专项独立锐评
 
-> **当前交付状态（2026-12-01 16:21）：局部演出READY，整体验收未完成。** 截至2026-12-01 16:21（北京时间）：最新全量程序检查207/207通过（`design/V12_FINAL_PUBLIC_AUDIO_TESTS.txt`，exit0），最新build通过（`design/V12_FINAL_PUBLIC_AUDIO_BUILD.txt`）。Kenney Impact Sounds/Sci-Fi Sounds九条CC0音效已真实接入。最终单HTML冷开passed，无HTTP请求、无浏览器异常，九条OGG真实解码且实际攻击播放sample；1366/390/844三尺寸十控件均可命中，见`design/evidence-v12/FINAL_PUBLIC_AUDIO_COLD_OPEN.json`。五场景音乐、三连与duck已实现，主观听感接受仍未完成。V16七基础整合演出限定范围READY，Echo按独审具体覆盖范围记录，不将标题扩大为整体通过。当前冻结为`work/v11/v12-public-audio-1620`（stable=true，129文件）；take03正在录制，尚无正式新视频通过结论。take02游戏真实win，但工具整串录音导出超时，不能作为正式交付视频；4MiB分块原始/导出SHA一致诊断已通过，见`design/AUDIO_FINALIZE_DIAGNOSTIC.md`，该合成诊断不是通关或正式录音证据。GitHub仓库已创建但空仓无commit，尚未开源；Pages工作流/脚本已准备但未部署，魔搭亦未部署，尚未正式投稿。最终用户接受仍独立保留。审核依据见 `V16_INTEGRATED_PRESENTATION_REVIEW.md`；其冻结为v16-family-candidate-1523，不能直接代替新16:20公共音效/UI冻结的完整复验。交付待办见根目录 `FINAL_DELIVERY_CHECKLIST.md`。以下历史报告原文保留，其READY/NOT_READY只适用于当时版本及范围。
+> **最终独立范围结论（2026-12-01）：桌面Demo功能/视觉演出与chronological正式演示片交付候选READY；用户最终接受未完成。** 依据`V12_FINAL_INDEPENDENT_REVIEW.md`：录像冻结为`v12-public-audio-1620`；最终发行HTML已窄范围补验，26018761字节，SHA256 `fbe8b7e33ae2125598b74f2e381e2f6a24ee25f840dfc867b74627deca6b7fb2`。仅发行标签DEMO、统一行尾、静态入口NPC明确offline及相关说明改动，既有READY承接；take03不是新字节录像。新生产冷检`FINAL_STATIC_NPC_COLD_OPEN.json`主审核passed，独审实核哈希/差异并看菜单图，不冒称独立重新冷开通过。take03真实模型对话、三权/Boss0/实际出口z=-12.0401及summary已成片；采用全部6206原始帧按原时间戳排序的`main-demo-actual-gameplay-chronological.mp4`，原片/原报告保留。strict `adequateActualCaptureRate=false`仍保留（p95 .1000199318s，max .516646s且一次真实暂停恢复），不称媒体检查全绿或全程无顿；直接序列复审未见主要可见P1。九条CC0音效实际解码/播放与生产冷检由主审核passed证据支持，本独审额外冷开超时记NOT_VERIFIED，不伪称独立复验通过。主观听感/主观音画同步、真人持续手感、手机硬件性能及用户最终接受仍保留。肩领P2和Echo三类自然完整/两类受控完整边界不扩大。程序207测试与build通过不代替上述质量判断。外部发布、部署或投稿状态仍以FINAL_DELIVERY_CHECKLIST及实际记录为准。以下历史报告只适用于各自当时范围，旧v1.1被拒收的READY不恢复用户接受。
 
 ## 历史 v1.1 独立结论：READY（已被用户拒收撤回当前接受）
 
@@ -126,4 +126,6 @@
 - 外部天色与远处轮廓仍较简化，可作为数字裁决庭的风格处理；仅凭它没有复杂城市不追加P1。重点是离场时玩家能看懂走向一个打开的空间，而不是走到亮色墙面。
 
 整体继续 **NOT_READY**；此处只更新两项返工的进展，不提前认可尚未冻结的UI、失败反馈与最终生产包。
+
+
 

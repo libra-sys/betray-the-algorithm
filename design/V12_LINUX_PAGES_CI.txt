@@ -1,0 +1,1579 @@
+deploy	Set up job	﻿2026-12-01T08:39:21.6403314Z Current runner version: '2.338.2'
+deploy	Set up job	2026-12-01T08:39:21.6442108Z ##[group]Runner Image Provisioner
+deploy	Set up job	2026-12-01T08:39:21.6443156Z Hosted Compute Agent
+deploy	Set up job	2026-12-01T08:39:21.6443783Z Version: 20261111.635
+deploy	Set up job	2026-12-01T08:39:21.6444624Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+deploy	Set up job	2026-12-01T08:39:21.6445703Z Build Date: 2026-11-11T01:49:01Z
+deploy	Set up job	2026-12-01T08:39:21.6446456Z Worker ID: {e883bae0-6f16-464f-a6cb-3582a988084d}
+deploy	Set up job	2026-12-01T08:39:21.6447321Z Region: northcentralus
+deploy	Set up job	2026-12-01T08:39:21.6447934Z Cloud: Azure
+deploy	Set up job	2026-12-01T08:39:21.6448467Z ##[endgroup]
+deploy	Set up job	2026-12-01T08:39:21.6450121Z ##[group]Operating System
+deploy	Set up job	2026-12-01T08:39:21.6450786Z Ubuntu
+deploy	Set up job	2026-12-01T08:39:21.6451294Z 26.04.1
+deploy	Set up job	2026-12-01T08:39:21.6452005Z LTS
+deploy	Set up job	2026-12-01T08:39:21.6452529Z ##[endgroup]
+deploy	Set up job	2026-12-01T08:39:21.6453221Z ##[group]Runner Image
+deploy	Set up job	2026-12-01T08:39:21.6453836Z Image: ubuntu-26.04
+deploy	Set up job	2026-12-01T08:39:21.6454523Z Version: 20261122.9.1
+deploy	Set up job	2026-12-01T08:39:21.6456233Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+deploy	Set up job	2026-12-01T08:39:21.6458155Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+deploy	Set up job	2026-12-01T08:39:21.6459131Z ##[endgroup]
+deploy	Set up job	2026-12-01T08:39:21.6460361Z ##[group]GITHUB_TOKEN Permissions
+deploy	Set up job	2026-12-01T08:39:21.6462893Z Contents: read
+deploy	Set up job	2026-12-01T08:39:21.6463546Z Metadata: read
+deploy	Set up job	2026-12-01T08:39:21.6464261Z Pages: write
+deploy	Set up job	2026-12-01T08:39:21.6465188Z ##[endgroup]
+deploy	Set up job	2026-12-01T08:39:21.6467937Z Secret source: Actions
+deploy	Set up job	2026-12-01T08:39:21.6468942Z Cache mode: write
+deploy	Set up job	2026-12-01T08:39:21.6470054Z Prepare workflow directory
+deploy	Set up job	2026-12-01T08:39:21.6898230Z Prepare all required actions
+deploy	Set up job	2026-12-01T08:39:21.6974161Z Getting action download info
+deploy	Set up job	2026-12-01T08:39:22.0133011Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+deploy	Set up job	2026-12-01T08:39:22.1252759Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+deploy	Set up job	2026-12-01T08:39:22.2446975Z Download action repository 'actions/configure-pages@v5' (SHA:983d7736d9b0ae728b81ab479565c72886d7745b)
+deploy	Set up job	2026-12-01T08:39:22.5977639Z Download action repository 'actions/upload-pages-artifact@v3' (SHA:56afc609e74202658d3ffba0e8f6dda462b719fa)
+deploy	Set up job	2026-12-01T08:39:22.7533065Z Download action repository 'actions/deploy-pages@v4' (SHA:d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e)
+deploy	Set up job	2026-12-01T08:39:23.2339190Z Getting action download info
+deploy	Set up job	2026-12-01T08:39:23.4218795Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+deploy	Set up job	2026-12-01T08:39:23.5476396Z Complete job name: deploy
+deploy	Run actions/checkout@v4	﻿2026-12-01T08:39:23.6648308Z ##[group]Run actions/checkout@v4
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6649770Z with:
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6650757Z   repository: libra-sys/betray-the-algorithm
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6660403Z   token: ***
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6661274Z   ssh-strict: true
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6662134Z   ssh-user: git
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6663015Z   persist-credentials: true
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6663999Z   clean: true
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6665024Z   sparse-checkout-cone-mode: true
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6666140Z   fetch-depth: 1
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6666988Z   fetch-tags: false
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6667859Z   show-progress: true
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6668741Z   lfs: false
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6669545Z   submodules: false
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6670437Z   set-safe-directory: true
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6671440Z   allow-unsafe-pr-checkout: false
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.6672947Z ##[endgroup]
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9777010Z Syncing repository: libra-sys/betray-the-algorithm
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9781501Z ##[group]Getting Git version info
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9783394Z Working directory is '/home/runner/work/betray-the-algorithm/betray-the-algorithm'
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9787888Z [command]/usr/bin/git version
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9789531Z git version 2.56.1
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9815792Z ##[endgroup]
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9829258Z Temporarily overriding HOME='/home/runner/work/_temp/5fe4929c-5ac4-4751-9342-8c935b8c6792' before making global git config changes
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9834793Z Adding repository directory to the temporary git global config as a safe directory
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9839937Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/betray-the-algorithm/betray-the-algorithm
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9908622Z Deleting the contents of '/home/runner/work/betray-the-algorithm/betray-the-algorithm'
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9918520Z ##[group]Initializing the repository
+deploy	Run actions/checkout@v4	2026-12-01T08:39:23.9920544Z [command]/usr/bin/git init /home/runner/work/betray-the-algorithm/betray-the-algorithm
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0047070Z hint: Using 'master' as the name for the initial branch. This default branch name
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0050760Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0052868Z hint: to use in all of your new repositories, which will suppress this warning,
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0054791Z hint: call:
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0056158Z hint:
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0057423Z hint: 	git config --global init.defaultBranch <name>
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0059150Z hint:
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0060572Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0062884Z hint: 'development'. The just-created branch can be renamed via this command:
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0064847Z hint:
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0066376Z hint: 	git branch -m <name>
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0068034Z hint:
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0070149Z hint: Disable this message with "git config set advice.defaultBranchName false"
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0073583Z Initialized empty Git repository in /home/runner/work/betray-the-algorithm/betray-the-algorithm/.git/
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0083685Z [command]/usr/bin/git remote add origin https://github.com/libra-sys/betray-the-algorithm
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0156107Z ##[endgroup]
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0159753Z ##[group]Disabling automatic garbage collection
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0162641Z [command]/usr/bin/git config --local gc.auto 0
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0208684Z ##[endgroup]
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0212297Z ##[group]Setting up auth
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0223549Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0267996Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0801931Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.0849137Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.1144878Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.1183174Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.1483904Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.1527964Z ##[endgroup]
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.1529616Z ##[group]Fetching the repository
+deploy	Run actions/checkout@v4	2026-12-01T08:39:24.1538681Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +77ca53a1f3f7b859ce395845d01cb581a6434314:refs/remotes/origin/main
+deploy	Run actions/checkout@v4	2026-12-01T08:39:28.4724013Z From https://github.com/libra-sys/betray-the-algorithm
+deploy	Run actions/checkout@v4	2026-12-01T08:39:28.4725078Z  * [new ref]         77ca53a1f3f7b859ce395845d01cb581a6434314 -> origin/main
+deploy	Run actions/checkout@v4	2026-12-01T08:39:28.4734182Z ##[endgroup]
+deploy	Run actions/checkout@v4	2026-12-01T08:39:28.4735182Z ##[group]Determining the checkout info
+deploy	Run actions/checkout@v4	2026-12-01T08:39:28.4735737Z ##[endgroup]
+deploy	Run actions/checkout@v4	2026-12-01T08:39:28.4739495Z [command]/usr/bin/git sparse-checkout disable
+deploy	Run actions/checkout@v4	2026-12-01T08:39:28.4810395Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+deploy	Run actions/checkout@v4	2026-12-01T08:39:28.4847397Z ##[group]Checking out the ref
+deploy	Run actions/checkout@v4	2026-12-01T08:39:28.4853584Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5235890Z Updating files:  92% (934/1010)
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5319548Z Updating files:  93% (940/1010)
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5333062Z Updating files:  94% (950/1010)
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5342634Z Updating files:  95% (960/1010)
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5352096Z Updating files:  96% (970/1010)
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5359241Z Updating files:  97% (980/1010)
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5365978Z Updating files:  98% (990/1010)
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5371328Z Updating files:  99% (1000/1010)
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5371860Z Updating files: 100% (1010/1010)
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5372373Z Updating files: 100% (1010/1010), done.
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5397605Z Switched to a new branch 'main'
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5403076Z branch 'main' set up to track 'origin/main'.
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5495762Z ##[endgroup]
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5563212Z [command]/usr/bin/git log -1 --format=%H
+deploy	Run actions/checkout@v4	2026-12-01T08:39:29.5593436Z 77ca53a1f3f7b859ce395845d01cb581a6434314
+deploy	Run actions/setup-node@v4	﻿2026-12-01T08:39:29.5910680Z ##[group]Run actions/setup-node@v4
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:29.5911053Z with:
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:29.5911267Z   node-version: 22
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:29.5911483Z   cache: npm
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:29.5911712Z   always-auth: false
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:29.5911974Z   check-latest: false
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:29.5914811Z   token: ***
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:29.5915043Z ##[endgroup]
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:29.7896197Z (node:2506) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:29.7898152Z (Use `node --trace-deprecation ...` to show where the warning was created)
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:29.7908124Z Found in cache @ /opt/hostedtoolcache/node/22.23.5/x64
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:29.7909158Z ##[group]Environment details
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:33.1384226Z node: v22.23.5
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:33.1385280Z npm: 10.9.9
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:33.1389794Z yarn: 1.22.22
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:33.1390887Z ##[endgroup]
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:33.1407961Z [command]/opt/hostedtoolcache/node/22.23.5/x64/bin/npm config get cache
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:33.5141877Z /home/runner/.npm
+deploy	Run actions/setup-node@v4	2026-12-01T08:39:33.6561566Z npm cache is not found
+deploy	Run npm ci	﻿2026-12-01T08:39:33.6715470Z ##[group]Run npm ci
+deploy	Run npm ci	2026-12-01T08:39:33.6715848Z [36;1mnpm ci[0m
+deploy	Run npm ci	2026-12-01T08:39:33.6810157Z shell: /usr/bin/bash -e {0}
+deploy	Run npm ci	2026-12-01T08:39:33.6810474Z ##[endgroup]
+deploy	Run npm ci	2026-12-01T08:39:37.8775544Z 
+deploy	Run npm ci	2026-12-01T08:39:37.8783098Z added 25 packages, and audited 26 packages in 4s
+deploy	Run npm ci	2026-12-01T08:39:37.8783457Z 
+deploy	Run npm ci	2026-12-01T08:39:37.8783699Z 5 packages are looking for funding
+deploy	Run npm ci	2026-12-01T08:39:37.8784059Z   run `npm fund` for details
+deploy	Run npm ci	2026-12-01T08:39:37.8786140Z 
+deploy	Run npm ci	2026-12-01T08:39:37.8786403Z found 0 vulnerabilities
+deploy	Run npm test	﻿2026-12-01T08:39:37.9292747Z ##[group]Run npm test
+deploy	Run npm test	2026-12-01T08:39:37.9293052Z [36;1mnpm test[0m
+deploy	Run npm test	2026-12-01T08:39:37.9326427Z shell: /usr/bin/bash -e {0}
+deploy	Run npm test	2026-12-01T08:39:37.9326705Z ##[endgroup]
+deploy	Run npm test	2026-12-01T08:39:38.0559722Z 
+deploy	Run npm test	2026-12-01T08:39:38.0560734Z > betray-the-algorithm@1.2.0 test
+deploy	Run npm test	2026-12-01T08:39:38.0561558Z > tsx --test tests/*.test.ts tests/*.test.mjs
+deploy	Run npm test	2026-12-01T08:39:38.0561967Z 
+deploy	Run npm test	2026-12-01T08:39:38.2663731Z TAP version 13
+deploy	Run npm test	2026-12-01T08:39:38.9400280Z # {"campaignPolicy":"visible-evidence-and-switch","seed":1,"result":"win","seconds":90.65,"hp":80,"bossHp":0,"authorizations":3,"permissions":[{"authorization":1,"tick":248,"seconds":4.133333333333333,"bossHp":3959},{"authorization":2,"tick":1927,"seconds":32.11666666666667,"bossHp":2644},{"authorization":3,"tick":3981,"seconds":66.35,"bossHp":1104}],"proofEvents":19,"thirdAt":3981,"defeatedAt":5242,"position":{"x":-0.10478249704410086,"z":-12.052058452886177}}
+deploy	Run npm test	2026-12-01T08:39:39.0486056Z # {"campaignPolicy":"visible-evidence-and-switch","seed":"UI default","result":"win","seconds":96.55,"hp":76,"bossHp":0,"authorizations":3,"permissions":[{"authorization":1,"tick":224,"seconds":3.7333333333333334,"bossHp":3959},{"authorization":2,"tick":2189,"seconds":36.483333333333334,"bossHp":2453},{"authorization":3,"tick":3752,"seconds":62.53333333333333,"bossHp":1281}],"proofEvents":18,"thirdAt":3752,"defeatedAt":5567,"position":{"x":0.061284900298983425,"z":-12.034100756117057}}
+deploy	Run npm test	2026-12-01T08:39:39.0516491Z # Subtest: U records three actual attacks without passive samples and commits frequency independent of Q
+deploy	Run npm test	2026-12-01T08:39:39.0610775Z ok 1 - U records three actual attacks without passive samples and commits frequency independent of Q
+deploy	Run npm test	2026-12-01T08:39:39.0671407Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.0835607Z   duration_ms: 11.538558
+deploy	Run npm test	2026-12-01T08:39:39.0895716Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.0925246Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.0956025Z # Subtest: O blocks both actual action history and per-frame movement observation; audit reveals them
+deploy	Run npm test	2026-12-01T08:39:39.1005428Z ok 2 - O blocks both actual action history and per-frame movement observation; audit reveals them
+deploy	Run npm test	2026-12-01T08:39:39.1034908Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1035880Z   duration_ms: 7.570711
+deploy	Run npm test	2026-12-01T08:39:39.1036475Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1036960Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1037981Z # Subtest: P rejects no proof and an isolated valid proof is consumed only by an actual verdict hit
+deploy	Run npm test	2026-12-01T08:39:39.1039643Z ok 3 - P rejects no proof and an isolated valid proof is consumed only by an actual verdict hit
+deploy	Run npm test	2026-12-01T08:39:39.1040773Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1057821Z   duration_ms: 8.827584
+deploy	Run npm test	2026-12-01T08:39:39.1105936Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1159525Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1186170Z # Subtest: I consumes three proof fixtures but same-layer targets authorize only one permanent layer
+deploy	Run npm test	2026-12-01T08:39:39.1246467Z ok 4 - I consumes three proof fixtures but same-layer targets authorize only one permanent layer
+deploy	Run npm test	2026-12-01T08:39:39.1255135Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1285319Z   duration_ms: 12.028826
+deploy	Run npm test	2026-12-01T08:39:39.1341452Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1366691Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1375877Z # Subtest: a canceled real enemy plan cannot issue a proof, and no-authority damage cannot bypass the objective
+deploy	Run npm test	2026-12-01T08:39:39.1420605Z ok 5 - a canceled real enemy plan cannot issue a proof, and no-authority damage cannot bypass the objective
+deploy	Run npm test	2026-12-01T08:39:39.1422061Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1434125Z   duration_ms: 58.334632
+deploy	Run npm test	2026-12-01T08:39:39.1453149Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1453701Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1454966Z # Subtest: missing recorded prediction and actual guarded damage cannot issue a campaign credential
+deploy	Run npm test	2026-12-01T08:39:39.1456495Z ok 6 - missing recorded prediction and actual guarded damage cannot issue a campaign credential
+deploy	Run npm test	2026-12-01T08:39:39.1457441Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1457883Z   duration_ms: 9.724652
+deploy	Run npm test	2026-12-01T08:39:39.1458369Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1458807Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1459679Z # Subtest: the exit requires opening time and real travel through its narrow corridor
+deploy	Run npm test	2026-12-01T08:39:39.1461440Z ok 7 - the exit requires opening time and real travel through its narrow corridor
+deploy	Run npm test	2026-12-01T08:39:39.1462259Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1462697Z   duration_ms: 3.111143
+deploy	Run npm test	2026-12-01T08:39:39.1463194Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1463633Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1464767Z # Subtest: visible-information campaign policy earns permissions, defeats Boss and exits (seed 1)
+deploy	Run npm test	2026-12-01T08:39:39.1466284Z ok 8 - visible-information campaign policy earns permissions, defeats Boss and exits (seed 1)
+deploy	Run npm test	2026-12-01T08:39:39.1467384Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1474642Z   duration_ms: 158.757834
+deploy	Run npm test	2026-12-01T08:39:39.1475226Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1475699Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1476791Z # Subtest: visible-information campaign policy earns permissions, defeats Boss and exits (seed UI default)
+deploy	Run npm test	2026-12-01T08:39:39.1478393Z ok 9 - visible-information campaign policy earns permissions, defeats Boss and exits (seed UI default)
+deploy	Run npm test	2026-12-01T08:39:39.1479381Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1479958Z   duration_ms: 102.447162
+deploy	Run npm test	2026-12-01T08:39:39.1480545Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1481071Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1482160Z # Subtest: moves have startup, one active impact and recovery instead of immediate damage
+deploy	Run npm test	2026-12-01T08:39:39.1483584Z ok 10 - moves have startup, one active impact and recovery instead of immediate damage
+deploy	Run npm test	2026-12-01T08:39:39.1484927Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1485973Z   duration_ms: 4.361103
+deploy	Run npm test	2026-12-01T08:39:39.1510722Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1511270Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1512215Z # Subtest: J-J-J has three distinct stages and J-H / J-J-H produce different routes
+deploy	Run npm test	2026-12-01T08:39:39.1513448Z ok 11 - J-J-J has three distinct stages and J-H / J-J-H produce different routes
+deploy	Run npm test	2026-12-01T08:39:39.1514267Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1514933Z   duration_ms: 4.374438
+deploy	Run npm test	2026-12-01T08:39:39.1515435Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1515874Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1516522Z # Subtest: K-J and U-J have actual timed follow-up moves
+deploy	Run npm test	2026-12-01T08:39:39.1517431Z ok 12 - K-J and U-J have actual timed follow-up moves
+deploy	Run npm test	2026-12-01T08:39:39.1518062Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1518490Z   duration_ms: 2.019951
+deploy	Run npm test	2026-12-01T08:39:39.1518971Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1519416Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1520437Z # Subtest: F succeeds only inside the real circle on the execution tick and enables a range-limited riposte
+deploy	Run npm test	2026-12-01T08:39:39.1522067Z ok 13 - F succeeds only inside the real circle on the execution tick and enables a range-limited riposte
+deploy	Run npm test	2026-12-01T08:39:39.1523107Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1523566Z   duration_ms: 3.361031
+deploy	Run npm test	2026-12-01T08:39:39.1524073Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1524842Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1525725Z # Subtest: parry first and last legal execution ticks work; the next tick is not invulnerable
+deploy	Run npm test	2026-12-01T08:39:39.1526948Z ok 14 - parry first and last legal execution ticks work; the next tick is not invulnerable
+deploy	Run npm test	2026-12-01T08:39:39.1527730Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1528094Z   duration_ms: 1.100349
+deploy	Run npm test	2026-12-01T08:39:39.1528495Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1528823Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1529374Z # Subtest: a successful F accepts an immediate one-tick J riposte without waiting for F recovery
+deploy	Run npm test	2026-12-01T08:39:39.1530096Z ok 15 - a successful F accepts an immediate one-tick J riposte without waiting for F recovery
+deploy	Run npm test	2026-12-01T08:39:39.1530548Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1530760Z   duration_ms: 1.301767
+deploy	Run npm test	2026-12-01T08:39:39.1530995Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1531189Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1531663Z # Subtest: G drains stamina, reduces but does not eliminate damage, and branches to J or H counter
+deploy	Run npm test	2026-12-01T08:39:39.1532376Z ok 16 - G drains stamina, reduces but does not eliminate damage, and branches to J or H counter
+deploy	Run npm test	2026-12-01T08:39:39.1532884Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1533109Z   duration_ms: 2.785124
+deploy	Run npm test	2026-12-01T08:39:39.1533329Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1533524Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1533957Z # Subtest: counter and combo windows expire rather than granting permanent branch rewards
+deploy	Run npm test	2026-12-01T08:39:39.1535427Z ok 17 - counter and combo windows expire rather than granting permanent branch rewards
+deploy	Run npm test	2026-12-01T08:39:39.1535855Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1536059Z   duration_ms: 2.423356
+deploy	Run npm test	2026-12-01T08:39:39.1536286Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1536488Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1537009Z # Subtest: startup dodge cancellation prevents pending damage; active attacks cannot be dodge-cancelled
+deploy	Run npm test	2026-12-01T08:39:39.1537830Z ok 18 - startup dodge cancellation prevents pending damage; active attacks cannot be dodge-cancelled
+deploy	Run npm test	2026-12-01T08:39:39.1538298Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1538498Z   duration_ms: 2.616017
+deploy	Run npm test	2026-12-01T08:39:39.1538725Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1539215Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1540139Z # Subtest: resources, skill cooldown and the 100-energy ultimate are enforced without partial acceptance
+deploy	Run npm test	2026-12-01T08:39:39.1541458Z ok 19 - resources, skill cooldown and the 100-energy ultimate are enforced without partial acceptance
+deploy	Run npm test	2026-12-01T08:39:39.1541938Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1542151Z   duration_ms: 8.015513
+deploy	Run npm test	2026-12-01T08:39:39.1542379Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1542574Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1543049Z # Subtest: impact uses frozen facing and true XZ range; charged heavy differs from uncharged heavy
+deploy	Run npm test	2026-12-01T08:39:39.1543768Z ok 20 - impact uses frozen facing and true XZ range; charged heavy differs from uncharged heavy
+deploy	Run npm test	2026-12-01T08:39:39.1544195Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1544945Z   duration_ms: 3.735533
+deploy	Run npm test	2026-12-01T08:39:39.1545181Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1545381Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1545852Z # Subtest: only actual hits and successful defenses earn energy; new attacks remain attack cues
+deploy	Run npm test	2026-12-01T08:39:39.1546559Z ok 21 - only actual hits and successful defenses earn energy; new attacks remain attack cues
+deploy	Run npm test	2026-12-01T08:39:39.1546985Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1547184Z   duration_ms: 2.706536
+deploy	Run npm test	2026-12-01T08:39:39.1547404Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1547596Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1548025Z # Subtest: the expanded move and defense input stream is deterministic with the same seed
+deploy	Run npm test	2026-12-01T08:39:39.1548686Z ok 22 - the expanded move and defense input stream is deterministic with the same seed
+deploy	Run npm test	2026-12-01T08:39:39.1549083Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1549281Z   duration_ms: 66.183833
+deploy	Run npm test	2026-12-01T08:39:39.1549513Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1549706Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1550127Z # Subtest: an early single heavy release is buffered into the legal branch exactly once
+deploy	Run npm test	2026-12-01T08:39:39.1550769Z ok 23 - an early single heavy release is buffered into the legal branch exactly once
+deploy	Run npm test	2026-12-01T08:39:39.1551158Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1551348Z   duration_ms: 1.059834
+deploy	Run npm test	2026-12-01T08:39:39.1551566Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1551759Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1552180Z # Subtest: held J followed by a single early H release replaces the pending light route
+deploy	Run npm test	2026-12-01T08:39:39.1552804Z ok 24 - held J followed by a single early H release replaces the pending light route
+deploy	Run npm test	2026-12-01T08:39:39.1553188Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1553380Z   duration_ms: 14.334772
+deploy	Run npm test	2026-12-01T08:39:39.1553626Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1553832Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1554206Z # Subtest: resumed held J cannot steal a heavy branch already buffered by H
+deploy	Run npm test	2026-12-01T08:39:39.1585816Z ok 25 - resumed held J cannot steal a heavy branch already buffered by H
+deploy	Run npm test	2026-12-01T08:39:39.1586483Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1586830Z   duration_ms: 0.576128
+deploy	Run npm test	2026-12-01T08:39:39.1587231Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1587545Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1659300Z # Subtest: buffered attacks expire without execution when stamina is insufficient
+deploy	Run npm test	2026-12-01T08:39:39.1660724Z ok 26 - buffered attacks expire without execution when stamina is insufficient
+deploy	Run npm test	2026-12-01T08:39:39.1661391Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1661721Z   duration_ms: 6.641712
+deploy	Run npm test	2026-12-01T08:39:39.1662082Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1662411Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1663083Z # Subtest: offensive buffering cannot bypass skill cooldown or ultimate energy
+deploy	Run npm test	2026-12-01T08:39:39.1664095Z ok 27 - offensive buffering cannot bypass skill cooldown or ultimate energy
+deploy	Run npm test	2026-12-01T08:39:39.1665818Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1666210Z   duration_ms: 1.451447
+deploy	Run npm test	2026-12-01T08:39:39.1666629Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1666980Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1667787Z # Subtest: offensive input outside the short recovery buffer is not saved indefinitely
+deploy	Run npm test	2026-12-01T08:39:39.1668971Z ok 28 - offensive input outside the short recovery buffer is not saved indefinitely
+deploy	Run npm test	2026-12-01T08:39:39.1669707Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1670066Z   duration_ms: 2.477618
+deploy	Run npm test	2026-12-01T08:39:39.1670483Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1670823Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1671610Z # Subtest: parry is never auto-delayed and new defense cancels a buffered offensive intent
+deploy	Run npm test	2026-12-01T08:39:39.1672806Z ok 29 - parry is never auto-delayed and new defense cancels a buffered offensive intent
+deploy	Run npm test	2026-12-01T08:39:39.1673565Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1673930Z   duration_ms: 1.720531
+deploy	Run npm test	2026-12-01T08:39:39.1698242Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1698717Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1699650Z # Subtest: attack movement preserves its locked visual facing and a rejected dodge cannot turn it
+deploy	Run npm test	2026-12-01T08:39:39.1701009Z ok 30 - attack movement preserves its locked visual facing and a rejected dodge cannot turn it
+deploy	Run npm test	2026-12-01T08:39:39.1701825Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1702180Z   duration_ms: 0.482343
+deploy	Run npm test	2026-12-01T08:39:39.1702599Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1702952Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1704202Z # Subtest: guarding while moving backwards still faces the attacker and blocks the actual circle
+deploy	Run npm test	2026-12-01T08:39:39.1705996Z ok 31 - guarding while moving backwards still faces the attacker and blocks the actual circle
+deploy	Run npm test	2026-12-01T08:39:39.1706896Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.1707236Z   duration_ms: 0.321151
+deploy	Run npm test	2026-12-01T08:39:39.1707632Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.1707975Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.1708503Z # {"seconds":64.9,"hp":76,"perfect":13,"staggers":12}
+deploy	Run npm test	2026-12-01T08:39:39.1709758Z # {"duelPolicy":"legal-combo-and-evasion","result":"win","seconds":64.9,"hp":76,"bossHp":0,"actualDamage":4200,"qUpdates":19}
+deploy	Run npm test	2026-12-01T08:39:39.1711551Z # {"calibrationBossHp":3600,"result":"win","seconds":56.166666666666664,"hp":81,"bossHp":0,"actualDamage":3600,"qUpdates":16,"perfectDodges":10}
+deploy	Run npm test	2026-12-01T08:39:39.1713303Z # {"calibrationBossHp":4200,"result":"win","seconds":64.9,"hp":76,"bossHp":0,"actualDamage":4200,"qUpdates":19,"perfectDodges":13}
+deploy	Run npm test	2026-12-01T08:39:39.1900261Z # {"calibrationBossHp":4800,"result":"win","seconds":76.38333333333333,"hp":64,"bossHp":0,"actualDamage":4800,"qUpdates":23,"perfectDodges":15}
+deploy	Run npm test	2026-12-01T08:39:39.2852745Z # Subtest: duel is an explicit independent 180-second mode and lesson remains the default
+deploy	Run npm test	2026-12-01T08:39:39.2877588Z ok 32 - duel is an explicit independent 180-second mode and lesson remains the default
+deploy	Run npm test	2026-12-01T08:39:39.2908926Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.2933234Z   duration_ms: 3.139697
+deploy	Run npm test	2026-12-01T08:39:39.2945215Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.2945850Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.2946900Z # Subtest: duel impacts damage the Boss once after startup while lesson retains its experiment shell
+deploy	Run npm test	2026-12-01T08:39:39.2948667Z ok 33 - duel impacts damage the Boss once after startup while lesson retains its experiment shell
+deploy	Run npm test	2026-12-01T08:39:39.2975731Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.2976165Z   duration_ms: 8.106474
+deploy	Run npm test	2026-12-01T08:39:39.2976599Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.2976988Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.2977802Z # Subtest: duel rejects demonstration control and always honors raw player movement
+deploy	Run npm test	2026-12-01T08:39:39.2978994Z ok 34 - duel rejects demonstration control and always honors raw player movement
+deploy	Run npm test	2026-12-01T08:39:39.2979707Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.2980072Z   duration_ms: 1.420298
+deploy	Run npm test	2026-12-01T08:39:39.2980478Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.2980838Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.2981702Z # Subtest: duel has no stage healing, Boss resets, automatic tests or fabricated comparison reports
+deploy	Run npm test	2026-12-01T08:39:39.2982990Z ok 35 - duel has no stage healing, Boss resets, automatic tests or fabricated comparison reports
+deploy	Run npm test	2026-12-01T08:39:39.2983737Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.2984718Z   duration_ms: 193.672378
+deploy	Run npm test	2026-12-01T08:39:39.2985157Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.2985531Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.2986367Z # Subtest: a complete legal duel can be won using telegraphs, movement, combos and earned ultimate energy
+deploy	Run npm test	2026-12-01T08:39:39.2987777Z ok 36 - a complete legal duel can be won using telegraphs, movement, combos and earned ultimate energy
+deploy	Run npm test	2026-12-01T08:39:39.2988560Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.2988924Z   duration_ms: 135.279789
+deploy	Run npm test	2026-12-01T08:39:39.2989353Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.2989776Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.2990627Z # Subtest: balance candidates preserve real 120 HP and account for every point of Boss damage
+deploy	Run npm test	2026-12-01T08:39:39.2991927Z ok 37 - balance candidates preserve real 120 HP and account for every point of Boss damage
+deploy	Run npm test	2026-12-01T08:39:39.2992744Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.2993116Z   duration_ms: 130.07718
+deploy	Run npm test	2026-12-01T08:39:39.2993534Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.2993874Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.2994790Z # Subtest: a passive player actually loses instead of receiving a lesson shield reset
+deploy	Run npm test	2026-12-01T08:39:39.2995920Z ok 38 - a passive player actually loses instead of receiving a lesson shield reset
+deploy	Run npm test	2026-12-01T08:39:39.2996632Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.2996978Z   duration_ms: 8.925607
+deploy	Run npm test	2026-12-01T08:39:39.2997390Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.2997743Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.2998515Z # Subtest: a full evasive duel lasts exactly three minutes and ends in a real timeout
+deploy	Run npm test	2026-12-01T08:39:39.3000001Z ok 39 - a full evasive duel lasts exactly three minutes and ends in a real timeout
+deploy	Run npm test	2026-12-01T08:39:39.3000727Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.3001071Z   duration_ms: 72.208247
+deploy	Run npm test	2026-12-01T08:39:39.3001465Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.3001787Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.3002700Z # Subtest: duel defense resolves actual committed skill damage, guard reduction, and parry interruption
+deploy	Run npm test	2026-12-01T08:39:39.3004079Z ok 40 - duel defense resolves actual committed skill damage, guard reduction, and parry interruption
+deploy	Run npm test	2026-12-01T08:39:39.3005546Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.3005892Z   duration_ms: 6.306004
+deploy	Run npm test	2026-12-01T08:39:39.3006301Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.3006634Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.3007386Z # Subtest: lethal impact records only remaining HP and stops any posthumous counterattack
+deploy	Run npm test	2026-12-01T08:39:39.3008509Z ok 41 - lethal impact records only remaining HP and stops any posthumous counterattack
+deploy	Run npm test	2026-12-01T08:39:39.3009247Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.3009587Z   duration_ms: 1.176643
+deploy	Run npm test	2026-12-01T08:39:39.3009981Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.3010325Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.5566078Z # Subtest: real shock then thermal hit selects overload and adds actual bonus damage
+deploy	Run npm test	2026-12-01T08:39:39.5585854Z ok 42 - real shock then thermal hit selects overload and adds actual bonus damage
+deploy	Run npm test	2026-12-01T08:39:39.5586982Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.5627747Z   duration_ms: 12.005161
+deploy	Run npm test	2026-12-01T08:39:39.5628569Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.5628947Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.5630472Z # Subtest: real frost then heavy selects shatter; frost then thermal melts; shock then frost superconducts
+deploy	Run npm test	2026-12-01T08:39:39.5632533Z ok 43 - real frost then heavy selects shatter; frost then thermal melts; shock then frost superconducts
+deploy	Run npm test	2026-12-01T08:39:39.5633616Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.5634192Z   duration_ms: 4.757706
+deploy	Run npm test	2026-12-01T08:39:39.5634889Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.5635466Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.5636390Z # Subtest: actual third light combo finisher conducts an existing shock status
+deploy	Run npm test	2026-12-01T08:39:39.5637679Z ok 44 - actual third light combo finisher conducts an existing shock status
+deploy	Run npm test	2026-12-01T08:39:39.5638719Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.5639086Z   duration_ms: 4.314897
+deploy	Run npm test	2026-12-01T08:39:39.5639686Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.5640042Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.5641207Z # Subtest: a real perfect dodge inside own electric field branches into a real arc counter
+deploy	Run npm test	2026-12-01T08:39:39.5642797Z ok 45 - a real perfect dodge inside own electric field branches into a real arc counter
+deploy	Run npm test	2026-12-01T08:39:39.5643758Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.5644837Z   duration_ms: 43.276415
+deploy	Run npm test	2026-12-01T08:39:39.5645491Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.5645918Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.5647172Z # Subtest: real dodge invulnerability blocks an otherwise due field pulse without applying status
+deploy	Run npm test	2026-12-01T08:39:39.5648903Z ok 46 - real dodge invulnerability blocks an otherwise due field pulse without applying status
+deploy	Run npm test	2026-12-01T08:39:39.5649907Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.5650458Z   duration_ms: 0.969735
+deploy	Run npm test	2026-12-01T08:39:39.5650871Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.5651398Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.5652520Z # Subtest: field ultimate consumes own intersecting fields once and only damages actual field contacts
+deploy	Run npm test	2026-12-01T08:39:39.5654273Z ok 47 - field ultimate consumes own intersecting fields once and only damages actual field contacts
+deploy	Run npm test	2026-12-01T08:39:39.5655566Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.5655919Z   duration_ms: 3.238722
+deploy	Run npm test	2026-12-01T08:39:39.5656521Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.5657042Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.5658140Z # Subtest: misses, absent status, cooldowns and insufficient resources cannot fake elemental branches
+deploy	Run npm test	2026-12-01T08:39:39.5659981Z ok 48 - misses, absent status, cooldowns and insufficient resources cannot fake elemental branches
+deploy	Run npm test	2026-12-01T08:39:39.5661168Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.5661523Z   duration_ms: 3.266504
+deploy	Run npm test	2026-12-01T08:39:39.5662094Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.5662454Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.5663942Z # Subtest: Boss seals create actual fields and three field combinations produce real elemental damage and are counter-interruptible
+deploy	Run npm test	2026-12-01T08:39:39.5666795Z ok 49 - Boss seals create actual fields and three field combinations produce real elemental damage and are counter-interruptible
+deploy	Run npm test	2026-12-01T08:39:39.5667985Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.5668334Z   duration_ms: 99.559767
+deploy	Run npm test	2026-12-01T08:39:39.5668736Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.5669077Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.5670139Z # Subtest: lethal elemental pulses stop later opposing pulses and terminal games remain immutable
+deploy	Run npm test	2026-12-01T08:39:39.5671486Z ok 50 - lethal elemental pulses stop later opposing pulses and terminal games remain immutable
+deploy	Run npm test	2026-12-01T08:39:39.5672274Z   ---
+deploy	Run npm test	2026-12-01T08:39:39.5672618Z   duration_ms: 1.814667
+deploy	Run npm test	2026-12-01T08:39:39.5673009Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:39.5673354Z   ...
+deploy	Run npm test	2026-12-01T08:39:39.6698484Z # {"scene":"independent-XZ","seconds":150,"before":{"attempts":8,"hits":2,"successRate":0.25,"evades":6,"seed":6120707,"policyUpdatesBefore":15,"policyUpdatesAfter":15,"unseenPositions":8},"after":{"attempts":8,"hits":4,"successRate":0.5,"evades":4,"seed":6120707,"policyUpdatesBefore":30,"policyUpdatesAfter":30,"unseenPositions":8},"updates":30}
+deploy	Run npm test	2026-12-01T08:39:39.9995844Z # Subtest: real XZ movement is normalized: diagonal movement is not faster
+deploy	Run npm test	2026-12-01T08:39:40.0085715Z ok 51 - real XZ movement is normalized: diagonal movement is not faster
+deploy	Run npm test	2026-12-01T08:39:40.0145527Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0175179Z   duration_ms: 9.409192
+deploy	Run npm test	2026-12-01T08:39:40.0195461Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0196505Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0225502Z # Subtest: collision is circular in XZ, not a disguised horizontal band
+deploy	Run npm test	2026-12-01T08:39:40.0281579Z ok 52 - collision is circular in XZ, not a disguised horizontal band
+deploy	Run npm test	2026-12-01T08:39:40.0284631Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0285471Z   duration_ms: 0.299901
+deploy	Run npm test	2026-12-01T08:39:40.0286486Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0287370Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0288953Z # Subtest: moving only on Z exits a locked circle while the same X coordinate can still be hit
+deploy	Run npm test	2026-12-01T08:39:40.0291419Z ok 53 - moving only on Z exits a locked circle while the same X coordinate can still be hit
+deploy	Run npm test	2026-12-01T08:39:40.0293100Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0293937Z   duration_ms: 2.933431
+deploy	Run npm test	2026-12-01T08:39:40.0295015Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0295831Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0296817Z # Subtest: attacks use real XZ distance and exact reach
+deploy	Run npm test	2026-12-01T08:39:40.0298172Z ok 54 - attacks use real XZ distance and exact reach
+deploy	Run npm test	2026-12-01T08:39:40.0299139Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0299982Z   duration_ms: 2.42001
+deploy	Run npm test	2026-12-01T08:39:40.0302692Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0303640Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0305348Z # Subtest: actor circles separate and the player cannot walk through ORACLE
+deploy	Run npm test	2026-12-01T08:39:40.0307003Z ok 55 - actor circles separate and the player cannot walk through ORACLE
+deploy	Run npm test	2026-12-01T08:39:40.0308309Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0309128Z   duration_ms: 8.592123
+deploy	Run npm test	2026-12-01T08:39:40.0309980Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0310837Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0312601Z # Subtest: dodge snapshots a normalized 2D direction, has real invulnerability and cannot ignore cooldown
+deploy	Run npm test	2026-12-01T08:39:40.0314957Z ok 56 - dodge snapshots a normalized 2D direction, has real invulnerability and cannot ignore cooldown
+deploy	Run npm test	2026-12-01T08:39:40.0316767Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0317582Z   duration_ms: 5.197789
+deploy	Run npm test	2026-12-01T08:39:40.0318413Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0319191Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0320588Z # Subtest: prediction locks both coordinates and its deadline before later inputs
+deploy	Run npm test	2026-12-01T08:39:40.0322163Z ok 57 - prediction locks both coordinates and its deadline before later inputs
+deploy	Run npm test	2026-12-01T08:39:40.0323305Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0323911Z   duration_ms: 1.986147
+deploy	Run npm test	2026-12-01T08:39:40.0324653Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0325439Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0326660Z # Subtest: relative state representation survives translation and rotation; heldout samples really vary in Z
+deploy	Run npm test	2026-12-01T08:39:40.0328506Z ok 58 - relative state representation survives translation and rotation; heldout samples really vary in Z
+deploy	Run npm test	2026-12-01T08:39:40.0330387Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0330876Z   duration_ms: 0.928107
+deploy	Run npm test	2026-12-01T08:39:40.0347526Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0348249Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0349406Z # Subtest: frozen replay ignores user input and does not change Q, training history, counts or updates
+deploy	Run npm test	2026-12-01T08:39:40.0350982Z ok 59 - frozen replay ignores user input and does not change Q, training history, counts or updates
+deploy	Run npm test	2026-12-01T08:39:40.0351985Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0352544Z   duration_ms: 133.081207
+deploy	Run npm test	2026-12-01T08:39:40.0353170Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0353785Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0356163Z # Subtest: full 3D course learns from actual circular outcomes and compares the same frozen XZ scenes
+deploy	Run npm test	2026-12-01T08:39:40.0357720Z ok 60 - full 3D course learns from actual circular outcomes and compares the same frozen XZ scenes
+deploy	Run npm test	2026-12-01T08:39:40.0358731Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0359272Z   duration_ms: 87.895839
+deploy	Run npm test	2026-12-01T08:39:40.0359904Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0360450Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0361416Z # Subtest: continuing a single behavior has no manufactured generalization improvement
+deploy	Run npm test	2026-12-01T08:39:40.0362762Z ok 61 - continuing a single behavior has no manufactured generalization improvement
+deploy	Run npm test	2026-12-01T08:39:40.0363661Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0364196Z   duration_ms: 77.53444
+deploy	Run npm test	2026-12-01T08:39:40.0364994Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0365517Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0366504Z # Subtest: passive manual standard and gentle courses finish without shield interruption
+deploy	Run npm test	2026-12-01T08:39:40.0367997Z ok 62 - passive manual standard and gentle courses finish without shield interruption
+deploy	Run npm test	2026-12-01T08:39:40.0368875Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0369366Z   duration_ms: 103.271496
+deploy	Run npm test	2026-12-01T08:39:40.0369913Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0370409Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0371334Z # Subtest: identical seed and 3D input stream reproduce movement, Q and test outcomes
+deploy	Run npm test	2026-12-01T08:39:40.0372600Z ok 63 - identical seed and 3D input stream reproduce movement, Q and test outcomes
+deploy	Run npm test	2026-12-01T08:39:40.0373439Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0374000Z   duration_ms: 125.895602
+deploy	Run npm test	2026-12-01T08:39:40.0374722Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0375235Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0376240Z # Subtest: invalid direction input cannot poison positions; terminal states stop further movement
+deploy	Run npm test	2026-12-01T08:39:40.0377690Z ok 64 - invalid direction input cannot poison positions; terminal states stop further movement
+deploy	Run npm test	2026-12-01T08:39:40.0378619Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0379145Z   duration_ms: 1.126518
+deploy	Run npm test	2026-12-01T08:39:40.0380142Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0380704Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0521168Z # Subtest: actual perspective projection contains lateral duel envelopes without changing camera orbit or world positions
+deploy	Run npm test	2026-12-01T08:39:40.0529127Z ok 65 - actual perspective projection contains lateral duel envelopes without changing camera orbit or world positions
+deploy	Run npm test	2026-12-01T08:39:40.0530880Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0531592Z   duration_ms: 4.338911
+deploy	Run npm test	2026-12-01T08:39:40.0532470Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0533018Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0534161Z # Subtest: a larger lateral gap demands more field of view and unframeable poses report the limit
+deploy	Run npm test	2026-12-01T08:39:40.0536031Z ok 66 - a larger lateral gap demands more field of view and unframeable poses report the limit
+deploy	Run npm test	2026-12-01T08:39:40.0537194Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0537740Z   duration_ms: 0.664734
+deploy	Run npm test	2026-12-01T08:39:40.0538319Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0539109Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0540404Z # Subtest: single-player framing preserves a deliberate close zoom when no nearby opponent needs encounter space
+deploy	Run npm test	2026-12-01T08:39:40.0542279Z ok 67 - single-player framing preserves a deliberate close zoom when no nearby opponent needs encounter space
+deploy	Run npm test	2026-12-01T08:39:40.0543508Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0544044Z   duration_ms: 0.432981
+deploy	Run npm test	2026-12-01T08:39:40.0544879Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0545420Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.0550517Z # {"role":"zero","bytes":6701212,"vertices":65039,"triangles":53446,"weightedBones":17,"clips":["Idle","Run","Attack1","Attack2","Attack3","Thrust","Sweep","Heavy","DodgeAttack","Riposte","GuardCounter","SkillFollowup","Dodge","Guard","Parry","Skill","Ultimate","Feint","Hit","Victory","Defeat","DashAttack","DodgeCounter","StaggerPunish","ChargeHeavy","GuardMove","ChargedHeavy","GuardHeavy","RecordField","VeilField","ProofRewrite","RevokeVerdict"],"height":1.1460554599761963}
+deploy	Run npm test	2026-12-01T08:39:40.0554969Z # Subtest: ZERO shipping model has real skinned geometry, bounded 2K textures and valid required animation
+deploy	Run npm test	2026-12-01T08:39:40.0556848Z ok 68 - ZERO shipping model has real skinned geometry, bounded 2K textures and valid required animation
+deploy	Run npm test	2026-12-01T08:39:40.0558125Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.0558680Z   duration_ms: 282.392232
+deploy	Run npm test	2026-12-01T08:39:40.0559367Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.0559982Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.4381479Z # {"role":"oracle","bytes":7498740,"vertices":79901,"triangles":68456,"weightedBones":20,"clips":["Idle","Cast","Hit","Exposed","Slash","DoubleSlash","Lunge","Recover","Stagger","Defeat","AuditCast","DeleteLine","SealArchive","DoubleInquiry"],"height":1.1432800889015198}
+deploy	Run npm test	2026-12-01T08:39:40.4393192Z # Subtest: ORACLE shipping model has real skinned geometry, bounded 2K textures and valid required animation
+deploy	Run npm test	2026-12-01T08:39:40.4395670Z ok 69 - ORACLE shipping model has real skinned geometry, bounded 2K textures and valid required animation
+deploy	Run npm test	2026-12-01T08:39:40.4396877Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.4397457Z   duration_ms: 390.189245
+deploy	Run npm test	2026-12-01T08:39:40.4398096Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.4398702Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.4572664Z # Subtest: zero refined combat preserves geometry, original skin weights, face textures and every clip
+deploy	Run npm test	2026-12-01T08:39:40.4577891Z ok 70 - zero refined combat preserves geometry, original skin weights, face textures and every clip
+deploy	Run npm test	2026-12-01T08:39:40.4579047Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.4579762Z   duration_ms: 23.825086
+deploy	Run npm test	2026-12-01T08:39:40.4580377Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.4583952Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.4585492Z # Subtest: oracle refined combat preserves geometry, original skin weights, face textures and every clip
+deploy	Run npm test	2026-12-01T08:39:40.4587115Z ok 71 - oracle refined combat preserves geometry, original skin weights, face textures and every clip
+deploy	Run npm test	2026-12-01T08:39:40.4588109Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.4588639Z   duration_ms: 35.807805
+deploy	Run npm test	2026-12-01T08:39:40.4589218Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.4589731Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.4590886Z # Subtest: runtime attack assets carry explicit source contacts for seven Boss patterns and four player protocols
+deploy	Run npm test	2026-12-01T08:39:40.4593019Z ok 72 - runtime attack assets carry explicit source contacts for seven Boss patterns and four player protocols
+deploy	Run npm test	2026-12-01T08:39:40.4594148Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.4595428Z   duration_ms: 33.637433
+deploy	Run npm test	2026-12-01T08:39:40.4596009Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.4596504Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.4597396Z # Subtest: misses and blocked zero-damage attempts cannot award a hit-stop accent
+deploy	Run npm test	2026-12-01T08:39:40.4598678Z ok 73 - misses and blocked zero-damage attempts cannot award a hit-stop accent
+deploy	Run npm test	2026-12-01T08:39:40.4599534Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.4600068Z   duration_ms: 1.195919
+deploy	Run npm test	2026-12-01T08:39:40.4600641Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.4601145Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.4602069Z # Subtest: the three light contacts and charged finisher have increasing brief accents
+deploy	Run npm test	2026-12-01T08:39:40.4625576Z ok 74 - the three light contacts and charged finisher have increasing brief accents
+deploy	Run npm test	2026-12-01T08:39:40.4655573Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.4684887Z   duration_ms: 0.320971
+deploy	Run npm test	2026-12-01T08:39:40.4711395Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.4733884Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.9203004Z # Subtest: proof mark reaches the committed range at contact and does not track the target
+deploy	Run npm test	2026-12-01T08:39:40.9225872Z ok 75 - proof mark reaches the committed range at contact and does not track the target
+deploy	Run npm test	2026-12-01T08:39:40.9255024Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.9266677Z   duration_ms: 14.597023
+deploy	Run npm test	2026-12-01T08:39:40.9267979Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.9268513Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.9269466Z # Subtest: both verdict fracture edges are fully drawn on the first impact tick
+deploy	Run npm test	2026-12-01T08:39:40.9270712Z ok 76 - both verdict fracture edges are fully drawn on the first impact tick
+deploy	Run npm test	2026-12-01T08:39:40.9271558Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.9272062Z   duration_ms: 5.685572
+deploy	Run npm test	2026-12-01T08:39:40.9272638Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.9273165Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.9274154Z # Subtest: releasing the effect frees every unique GPU geometry and material exactly once
+deploy	Run npm test	2026-12-01T08:39:40.9275701Z ok 77 - releasing the effect frees every unique GPU geometry and material exactly once
+deploy	Run npm test	2026-12-01T08:39:40.9276583Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.9277113Z   duration_ms: 7.022925
+deploy	Run npm test	2026-12-01T08:39:40.9277702Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.9278183Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.9279277Z # Subtest: projected melee edge follows real range and frozen facing even on a miss, without a target impact
+deploy	Run npm test	2026-12-01T08:39:40.9280957Z ok 78 - projected melee edge follows real range and frozen facing even on a miss, without a target impact
+deploy	Run npm test	2026-12-01T08:39:40.9282018Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.9282549Z   duration_ms: 12.711093
+deploy	Run npm test	2026-12-01T08:39:40.9283145Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.9283659Z   ...
+deploy	Run npm test	2026-12-01T08:39:40.9285023Z # Subtest: real blade samples freeze with game tick, pool stays bounded and death/restart clear every layer
+deploy	Run npm test	2026-12-01T08:39:40.9286632Z ok 79 - real blade samples freeze with game tick, pool stays bounded and death/restart clear every layer
+deploy	Run npm test	2026-12-01T08:39:40.9287679Z   ---
+deploy	Run npm test	2026-12-01T08:39:40.9288218Z   duration_ms: 46.974838
+deploy	Run npm test	2026-12-01T08:39:40.9288827Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:40.9289336Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.0236221Z # Subtest: real perfect dodge earns a new-input counter, .32s protection and actual hit interrupts combo
+deploy	Run npm test	2026-12-01T08:39:41.0237993Z ok 80 - real perfect dodge earns a new-input counter, .32s protection and actual hit interrupts combo
+deploy	Run npm test	2026-12-01T08:39:41.0305373Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.0335195Z   duration_ms: 40.991143
+deploy	Run npm test	2026-12-01T08:39:41.0335772Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.0367947Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.0403409Z # Subtest: holding J does not automatically spend a real perfect-dodge counter opportunity
+deploy	Run npm test	2026-12-01T08:39:41.0427336Z ok 81 - holding J does not automatically spend a real perfect-dodge counter opportunity
+deploy	Run npm test	2026-12-01T08:39:41.0431581Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.0432230Z   duration_ms: 18.465624
+deploy	Run npm test	2026-12-01T08:39:41.0433024Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.0433562Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.0434722Z # Subtest: empty and early dodges yield only a dash attack, without a counter reward
+deploy	Run npm test	2026-12-01T08:39:41.0436570Z ok 82 - empty and early dodges yield only a dash attack, without a counter reward
+deploy	Run npm test	2026-12-01T08:39:41.0437461Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.0437931Z   duration_ms: 58.720745
+deploy	Run npm test	2026-12-01T08:39:41.0438503Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.0439028Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.0440027Z # Subtest: two charges can answer separately timed combo hits; empty spam consumes real stamina and charges
+deploy	Run npm test	2026-12-01T08:39:41.0441482Z ok 83 - two charges can answer separately timed combo hits; empty spam consumes real stamina and charges
+deploy	Run npm test	2026-12-01T08:39:41.0442418Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.0442883Z   duration_ms: 23.375204
+deploy	Run npm test	2026-12-01T08:39:41.0443413Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.0443902Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.0445236Z # Subtest: red ground wave cannot be parried even with correct facing and an active parry window
+deploy	Run npm test	2026-12-01T08:39:41.0446730Z ok 84 - red ground wave cannot be parried even with correct facing and an active parry window
+deploy	Run npm test	2026-12-01T08:39:41.0447821Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.0448473Z   duration_ms: 6.05297
+deploy	Run npm test	2026-12-01T08:39:41.0449101Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.0449657Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.0450722Z # Subtest: actual accumulated hits cause 2.4s stagger and permit H punish only once per break
+deploy	Run npm test	2026-12-01T08:39:41.0452225Z ok 85 - actual accumulated hits cause 2.4s stagger and permit H punish only once per break
+deploy	Run npm test	2026-12-01T08:39:41.0453185Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.0454099Z   duration_ms: 14.406787
+deploy	Run npm test	2026-12-01T08:39:41.0454929Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.0455467Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.0456516Z # Subtest: same observed actions and seed replay duel exactly; lesson keeps actual frozen comparisons
+deploy	Run npm test	2026-12-01T08:39:41.0458147Z ok 86 - same observed actions and seed replay duel exactly; lesson keeps actual frozen comparisons
+deploy	Run npm test	2026-12-01T08:39:41.0459221Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.0459925Z   duration_ms: 212.456108
+deploy	Run npm test	2026-12-01T08:39:41.0460552Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.0461137Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.0759730Z # Subtest: world dossier rechecks ownership, thresholds, actual authorization, duplication and immutable settlement
+deploy	Run npm test	2026-12-01T08:39:41.0799855Z ok 87 - world dossier rechecks ownership, thresholds, actual authorization, duplication and immutable settlement
+deploy	Run npm test	2026-12-01T08:39:41.0866419Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.0875281Z   duration_ms: 3.723109
+deploy	Run npm test	2026-12-01T08:39:41.0935431Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.0995309Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.1019159Z # Subtest: dossier never wins a campaign; public review ending is composed only at actual exit
+deploy	Run npm test	2026-12-01T08:39:41.1085979Z ok 88 - dossier never wins a campaign; public review ending is composed only at actual exit
+deploy	Run npm test	2026-12-01T08:39:41.1147447Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.1175232Z   duration_ms: 3.198236
+deploy	Run npm test	2026-12-01T08:39:41.1198905Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.1264701Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.1335877Z # Subtest: cloud origin is explicit, HTTPS, exact, and rejects cross-origin writes
+deploy	Run npm test	2026-12-01T08:39:41.1375699Z ok 89 - cloud origin is explicit, HTTPS, exact, and rejects cross-origin writes
+deploy	Run npm test	2026-12-01T08:39:41.1465354Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.1521808Z   duration_ms: 39.064932
+deploy	Run npm test	2026-12-01T08:39:41.1575349Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.1655690Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.1706032Z # Subtest: production static routes, Chinese filenames, and missing-asset readiness work over real HTTP
+deploy	Run npm test	2026-12-01T08:39:41.1751288Z ok 90 - production static routes, Chinese filenames, and missing-asset readiness work over real HTTP
+deploy	Run npm test	2026-12-01T08:39:41.1765124Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.1795283Z   duration_ms: 70.711262
+deploy	Run npm test	2026-12-01T08:39:41.1872906Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.1945426Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.1993862Z # Subtest: invalid public origins and wildcard host lists fail closed
+deploy	Run npm test	2026-12-01T08:39:41.2036013Z ok 91 - invalid public origins and wildcard host lists fail closed
+deploy	Run npm test	2026-12-01T08:39:41.2075370Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.2113706Z   duration_ms: 1.019979
+deploy	Run npm test	2026-12-01T08:39:41.2126662Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.2155316Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.2162454Z # Subtest: model configured is separate from observed availability and later failure
+deploy	Run npm test	2026-12-01T08:39:41.2164110Z ok 92 - model configured is separate from observed availability and later failure
+deploy	Run npm test	2026-12-01T08:39:41.2165094Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.2165449Z   duration_ms: 116.365364
+deploy	Run npm test	2026-12-01T08:39:41.2165836Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.2166157Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6346328Z # Subtest: element effects have bounded pools, freeze on game tick, clear on restart and ignore expiry
+deploy	Run npm test	2026-12-01T08:39:41.6358075Z ok 93 - element effects have bounded pools, freeze on game tick, clear on restart and ignore expiry
+deploy	Run npm test	2026-12-01T08:39:41.6359142Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6359652Z   duration_ms: 81.977567
+deploy	Run npm test	2026-12-01T08:39:41.6360216Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6360731Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6821046Z # Subtest: fields delay real pulses, never friendly fire or duplicate same-tick damage, and expire
+deploy	Run npm test	2026-12-01T08:39:41.6822960Z ok 94 - fields delay real pulses, never friendly fire or duplicate same-tick damage, and expire
+deploy	Run npm test	2026-12-01T08:39:41.6824085Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6827954Z   duration_ms: 2.534985
+deploy	Run npm test	2026-12-01T08:39:41.6828648Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6829258Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6830391Z # Subtest: being outside a field means no hit; late stepping never fabricates prior position hits
+deploy	Run npm test	2026-12-01T08:39:41.6831992Z ok 95 - being outside a field means no hit; late stepping never fabricates prior position hits
+deploy	Run npm test	2026-12-01T08:39:41.6833611Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6834223Z   duration_ms: 0.334155
+deploy	Run npm test	2026-12-01T08:39:41.6835141Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6835732Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6836813Z # Subtest: field count is bounded per owner; detonation consumes only own live intersecting fields once
+deploy	Run npm test	2026-12-01T08:39:41.6838427Z ok 96 - field count is bounded per owner; detonation consumes only own live intersecting fields once
+deploy	Run npm test	2026-12-01T08:39:41.6839431Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6839971Z   duration_ms: 1.012726
+deploy	Run npm test	2026-12-01T08:39:41.6840576Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6841088Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6842136Z # Subtest: all symmetric elemental pairs react once with consumed status and safe separate Boss bonuses
+deploy	Run npm test	2026-12-01T08:39:41.6843869Z ok 97 - all symmetric elemental pairs react once with consumed status and safe separate Boss bonuses
+deploy	Run npm test	2026-12-01T08:39:41.6846501Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6847021Z   duration_ms: 1.07903
+deploy	Run npm test	2026-12-01T08:39:41.6847547Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6848047Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6849061Z # Subtest: physical heavy shatters frost; only an explicit finisher conducts shock, and TTL expires
+deploy	Run npm test	2026-12-01T08:39:41.6850490Z ok 98 - physical heavy shatters frost; only an explicit finisher conducts shock, and TTL expires
+deploy	Run npm test	2026-12-01T08:39:41.6851418Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6851901Z   duration_ms: 0.318216
+deploy	Run npm test	2026-12-01T08:39:41.6852421Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6852881Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6853706Z # Subtest: finite field/status replay is deterministic over a long simulated duel
+deploy	Run npm test	2026-12-01T08:39:41.6855078Z ok 99 - finite field/status replay is deterministic over a long simulated duel
+deploy	Run npm test	2026-12-01T08:39:41.6856012Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6856597Z   duration_ms: 33.71066
+deploy	Run npm test	2026-12-01T08:39:41.6857227Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6857805Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6858967Z # Subtest: enemy geometry includes finite cone and rounded lane edges without infinite wedges
+deploy	Run npm test	2026-12-01T08:39:41.6860538Z ok 100 - enemy geometry includes finite cone and rounded lane edges without infinite wedges
+deploy	Run npm test	2026-12-01T08:39:41.6861581Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6862179Z   duration_ms: 1.378961
+deploy	Run npm test	2026-12-01T08:39:41.6862826Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6863382Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6864597Z # Subtest: protocol audit plans distinguish area denial from two frozen retreat checks
+deploy	Run npm test	2026-12-01T08:39:41.6866078Z ok 101 - protocol audit plans distinguish area denial from two frozen retreat checks
+deploy	Run npm test	2026-12-01T08:39:41.6867080Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6867625Z   duration_ms: 3.462842
+deploy	Run npm test	2026-12-01T08:39:41.6868265Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6868849Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6870527Z # Subtest: all seven attack plans are reproducible, readable, independently timed and explicitly parryable
+deploy	Run npm test	2026-12-01T08:39:41.6872164Z ok 102 - all seven attack plans are reproducible, readable, independently timed and explicitly parryable
+deploy	Run npm test	2026-12-01T08:39:41.6873221Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6873753Z   duration_ms: 1.266791
+deploy	Run npm test	2026-12-01T08:39:41.6874535Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6875126Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6876305Z # Subtest: new frost/electric seals expose a full second warning and create fields only when execution is resolved
+deploy	Run npm test	2026-12-01T08:39:41.6877924Z ok 103 - new frost/electric seals expose a full second warning and create fields only when execution is resolved
+deploy	Run npm test	2026-12-01T08:39:41.6878905Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6879373Z   duration_ms: 0.880148
+deploy	Run npm test	2026-12-01T08:39:41.6879887Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6880355Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6881445Z # Subtest: three enemy field combinations require real live hostile coverage and generate actual elemental reactions
+deploy	Run npm test	2026-12-01T08:39:41.6883154Z ok 104 - three enemy field combinations require real live hostile coverage and generate actual elemental reactions
+deploy	Run npm test	2026-12-01T08:39:41.6884252Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6885338Z   duration_ms: 6.793206
+deploy	Run npm test	2026-12-01T08:39:41.6887655Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6888194Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6889156Z # Subtest: interrupt cancels later combo hit and gives real recovery before selecting again
+deploy	Run npm test	2026-12-01T08:39:41.6891027Z ok 105 - interrupt cancels later combo hit and gives real recovery before selecting again
+deploy	Run npm test	2026-12-01T08:39:41.6892081Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6892621Z   duration_ms: 0.516337
+deploy	Run npm test	2026-12-01T08:39:41.6893186Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6893685Z   ...
+deploy	Run npm test	2026-12-01T08:39:41.6894994Z # Subtest: seed and observed history reproduce decisions; Q hook runs once per locked plan
+deploy	Run npm test	2026-12-01T08:39:41.6896356Z ok 106 - seed and observed history reproduce decisions; Q hook runs once per locked plan
+deploy	Run npm test	2026-12-01T08:39:41.6897230Z   ---
+deploy	Run npm test	2026-12-01T08:39:41.6897719Z   duration_ms: 13.709792
+deploy	Run npm test	2026-12-01T08:39:41.6898291Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:41.6898785Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0307008Z # Subtest: ORACLE discharge stays on committed geometry when the caster has moved
+deploy	Run npm test	2026-12-01T08:39:42.0339353Z ok 107 - ORACLE discharge stays on committed geometry when the caster has moved
+deploy	Run npm test	2026-12-01T08:39:42.0358734Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0366202Z   duration_ms: 9.508348
+deploy	Run npm test	2026-12-01T08:39:42.0368031Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0368755Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0369831Z # Subtest: a canceled plan, rewind, and menu cannot leave a ghost discharge
+deploy	Run npm test	2026-12-01T08:39:42.0371058Z ok 108 - a canceled plan, rewind, and menu cannot leave a ghost discharge
+deploy	Run npm test	2026-12-01T08:39:42.0371891Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0372403Z   duration_ms: 10.894032
+deploy	Run npm test	2026-12-01T08:39:42.0372981Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0373485Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0807299Z # {"adaptive":{"result":"win","seconds":151.01666666666665,"hp":120,"betrayals":30},"repetitive":{"result":"lose","seconds":42.85,"bossHp":1172}}
+deploy	Run npm test	2026-12-01T08:39:42.0829402Z # {"heldAdaptive":{"result":"win","seconds":131.5,"hp":120,"betrayals":27},"heldRepetitive":{"result":"lose","seconds":42.85,"bossHp":1124}}
+deploy	Run npm test	2026-12-01T08:39:42.0851793Z # Subtest: probability learner learns, normalizes and forgets old habits
+deploy	Run npm test	2026-12-01T08:39:42.0853206Z ok 109 - probability learner learns, normalizes and forgets old habits
+deploy	Run npm test	2026-12-01T08:39:42.0854155Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0855106Z   duration_ms: 2.84219
+deploy	Run npm test	2026-12-01T08:39:42.0855706Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0856271Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0857226Z # Subtest: identical legal input streams produce identical collisions and outcomes
+deploy	Run npm test	2026-12-01T08:39:42.0858554Z ok 110 - identical legal input streams produce identical collisions and outcomes
+deploy	Run npm test	2026-12-01T08:39:42.0859472Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0860010Z   duration_ms: 33.585816
+deploy	Run npm test	2026-12-01T08:39:42.0860615Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0861137Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0862146Z # Subtest: locked target, prediction, radius and deadline ignore new history and model replies
+deploy	Run npm test	2026-12-01T08:39:42.0864099Z ok 111 - locked target, prediction, radius and deadline ignore new history and model replies
+deploy	Run npm test	2026-12-01T08:39:42.0865355Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0865900Z   duration_ms: 1.134704
+deploy	Run npm test	2026-12-01T08:39:42.0866484Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0867013Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0867993Z # Subtest: movement is relative to Boss on either side; blocked movement creates no sample
+deploy	Run npm test	2026-12-01T08:39:42.0869419Z ok 112 - movement is relative to Boss on either side; blocked movement creates no sample
+deploy	Run npm test	2026-12-01T08:39:42.0870380Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0870951Z   duration_ms: 0.457397
+deploy	Run npm test	2026-12-01T08:39:42.0871552Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0872080Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0873162Z # Subtest: only accepted actions teach the learner; cooldowns and stamina are enforced in real steps
+deploy	Run npm test	2026-12-01T08:39:42.0874902Z ok 113 - only accepted actions teach the learner; cooldowns and stamina are enforced in real steps
+deploy	Run npm test	2026-12-01T08:39:42.0875924Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0876493Z   duration_ms: 0.579144
+deploy	Run npm test	2026-12-01T08:39:42.0877088Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0877623Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0878556Z # Subtest: strike damages once; exact danger edge is safe and epsilon inside is hit
+deploy	Run npm test	2026-12-01T08:39:42.0879836Z ok 114 - strike damages once; exact danger edge is safe and epsilon inside is hit
+deploy	Run npm test	2026-12-01T08:39:42.0880711Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0881594Z   duration_ms: 0.623477
+deploy	Run npm test	2026-12-01T08:39:42.0882176Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0882707Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0883560Z # Subtest: dodge invulnerability protects the execution tick, then expires
+deploy	Run npm test	2026-12-01T08:39:42.0884876Z ok 115 - dodge invulnerability protects the execution tick, then expires
+deploy	Run npm test	2026-12-01T08:39:42.0885939Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0886504Z   duration_ms: 0.288279
+deploy	Run npm test	2026-12-01T08:39:42.0887117Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0887661Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0888860Z # Subtest: feints train without damage, evade-and-switch exposes, bonus is awarded once per round
+deploy	Run npm test	2026-12-01T08:39:42.0890380Z ok 116 - feints train without damage, evade-and-switch exposes, bonus is awarded once per round
+deploy	Run npm test	2026-12-01T08:39:42.0891449Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0892058Z   duration_ms: 0.982258
+deploy	Run npm test	2026-12-01T08:39:42.0892650Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0893134Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0908873Z # Subtest: latest valid action replaces earlier mismatch; no reward from arbitrary earlier key press
+deploy	Run npm test	2026-12-01T08:39:42.0911464Z ok 117 - latest valid action replaces earlier mismatch; no reward from arbitrary earlier key press
+deploy	Run npm test	2026-12-01T08:39:42.0912968Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0914124Z   duration_ms: 0.976368
+deploy	Run npm test	2026-12-01T08:39:42.0915274Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0915842Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0916802Z # Subtest: low confidence or too few samples at lock cannot qualify for betrayal
+deploy	Run npm test	2026-12-01T08:39:42.0918086Z ok 118 - low confidence or too few samples at lock cannot qualify for betrayal
+deploy	Run npm test	2026-12-01T08:39:42.0918992Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0919537Z   duration_ms: 1.032242
+deploy	Run npm test	2026-12-01T08:39:42.0920139Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0920681Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0921510Z # Subtest: attacks honor exact reach and never award a missed bonus
+deploy	Run npm test	2026-12-01T08:39:42.0922610Z ok 119 - attacks honor exact reach and never award a missed bonus
+deploy	Run npm test	2026-12-01T08:39:42.0923397Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0923941Z   duration_ms: 0.185818
+deploy	Run npm test	2026-12-01T08:39:42.0925294Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0925910Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0926804Z # Subtest: three minute timeout, defeat, victory and terminal immutability
+deploy	Run npm test	2026-12-01T08:39:42.0928030Z ok 120 - three minute timeout, defeat, victory and terminal immutability
+deploy	Run npm test	2026-12-01T08:39:42.0928894Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0929426Z   duration_ms: 23.44277
+deploy	Run npm test	2026-12-01T08:39:42.0930009Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0930541Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0932130Z # Subtest: complete legal matches: practiced deception takes 120–180s; repetitive attacking loses
+deploy	Run npm test	2026-12-01T08:39:42.0933943Z ok 121 - complete legal matches: practiced deception takes 120–180s; repetitive attacking loses
+deploy	Run npm test	2026-12-01T08:39:42.0937637Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0938211Z   duration_ms: 20.655233
+deploy	Run npm test	2026-12-01T08:39:42.0938819Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0939363Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0973844Z # Subtest: held attack and feint still respect cooldowns and retain full match pacing
+deploy	Run npm test	2026-12-01T08:39:42.0975352Z ok 122 - held attack and feint still respect cooldowns and retain full match pacing
+deploy	Run npm test	2026-12-01T08:39:42.0987534Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0988183Z   duration_ms: 15.762654
+deploy	Run npm test	2026-12-01T08:39:42.0988864Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0989468Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0990686Z # Subtest: audio construction has no device side effects, settings clamp, and disposal works before unlock
+deploy	Run npm test	2026-12-01T08:39:42.0992400Z ok 123 - audio construction has no device side effects, settings clamp, and disposal works before unlock
+deploy	Run npm test	2026-12-01T08:39:42.0993508Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.0994208Z   duration_ms: 2.047513
+deploy	Run npm test	2026-12-01T08:39:42.0995182Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.0995939Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.0997406Z # Subtest: full heavy preparation sounds once per real hold, never once per render
+deploy	Run npm test	2026-12-01T08:39:42.0999036Z ok 124 - full heavy preparation sounds once per real hold, never once per render
+deploy	Run npm test	2026-12-01T08:39:42.1000617Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.1001617Z   duration_ms: 1.603892
+deploy	Run npm test	2026-12-01T08:39:42.1002631Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.1003725Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.1006080Z # Subtest: adapter emits actual hit/miss/defense/proof cues once across renders and moving history windows
+deploy	Run npm test	2026-12-01T08:39:42.1013811Z ok 125 - adapter emits actual hit/miss/defense/proof cues once across renders and moving history windows
+deploy	Run npm test	2026-12-01T08:39:42.1015420Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.1016236Z   duration_ms: 1.152818
+deploy	Run npm test	2026-12-01T08:39:42.1017267Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.1018095Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.1019374Z # Subtest: pause prevents cue playback and new game tick resets adapter identities
+deploy	Run npm test	2026-12-01T08:39:42.1020911Z ok 126 - pause prevents cue playback and new game tick resets adapter identities
+deploy	Run npm test	2026-12-01T08:39:42.1022065Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.1023011Z   duration_ms: 0.340077
+deploy	Run npm test	2026-12-01T08:39:42.1023896Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.1024932Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.1026691Z # Subtest: real heavy and ultimate impacts, utility fields, and frozen warnings keep distinct deduplicated cues
+deploy	Run npm test	2026-12-01T08:39:42.1046778Z ok 127 - real heavy and ultimate impacts, utility fields, and frozen warnings keep distinct deduplicated cues
+deploy	Run npm test	2026-12-01T08:39:42.1052294Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.1053004Z   duration_ms: 0.529961
+deploy	Run npm test	2026-12-01T08:39:42.1056250Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.1090070Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.3496326Z # Subtest: held heavy has a bounded preparation state without invented hits or action samples
+deploy	Run npm test	2026-12-01T08:39:42.3526654Z ok 128 - held heavy has a bounded preparation state without invented hits or action samples
+deploy	Run npm test	2026-12-01T08:39:42.3534879Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.3554963Z   duration_ms: 6.77414
+deploy	Run npm test	2026-12-01T08:39:42.3585198Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.3615181Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.3625361Z # Subtest: release, guard, dodge, and hurt interrupt visual charge without auto-releasing an attack
+deploy	Run npm test	2026-12-01T08:39:42.3667419Z ok 129 - release, guard, dodge, and hurt interrupt visual charge without auto-releasing an attack
+deploy	Run npm test	2026-12-01T08:39:42.3694958Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.3734913Z   duration_ms: 3.997122
+deploy	Run npm test	2026-12-01T08:39:42.3743183Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.3790460Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.3825963Z # Subtest: the 31/32-tick full-charge boundary and interruption use the same state as actual release damage
+deploy	Run npm test	2026-12-01T08:39:42.3830144Z ok 130 - the 31/32-tick full-charge boundary and interruption use the same state as actual release damage
+deploy	Run npm test	2026-12-01T08:39:42.3831477Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.3832303Z   duration_ms: 1.648666
+deploy	Run npm test	2026-12-01T08:39:42.3833178Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.3833993Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8045939Z # Subtest: court records current/completed paths and closes exit in neutral menu state
+deploy	Run npm test	2026-12-01T08:39:42.8065421Z ok 131 - court records current/completed paths and closes exit in neutral menu state
+deploy	Run npm test	2026-12-01T08:39:42.8095850Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8096294Z   duration_ms: 150.373991
+deploy	Run npm test	2026-12-01T08:39:42.8096762Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8097121Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8436589Z # {"course":"actual-Q-learning-demo","seconds":150,"updates":30,"before":{"attempts":8,"hits":2,"successRate":0.25,"evades":6,"seed":6120707,"policyUpdatesBefore":15,"policyUpdatesAfter":15,"unseenPositions":8},"after":{"attempts":8,"hits":4,"successRate":0.5,"evades":4,"seed":6120707,"policyUpdatesBefore":30,"policyUpdatesAfter":30,"unseenPositions":8},"states":8}
+deploy	Run npm test	2026-12-01T08:39:42.8491781Z # Subtest: heldout cases are independently seeded, fixed, and translated from training layout
+deploy	Run npm test	2026-12-01T08:39:42.8517057Z ok 132 - heldout cases are independently seeded, fixed, and translated from training layout
+deploy	Run npm test	2026-12-01T08:39:42.8565316Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8625295Z   duration_ms: 2.27041
+deploy	Run npm test	2026-12-01T08:39:42.8655047Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8685368Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8746078Z # Subtest: single training genuinely updates one state; frozen replay cannot train, append samples or accept user interference
+deploy	Run npm test	2026-12-01T08:39:42.8748169Z ok 133 - single training genuinely updates one state; frozen replay cannot train, append samples or accept user interference
+deploy	Run npm test	2026-12-01T08:39:42.8775267Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8805330Z   duration_ms: 65.48771
+deploy	Run npm test	2026-12-01T08:39:42.8815101Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8836475Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8865722Z # Subtest: full 150-second demo compares actual collision scores with unchanged frozen policies
+deploy	Run npm test	2026-12-01T08:39:42.8895374Z ok 134 - full 150-second demo compares actual collision scores with unchanged frozen policies
+deploy	Run npm test	2026-12-01T08:39:42.8896201Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8896566Z   duration_ms: 31.883629
+deploy	Run npm test	2026-12-01T08:39:42.8896979Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8897321Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8898297Z # Subtest: repeating only one habit after first replay does not get a scripted improvement
+deploy	Run npm test	2026-12-01T08:39:42.8899538Z ok 135 - repeating only one habit after first replay does not get a scripted improvement
+deploy	Run npm test	2026-12-01T08:39:42.8900263Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8900605Z   duration_ms: 32.151864
+deploy	Run npm test	2026-12-01T08:39:42.8901005Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8901342Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8902142Z # Subtest: gentle course completes at 180 seconds without the legacy timeout interrupting it
+deploy	Run npm test	2026-12-01T08:39:42.8903376Z ok 136 - gentle course completes at 180 seconds without the legacy timeout interrupting it
+deploy	Run npm test	2026-12-01T08:39:42.8904113Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8904609Z   duration_ms: 20.14043
+deploy	Run npm test	2026-12-01T08:39:42.8904997Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8905338Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8906259Z # Subtest: passive manual learners finish standard and gentle courses without shield ending the lesson
+deploy	Run npm test	2026-12-01T08:39:42.8907717Z ok 137 - passive manual learners finish standard and gentle courses without shield ending the lesson
+deploy	Run npm test	2026-12-01T08:39:42.8908647Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8909001Z   duration_ms: 23.847091
+deploy	Run npm test	2026-12-01T08:39:42.8909393Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8909719Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8910558Z # Subtest: manual training preserves four legal moves, cooldowns and genuine action observations
+deploy	Run npm test	2026-12-01T08:39:42.8911862Z ok 138 - manual training preserves four legal moves, cooldowns and genuine action observations
+deploy	Run npm test	2026-12-01T08:39:42.8912665Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8913021Z   duration_ms: 0.728103
+deploy	Run npm test	2026-12-01T08:39:42.8913436Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8913798Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8914820Z # Subtest: a warning freezes Q choice and target while later movement changes only the real outcome
+deploy	Run npm test	2026-12-01T08:39:42.8916130Z ok 139 - a warning freezes Q choice and target while later movement changes only the real outcome
+deploy	Run npm test	2026-12-01T08:39:42.8916913Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8917256Z   duration_ms: 0.465111
+deploy	Run npm test	2026-12-01T08:39:42.8917645Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8917975Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8918863Z # Subtest: stage transitions visibly renew the experimental shield, and terminal states stop changing
+deploy	Run npm test	2026-12-01T08:39:42.8920667Z ok 140 - stage transitions visibly renew the experimental shield, and terminal states stop changing
+deploy	Run npm test	2026-12-01T08:39:42.8921485Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8921824Z   duration_ms: 6.285214
+deploy	Run npm test	2026-12-01T08:39:42.8922207Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8922537Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8923484Z # Subtest: incomplete defeat and time limit produce honest separate end states without fabricated test scores
+deploy	Run npm test	2026-12-01T08:39:42.8945525Z ok 141 - incomplete defeat and time limit produce honest separate end states without fabricated test scores
+deploy	Run npm test	2026-12-01T08:39:42.8946441Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8946810Z   duration_ms: 1.143561
+deploy	Run npm test	2026-12-01T08:39:42.8947223Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8947601Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8948361Z # Subtest: Q learning uses the actual Bellman TD update including next-state value
+deploy	Run npm test	2026-12-01T08:39:42.8949489Z ok 142 - Q learning uses the actual Bellman TD update including next-state value
+deploy	Run npm test	2026-12-01T08:39:42.8950223Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8950579Z   duration_ms: 14.53628
+deploy	Run npm test	2026-12-01T08:39:42.8950985Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8951330Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8952122Z # Subtest: seeded epsilon exploration is reproducible and really selects alternative actions
+deploy	Run npm test	2026-12-01T08:39:42.8953392Z ok 143 - seeded epsilon exploration is reproducible and really selects alternative actions
+deploy	Run npm test	2026-12-01T08:39:42.8954720Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8955085Z   duration_ms: 2.590219
+deploy	Run npm test	2026-12-01T08:39:42.8955487Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8955880Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8956701Z # Subtest: frozen evaluation changes neither Q table, visits, update count nor training RNG
+deploy	Run npm test	2026-12-01T08:39:42.8957930Z ok 144 - frozen evaluation changes neither Q table, visits, update count nor training RNG
+deploy	Run npm test	2026-12-01T08:39:42.8958700Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8959071Z   duration_ms: 0.880138
+deploy	Run npm test	2026-12-01T08:39:42.8959485Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8959818Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8960697Z # Subtest: state representation shares relative situations without storing absolute coordinates
+deploy	Run npm test	2026-12-01T08:39:42.8962112Z ok 145 - state representation shares relative situations without storing absolute coordinates
+deploy	Run npm test	2026-12-01T08:39:42.8962930Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8963291Z   duration_ms: 0.252853
+deploy	Run npm test	2026-12-01T08:39:42.8963694Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8964039Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8964952Z # Subtest: table snapshots are defensive and invalid reward is rejected
+deploy	Run npm test	2026-12-01T08:39:42.8965957Z ok 146 - table snapshots are defensive and invalid reward is rejected
+deploy	Run npm test	2026-12-01T08:39:42.8966617Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8966996Z   duration_ms: 0.512539
+deploy	Run npm test	2026-12-01T08:39:42.8967401Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8967741Z   ...
+deploy	Run npm test	2026-12-01T08:39:42.8968282Z # Subtest: seeded random stream is stable and bounded
+deploy	Run npm test	2026-12-01T08:39:42.8969040Z ok 147 - seeded random stream is stable and bounded
+deploy	Run npm test	2026-12-01T08:39:42.8969584Z   ---
+deploy	Run npm test	2026-12-01T08:39:42.8969933Z   duration_ms: 1.242656
+deploy	Run npm test	2026-12-01T08:39:42.8970357Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:42.8970708Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2195999Z # Subtest: normalization centers XZ, grounds feet and scales visible height without flattening hierarchy
+deploy	Run npm test	2026-12-01T08:39:43.2225951Z ok 148 - normalization centers XZ, grounds feet and scales visible height without flattening hierarchy
+deploy	Run npm test	2026-12-01T08:39:43.2227132Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2227660Z   duration_ms: 6.045365
+deploy	Run npm test	2026-12-01T08:39:43.2228220Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2228686Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2229702Z # Subtest: Mixamo-prefixed one-shots advance without restarting on repeated render state updates
+deploy	Run npm test	2026-12-01T08:39:43.2231257Z ok 149 - Mixamo-prefixed one-shots advance without restarting on repeated render state updates
+deploy	Run npm test	2026-12-01T08:39:43.2232224Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2232705Z   duration_ms: 8.812145
+deploy	Run npm test	2026-12-01T08:39:43.2233257Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2233703Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2234987Z # Subtest: run loops and missing action falls back to idle; no clips still display a normalized actor
+deploy	Run npm test	2026-12-01T08:39:43.2236980Z ok 150 - run loops and missing action falls back to idle; no clips still display a normalized actor
+deploy	Run npm test	2026-12-01T08:39:43.2237907Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2238364Z   duration_ms: 2.887855
+deploy	Run npm test	2026-12-01T08:39:43.2238856Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2239271Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2239988Z # Subtest: dispose releases shared GPU resources once and is idempotent
+deploy	Run npm test	2026-12-01T08:39:43.2240931Z ok 151 - dispose releases shared GPU resources once and is idempotent
+deploy	Run npm test	2026-12-01T08:39:43.2241582Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2242015Z   duration_ms: 1.881862
+deploy	Run npm test	2026-12-01T08:39:43.2242486Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2242911Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2243612Z # Subtest: invalid model configuration rejects before a network load
+deploy	Run npm test	2026-12-01T08:39:43.2244751Z ok 152 - invalid model configuration rejects before a network load
+deploy	Run npm test	2026-12-01T08:39:43.2245392Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2245781Z   duration_ms: 0.564396
+deploy	Run npm test	2026-12-01T08:39:43.2246228Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2246654Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2247630Z # Subtest: one-shot playback adapts to combat duration without changing collision timing or restarting each render
+deploy	Run npm test	2026-12-01T08:39:43.2249229Z ok 153 - one-shot playback adapts to combat duration without changing collision timing or restarting each render
+deploy	Run npm test	2026-12-01T08:39:43.2250217Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2250667Z   duration_ms: 2.030591
+deploy	Run npm test	2026-12-01T08:39:43.2251612Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2252077Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2253015Z # Subtest: consecutive identical moves restart by action identity without restarting each render
+deploy	Run npm test	2026-12-01T08:39:43.2254645Z ok 154 - consecutive identical moves restart by action identity without restarting each render
+deploy	Run npm test	2026-12-01T08:39:43.2255558Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2256077Z   duration_ms: 4.279521
+deploy	Run npm test	2026-12-01T08:39:43.2256671Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2257137Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2258228Z # Subtest: defensive and skill base states select their own clips ahead of similarly named counter and follow-up clips
+deploy	Run npm test	2026-12-01T08:39:43.2259898Z ok 155 - defensive and skill base states select their own clips ahead of similarly named counter and follow-up clips
+deploy	Run npm test	2026-12-01T08:39:43.2260942Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2261412Z   duration_ms: 1.487304
+deploy	Run npm test	2026-12-01T08:39:43.2261946Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2262495Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2263323Z # Subtest: charge and guarded locomotion are looping poses rather than release attacks
+deploy	Run npm test	2026-12-01T08:39:43.2264981Z ok 156 - charge and guarded locomotion are looping poses rather than release attacks
+deploy	Run npm test	2026-12-01T08:39:43.2265939Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2266456Z   duration_ms: 1.971561
+deploy	Run npm test	2026-12-01T08:39:43.2267009Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2267502Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2268453Z # Subtest: grip corrective changes only weighted distal hand morph and restores source geometry
+deploy	Run npm test	2026-12-01T08:39:43.2269856Z ok 157 - grip corrective changes only weighted distal hand morph and restores source geometry
+deploy	Run npm test	2026-12-01T08:39:43.2270799Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2271315Z   duration_ms: 2.33452
+deploy	Run npm test	2026-12-01T08:39:43.2271933Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2272388Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2273416Z # Subtest: piecewise contact timing preserves both authored strikes even when attack recovery changes
+deploy	Run npm test	2026-12-01T08:39:43.2275074Z ok 158 - piecewise contact timing preserves both authored strikes even when attack recovery changes
+deploy	Run npm test	2026-12-01T08:39:43.2276057Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2276547Z   duration_ms: 1.337163
+deploy	Run npm test	2026-12-01T08:39:43.2277034Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2277509Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2278651Z # Subtest: one-hit enemy plans select the base clip and audit follow-ups select an Echo with both contacts mapped
+deploy	Run npm test	2026-12-01T08:39:43.2280266Z ok 159 - one-hit enemy plans select the base clip and audit follow-ups select an Echo with both contacts mapped
+deploy	Run npm test	2026-12-01T08:39:43.2281268Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2281773Z   duration_ms: 1.476724
+deploy	Run npm test	2026-12-01T08:39:43.2282354Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2282836Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2284694Z # Subtest: missing legacy follow-up metadata is reported as a count mismatch instead of silently dropping a contact
+deploy	Run npm test	2026-12-01T08:39:43.2326127Z ok 160 - missing legacy follow-up metadata is reported as a count mismatch instead of silently dropping a contact
+deploy	Run npm test	2026-12-01T08:39:43.2351032Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2355106Z   duration_ms: 0.861252
+deploy	Run npm test	2026-12-01T08:39:43.2356025Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2356794Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.2358424Z # Subtest: ending diagnostics expose read-only clip time, continue past .45 seconds and clamp at the full terminal pose
+deploy	Run npm test	2026-12-01T08:39:43.2360182Z ok 161 - ending diagnostics expose read-only clip time, continue past .45 seconds and clamp at the full terminal pose
+deploy	Run npm test	2026-12-01T08:39:43.2361470Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.2362200Z   duration_ms: 1.356219
+deploy	Run npm test	2026-12-01T08:39:43.2363116Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.2363439Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.4706249Z # Subtest: ground sampling freezes bind-foot membership then applies real morph, skin and world transforms
+deploy	Run npm test	2026-12-01T08:39:43.4708354Z ok 162 - ground sampling freezes bind-foot membership then applies real morph, skin and world transforms
+deploy	Run npm test	2026-12-01T08:39:43.4735437Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.4765398Z   duration_ms: 5.297527
+deploy	Run npm test	2026-12-01T08:39:43.4795172Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.4795844Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.4826392Z # Subtest: dynamic locomotion blends world foot goals without sinking skinned soles at partial startup weights
+deploy	Run npm test	2026-12-01T08:39:43.4856041Z ok 163 - dynamic locomotion blends world foot goals without sinking skinned soles at partial startup weights
+deploy	Run npm test	2026-12-01T08:39:43.4885187Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.4885837Z   duration_ms: 38.559115
+deploy	Run npm test	2026-12-01T08:39:43.4915064Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.4945434Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.6826050Z # Subtest: run plants its supporting feet under real four-direction displacement, including reversals
+deploy	Run npm test	2026-12-01T08:39:43.6831801Z ok 164 - run plants its supporting feet under real four-direction displacement, including reversals
+deploy	Run npm test	2026-12-01T08:39:43.6832953Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.6833543Z   duration_ms: 128.225971
+deploy	Run npm test	2026-12-01T08:39:43.6834048Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.6834728Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.6835756Z # Subtest: guard-move plants its supporting feet under real four-direction displacement, including reversals
+deploy	Run npm test	2026-12-01T08:39:43.6848849Z ok 165 - guard-move plants its supporting feet under real four-direction displacement, including reversals
+deploy	Run npm test	2026-12-01T08:39:43.6849930Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.6850460Z   duration_ms: 29.920105
+deploy	Run npm test	2026-12-01T08:39:43.6851008Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.6851520Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.6852636Z # Subtest: locomotion releases to the original pose after stopping and does not accumulate a pelvis offset
+deploy	Run npm test	2026-12-01T08:39:43.6858958Z ok 166 - locomotion releases to the original pose after stopping and does not accumulate a pelvis offset
+deploy	Run npm test	2026-12-01T08:39:43.6860031Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.6860563Z   duration_ms: 7.284715
+deploy	Run npm test	2026-12-01T08:39:43.6861112Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.6861626Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.6877208Z # Subtest: run to attack1 gives the new action its authored arms before first contact
+deploy	Run npm test	2026-12-01T08:39:43.6883071Z ok 167 - run to attack1 gives the new action its authored arms before first contact
+deploy	Run npm test	2026-12-01T08:39:43.6884079Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.6884902Z   duration_ms: 5.5774
+deploy	Run npm test	2026-12-01T08:39:43.6885471Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.6885972Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.6921926Z # Subtest: guard-move to parry gives the new action its authored arms before first contact
+deploy	Run npm test	2026-12-01T08:39:43.6938777Z ok 168 - guard-move to parry gives the new action its authored arms before first contact
+deploy	Run npm test	2026-12-01T08:39:43.7026453Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.7065303Z   duration_ms: 3.644392
+deploy	Run npm test	2026-12-01T08:39:43.7076045Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.7076570Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.7077652Z # Subtest: guard-move to parry-counter gives the new action its authored arms before first contact
+deploy	Run npm test	2026-12-01T08:39:43.7079095Z ok 169 - guard-move to parry-counter gives the new action its authored arms before first contact
+deploy	Run npm test	2026-12-01T08:39:43.7080471Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.7080986Z   duration_ms: 3.159986
+deploy	Run npm test	2026-12-01T08:39:43.7081547Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.7082045Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.7082972Z # Subtest: run to hit gives the new action its authored arms before first contact
+deploy	Run npm test	2026-12-01T08:39:43.7084285Z ok 170 - run to hit gives the new action its authored arms before first contact
+deploy	Run npm test	2026-12-01T08:39:43.7085656Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.7086271Z   duration_ms: 3.643249
+deploy	Run npm test	2026-12-01T08:39:43.7086907Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.7087485Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.7088790Z # Subtest: run-to-light restores procedural bones before newly bound animation tracks capture their blend baseline
+deploy	Run npm test	2026-12-01T08:39:43.7090560Z ok 171 - run-to-light restores procedural bones before newly bound animation tracks capture their blend baseline
+deploy	Run npm test	2026-12-01T08:39:43.7091727Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.7092242Z   duration_ms: 4.954554
+deploy	Run npm test	2026-12-01T08:39:43.7092800Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.7093326Z   ...
+deploy	Run npm test	2026-12-01T08:39:43.9536612Z # Subtest: V12 authored short blend reaches the attack before contact and phase follows retimed source time
+deploy	Run npm test	2026-12-01T08:39:43.9555820Z ok 172 - V12 authored short blend reaches the attack before contact and phase follows retimed source time
+deploy	Run npm test	2026-12-01T08:39:43.9565427Z   ---
+deploy	Run npm test	2026-12-01T08:39:43.9566182Z   duration_ms: 14.247619
+deploy	Run npm test	2026-12-01T08:39:43.9567524Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:43.9568253Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0054278Z # Subtest: lesson victory cannot become a false memory of escaping the court
+deploy	Run npm test	2026-12-01T08:39:44.0115928Z ok 173 - lesson victory cannot become a false memory of escaping the court
+deploy	Run npm test	2026-12-01T08:39:44.0173808Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0235856Z   duration_ms: 1.600476
+deploy	Run npm test	2026-12-01T08:39:44.0289332Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0368912Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0395646Z # Subtest: negated cooperation earns no trust and threats override friendly words
+deploy	Run npm test	2026-12-01T08:39:44.0406480Z ok 174 - negated cooperation earns no trust and threats override friendly words
+deploy	Run npm test	2026-12-01T08:39:44.0435268Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0455118Z   duration_ms: 0.885847
+deploy	Run npm test	2026-12-01T08:39:44.0555540Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0575272Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0585410Z # Subtest: repeated live game actions are refused even after persistent memory is cleared
+deploy	Run npm test	2026-12-01T08:39:44.0623967Z ok 175 - repeated live game actions are refused even after persistent memory is cleared
+deploy	Run npm test	2026-12-01T08:39:44.0625163Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0625676Z   duration_ms: 0.412182
+deploy	Run npm test	2026-12-01T08:39:44.0626187Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0626728Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0627646Z # Subtest: NPC proposals cannot bypass actual permissions, evidence or character ownership
+deploy	Run npm test	2026-12-01T08:39:44.0629094Z ok 176 - NPC proposals cannot bypass actual permissions, evidence or character ownership
+deploy	Run npm test	2026-12-01T08:39:44.0629993Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0630500Z   duration_ms: 0.349264
+deploy	Run npm test	2026-12-01T08:39:44.0631007Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0631491Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0632606Z # Subtest: relationship and actual game progress jointly unlock clue delivery, and only applied callbacks set flags
+deploy	Run npm test	2026-12-01T08:39:44.0634539Z ok 177 - relationship and actual game progress jointly unlock clue delivery, and only applied callbacks set flags
+deploy	Run npm test	2026-12-01T08:39:44.0635565Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0636055Z   duration_ms: 1.527539
+deploy	Run npm test	2026-12-01T08:39:44.0636550Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0637043Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0637961Z # Subtest: persistent memories are isolated, bounded, versioned and never replay engine actions
+deploy	Run npm test	2026-12-01T08:39:44.0639359Z ok 178 - persistent memories are isolated, bounded, versioned and never replay engine actions
+deploy	Run npm test	2026-12-01T08:39:44.0640244Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0640750Z   duration_ms: 1.622357
+deploy	Run npm test	2026-12-01T08:39:44.0641216Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0641686Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0642499Z # Subtest: offline fallback respects explicit refusal of clue delivery or review
+deploy	Run npm test	2026-12-01T08:39:44.0643745Z ok 179 - offline fallback respects explicit refusal of clue delivery or review
+deploy	Run npm test	2026-12-01T08:39:44.0645166Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0645653Z   duration_ms: 2.788941
+deploy	Run npm test	2026-12-01T08:39:44.0646163Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0646674Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0647648Z # Subtest: broken JSON and provider failures visibly fall back without claiming model provenance
+deploy	Run npm test	2026-12-01T08:39:44.0649087Z ok 180 - broken JSON and provider failures visibly fall back without claiming model provenance
+deploy	Run npm test	2026-12-01T08:39:44.0650003Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0650478Z   duration_ms: 5.176339
+deploy	Run npm test	2026-12-01T08:39:44.0650967Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0651452Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0652281Z # Subtest: an aborted upstream request returns explicit cancellation provenance
+deploy	Run npm test	2026-12-01T08:39:44.0653503Z ok 181 - an aborted upstream request returns explicit cancellation provenance
+deploy	Run npm test	2026-12-01T08:39:44.0654271Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0655043Z   duration_ms: 0.710079
+deploy	Run npm test	2026-12-01T08:39:44.0655570Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0656060Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0657263Z # Subtest: model proposals remain model provenance for independent world rejection; false execution falls back explicitly
+deploy	Run npm test	2026-12-01T08:39:44.0659131Z ok 182 - model proposals remain model provenance for independent world rejection; false execution falls back explicitly
+deploy	Run npm test	2026-12-01T08:39:44.0660202Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0660706Z   duration_ms: 1.735909
+deploy	Run npm test	2026-12-01T08:39:44.0661496Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0662000Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0662916Z # Subtest: NPC server validates game snapshots, bounds messages and rejects unknown actions
+deploy	Run npm test	2026-12-01T08:39:44.0664299Z ok 183 - NPC server validates game snapshots, bounds messages and rejects unknown actions
+deploy	Run npm test	2026-12-01T08:39:44.0665395Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0665880Z   duration_ms: 0.567392
+deploy	Run npm test	2026-12-01T08:39:44.0666379Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0666857Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0667736Z # Subtest: offline mode stays explicit; cross-site prompts cannot enter the local API
+deploy	Run npm test	2026-12-01T08:39:44.0669039Z ok 184 - offline mode stays explicit; cross-site prompts cannot enter the local API
+deploy	Run npm test	2026-12-01T08:39:44.0669874Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0670364Z   duration_ms: 87.841917
+deploy	Run npm test	2026-12-01T08:39:44.0670869Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0671347Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0672314Z # Subtest: OpenAI NPC mode keeps its key server-side and passes memories/game as quoted data
+deploy	Run npm test	2026-12-01T08:39:44.0673690Z ok 185 - OpenAI NPC mode keeps its key server-side and passes memories/game as quoted data
+deploy	Run npm test	2026-12-01T08:39:44.0674777Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0675281Z   duration_ms: 21.568869
+deploy	Run npm test	2026-12-01T08:39:44.0675795Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0676273Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.0677213Z # Subtest: Ollama uses the local chat schema without a key; invalid model output falls back visibly
+deploy	Run npm test	2026-12-01T08:39:44.0678673Z ok 186 - Ollama uses the local chat schema without a key; invalid model output falls back visibly
+deploy	Run npm test	2026-12-01T08:39:44.0679565Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.0680060Z   duration_ms: 16.853531
+deploy	Run npm test	2026-12-01T08:39:44.0680556Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.0681035Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.1316225Z # Subtest: LOD rebuild handles interleaved data, compacts unused vertices and preserves embedded texture bytes
+deploy	Run npm test	2026-12-01T08:39:44.1342929Z ok 187 - LOD rebuild handles interleaved data, compacts unused vertices and preserves embedded texture bytes
+deploy	Run npm test	2026-12-01T08:39:44.1344212Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.1344946Z   duration_ms: 22.880709
+deploy	Run npm test	2026-12-01T08:39:44.1345653Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.1347963Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6171057Z # Subtest: protocol inscriptions retain bounded geometry, freeze at a fixed tick and clear when time restarts
+deploy	Run npm test	2026-12-01T08:39:44.6173168Z ok 188 - protocol inscriptions retain bounded geometry, freeze at a fixed tick and clear when time restarts
+deploy	Run npm test	2026-12-01T08:39:44.6174652Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6175499Z   duration_ms: 16.917957
+deploy	Run npm test	2026-12-01T08:39:44.6176386Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6177025Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6178221Z # Subtest: field range uses a radius-exact boundary and every scan/grid/angle stays inside logical circle
+deploy	Run npm test	2026-12-01T08:39:44.6180504Z ok 189 - field range uses a radius-exact boundary and every scan/grid/angle stays inside logical circle
+deploy	Run npm test	2026-12-01T08:39:44.6181714Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6182396Z   duration_ms: 13.694363
+deploy	Run npm test	2026-12-01T08:39:44.6182858Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6183213Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6456602Z # Subtest: record zone captures only supplied real actions, bounds truth/evidence, and never generates passive damage
+deploy	Run npm test	2026-12-01T08:39:44.6459231Z ok 190 - record zone captures only supplied real actions, bounds truth/evidence, and never generates passive damage
+deploy	Run npm test	2026-12-01T08:39:44.6460680Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6461373Z   duration_ms: 3.319814
+deploy	Run npm test	2026-12-01T08:39:44.6462064Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6462722Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6464012Z # Subtest: veil preserves actual truth while hiding new observations and overlap does not leak into prediction
+deploy	Run npm test	2026-12-01T08:39:44.6466098Z ok 191 - veil preserves actual truth while hiding new observations and overlap does not leak into prediction
+deploy	Run npm test	2026-12-01T08:39:44.6467355Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6467999Z   duration_ms: 1.892111
+deploy	Run npm test	2026-12-01T08:39:44.6468680Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6469288Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6470574Z # Subtest: independent frequency prediction requires three fresh samples and dominance .6, snapshots are frozen
+deploy	Run npm test	2026-12-01T08:39:44.6472991Z ok 192 - independent frequency prediction requires three fresh samples and dominance .6, snapshots are frozen
+deploy	Run npm test	2026-12-01T08:39:44.6474203Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6474990Z   duration_ms: 0.938818
+deploy	Run npm test	2026-12-01T08:39:44.6475645Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6476270Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6477477Z # Subtest: a real final changed action and executed zero-damage threatened plan issues exactly one proof
+deploy	Run npm test	2026-12-01T08:39:44.6479253Z ok 193 - a real final changed action and executed zero-damage threatened plan issues exactly one proof
+deploy	Run npm test	2026-12-01T08:39:44.6480399Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6481069Z   duration_ms: 0.782484
+deploy	Run npm test	2026-12-01T08:39:44.6481768Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6482343Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6483518Z # Subtest: invalid outcomes, no actual later record, reverted behavior, and late retries cannot issue proofs
+deploy	Run npm test	2026-12-01T08:39:44.6485452Z ok 194 - invalid outcomes, no actual later record, reverted behavior, and late retries cannot issue proofs
+deploy	Run npm test	2026-12-01T08:39:44.6486619Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6487166Z   duration_ms: 3.020865
+deploy	Run npm test	2026-12-01T08:39:44.6487732Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6488312Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6489419Z # Subtest: actual proof consumption authorizes one layer per batch; old-layer proofs cannot skip locks
+deploy	Run npm test	2026-12-01T08:39:44.6491056Z ok 195 - actual proof consumption authorizes one layer per batch; old-layer proofs cannot skip locks
+deploy	Run npm test	2026-12-01T08:39:44.6492041Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6492556Z   duration_ms: 1.415981
+deploy	Run npm test	2026-12-01T08:39:44.6493116Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6493609Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6495301Z # Subtest: stage-gated successful deception still issues consumable proof but grants no premature authorization
+deploy	Run npm test	2026-12-01T08:39:44.6497053Z ok 196 - stage-gated successful deception still issues consumable proof but grants no premature authorization
+deploy	Run npm test	2026-12-01T08:39:44.6498083Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6498609Z   duration_ms: 0.529872
+deploy	Run npm test	2026-12-01T08:39:44.6499198Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6499722Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6500809Z # Subtest: a leftover first-layer proof remains damage-only after another proof authorizes that layer
+deploy	Run npm test	2026-12-01T08:39:44.6502359Z ok 197 - a leftover first-layer proof remains damage-only after another proof authorizes that layer
+deploy	Run npm test	2026-12-01T08:39:44.6503391Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6503882Z   duration_ms: 0.615362
+deploy	Run npm test	2026-12-01T08:39:44.6504641Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6505197Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6506370Z # Subtest: field cap and replay are deterministic; fields have no automatic pairing, pulses or attached status
+deploy	Run npm test	2026-12-01T08:39:44.6508122Z ok 198 - field cap and replay are deterministic; fields have no automatic pairing, pulses or attached status
+deploy	Run npm test	2026-12-01T08:39:44.6509572Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6510112Z   duration_ms: 45.357881
+deploy	Run npm test	2026-12-01T08:39:44.6510697Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6511221Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6512226Z # Subtest: missing key falls back; malformed histories and cross-site requests are rejected
+deploy	Run npm test	2026-12-01T08:39:44.6513660Z ok 199 - missing key falls back; malformed histories and cross-site requests are rejected
+deploy	Run npm test	2026-12-01T08:39:44.6514808Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6515343Z   duration_ms: 91.365083
+deploy	Run npm test	2026-12-01T08:39:44.6515939Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6516454Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6517391Z # Subtest: model result is validated; API key stays in server-to-provider request
+deploy	Run npm test	2026-12-01T08:39:44.6518694Z ok 200 - model result is validated; API key stays in server-to-provider request
+deploy	Run npm test	2026-12-01T08:39:44.6519589Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6520125Z   duration_ms: 16.87683
+deploy	Run npm test	2026-12-01T08:39:44.6520708Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6521271Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6522093Z # Subtest: provider failure and malformed model output fall back
+deploy	Run npm test	2026-12-01T08:39:44.6523131Z ok 201 - provider failure and malformed model output fall back
+deploy	Run npm test	2026-12-01T08:39:44.6523906Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.6525226Z   duration_ms: 15.396379
+deploy	Run npm test	2026-12-01T08:39:44.6525872Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.6526383Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.6998896Z # Subtest: body separation without movement input cannot invent a voluntary action sample
+deploy	Run npm test	2026-12-01T08:39:44.7002302Z ok 202 - body separation without movement input cannot invent a voluntary action sample
+deploy	Run npm test	2026-12-01T08:39:44.7003575Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.7004217Z   duration_ms: 4.513549
+deploy	Run npm test	2026-12-01T08:39:44.7004917Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.7005205Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.7010268Z # Subtest: a genuine voluntary advance is still observed and recorded
+deploy	Run npm test	2026-12-01T08:39:44.7012821Z ok 203 - a genuine voluntary advance is still observed and recorded
+deploy	Run npm test	2026-12-01T08:39:44.7013471Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.7013951Z   duration_ms: 0.65195
+deploy	Run npm test	2026-12-01T08:39:44.7014249Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.7014925Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.7031191Z # Subtest: a genuine voluntary retreat is still observed and recorded
+deploy	Run npm test	2026-12-01T08:39:44.7032785Z ok 204 - a genuine voluntary retreat is still observed and recorded
+deploy	Run npm test	2026-12-01T08:39:44.7033539Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.7033955Z   duration_ms: 0.268002
+deploy	Run npm test	2026-12-01T08:39:44.7034672Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.7035078Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.7036130Z # Subtest: an approach command physically pushed into retreat cannot create either voluntary radial label
+deploy	Run npm test	2026-12-01T08:39:44.7037805Z ok 205 - an approach command physically pushed into retreat cannot create either voluntary radial label
+deploy	Run npm test	2026-12-01T08:39:44.7038824Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.7039237Z   duration_ms: 0.324878
+deploy	Run npm test	2026-12-01T08:39:44.7039686Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.7040091Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.7041000Z # Subtest: a strafe with collision-induced radial motion does not manufacture a retreat
+deploy	Run npm test	2026-12-01T08:39:44.7042402Z ok 206 - a strafe with collision-induced radial motion does not manufacture a retreat
+deploy	Run npm test	2026-12-01T08:39:44.7043289Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.7043543Z   duration_ms: 0.265417
+deploy	Run npm test	2026-12-01T08:39:44.7043817Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.7044051Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.7044855Z # Subtest: movement blocked by hurt stun cannot turn physical separation into a chosen action
+deploy	Run npm test	2026-12-01T08:39:44.7045756Z ok 207 - movement blocked by hurt stun cannot turn physical separation into a chosen action
+deploy	Run npm test	2026-12-01T08:39:44.7046279Z   ---
+deploy	Run npm test	2026-12-01T08:39:44.7046482Z   duration_ms: 0.34206
+deploy	Run npm test	2026-12-01T08:39:44.7046712Z   type: 'test'
+deploy	Run npm test	2026-12-01T08:39:44.7046909Z   ...
+deploy	Run npm test	2026-12-01T08:39:44.7241497Z 1..207
+deploy	Run npm test	2026-12-01T08:39:44.7241942Z # tests 207
+deploy	Run npm test	2026-12-01T08:39:44.7242288Z # suites 0
+deploy	Run npm test	2026-12-01T08:39:44.7242631Z # pass 207
+deploy	Run npm test	2026-12-01T08:39:44.7242947Z # fail 0
+deploy	Run npm test	2026-12-01T08:39:44.7243277Z # cancelled 0
+deploy	Run npm test	2026-12-01T08:39:44.7243573Z # skipped 0
+deploy	Run npm test	2026-12-01T08:39:44.7243785Z # todo 0
+deploy	Run npm test	2026-12-01T08:39:44.7244604Z # duration_ms 6514.042748
+deploy	Run npm run build	﻿2026-12-01T08:39:44.7545323Z ##[group]Run npm run build
+deploy	Run npm run build	2026-12-01T08:39:44.7545821Z [36;1mnpm run build[0m
+deploy	Run npm run build	2026-12-01T08:39:44.7593050Z shell: /usr/bin/bash -e {0}
+deploy	Run npm run build	2026-12-01T08:39:44.7593517Z ##[endgroup]
+deploy	Run npm run build	2026-12-01T08:39:44.8652536Z 
+deploy	Run npm run build	2026-12-01T08:39:44.8653506Z > betray-the-algorithm@1.2.0 build
+deploy	Run npm run build	2026-12-01T08:39:44.8654612Z > tsc --noEmit && vite build && node scripts/standalone.mjs
+deploy	Run npm run build	2026-12-01T08:39:44.8655117Z 
+deploy	Run npm run build	2026-12-01T08:39:49.1797573Z [36mvite v7.3.8 [32mbuilding client environment for production...[36m[39m
+deploy	Run npm run build	2026-12-01T08:39:49.2780962Z transforming...
+deploy	Run npm run build	2026-12-01T08:39:51.1328039Z [32m✓[39m 42 modules transformed.
+deploy	Run npm run build	2026-12-01T08:39:52.6992945Z rendering chunks...
+deploy	Run npm run build	2026-12-01T08:39:52.8658412Z computing gzip size...
+deploy	Run npm run build	2026-12-01T08:39:53.4351624Z [2mdist/[22m[32mindex.html                 [39m[1m[2m     1.61 kB[22m[1m[22m[2m │ gzip:      1.04 kB[22m
+deploy	Run npm run build	2026-12-01T08:39:53.4353267Z [2mdist/[22m[2massets/[22m[35mindex-DWNy0_e8.css  [39m[1m[2m 3,100.39 kB[22m[1m[22m[2m │ gzip:  2,216.84 kB[22m
+deploy	Run npm run build	2026-12-01T08:39:53.4355603Z [2mdist/[22m[2massets/[22m[36mindex-CqNUpG7R.js   [39m[1m[33m22,915.60 kB[39m[22m[2m │ gzip: 12,253.29 kB[22m
+deploy	Run npm run build	2026-12-01T08:39:53.4356749Z [33m
+deploy	Run npm run build	2026-12-01T08:39:53.4357561Z (!) Some chunks are larger than 500 kB after minification. Consider:
+deploy	Run npm run build	2026-12-01T08:39:53.4358618Z - Using dynamic import() to code-split the application
+deploy	Run npm run build	2026-12-01T08:39:53.4360875Z - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+deploy	Run npm run build	2026-12-01T08:39:53.4362840Z - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+deploy	Run npm run build	2026-12-01T08:39:53.4363833Z [32m✓ built in 4.22s[39m
+deploy	Run npm run build	2026-12-01T08:39:53.7604090Z Standalone HTML ready (25409 KB).
+deploy	Run node scripts/build-pages.mjs	﻿2026-12-01T08:39:53.7903783Z ##[group]Run node scripts/build-pages.mjs
+deploy	Run node scripts/build-pages.mjs	2026-12-01T08:39:53.7904170Z [36;1mnode scripts/build-pages.mjs[0m
+deploy	Run node scripts/build-pages.mjs	2026-12-01T08:39:53.7938282Z shell: /usr/bin/bash -e {0}
+deploy	Run node scripts/build-pages.mjs	2026-12-01T08:39:53.7938562Z ##[endgroup]
+deploy	Run node scripts/build-pages.mjs	2026-12-01T08:39:53.8890743Z {"output":"/home/runner/work/betray-the-algorithm/betray-the-algorithm/work/pages-site","gameBytes":26018613,"gameSha256":"989fadbce340b6674d271e3be1756e0c40a6c1767d617cf5bbcf1edcb5ae0d1c","mode":"Static browser learning and offline rule NPC. No hosted LLM inference."}
+deploy	Run actions/configure-pages@v5	﻿2026-12-01T08:39:53.9003119Z ##[group]Run actions/configure-pages@v5
+deploy	Run actions/configure-pages@v5	2026-12-01T08:39:53.9003457Z with:
+deploy	Run actions/configure-pages@v5	2026-12-01T08:39:53.9006199Z   token: ***
+deploy	Run actions/configure-pages@v5	2026-12-01T08:39:53.9006423Z   enablement: false
+deploy	Run actions/configure-pages@v5	2026-12-01T08:39:53.9006638Z ##[endgroup]
+deploy	Run actions/upload-pages-artifact@v3	﻿2026-12-01T08:39:54.3546366Z ##[group]Run actions/upload-pages-artifact@v3
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3546743Z with:
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3546963Z   path: work/pages-site
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3547204Z   name: github-pages
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3547427Z   retention-days: 1
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3547638Z env:
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3547829Z   GITHUB_PAGES: true
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3548043Z ##[endgroup]
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3610190Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run]
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3638669Z ##[group]Run echo ::group::Archive artifact
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3639028Z [36;1mecho ::group::Archive artifact[0m
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3639297Z [36;1mtar \[0m
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3639575Z [36;1m  --dereference --hard-dereference \[0m
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3639890Z [36;1m  --directory "$INPUT_PATH" \[0m
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3640189Z [36;1m  -cvf "$RUNNER_TEMP/artifact.tar" \[0m
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3640501Z [36;1m  --exclude=.git \[0m
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3640751Z [36;1m  --exclude=.github \[0m
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3641038Z [36;1m  .[0m
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3641267Z [36;1mecho ::endgroup::[0m
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3688887Z shell: /usr/bin/sh -e {0}
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3689165Z env:
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3689370Z   GITHUB_PAGES: true
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3689636Z   INPUT_PATH: work/pages-site
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3689888Z ##[endgroup]
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3753971Z ##[group]Archive artifact
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3768191Z ./
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3768539Z ./AI_ASSET_CREDITS.md
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3768795Z ./assets/
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3769030Z ./assets/PROVENANCE.md
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3769512Z ./licenses/
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3769979Z ./licenses/kenney-audio-CC0-1.0.txt
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3770779Z ./licenses/quaternius-universal-animation-standard-CC0-1.0.txt
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3771409Z ./LICENSE
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3771731Z ./index.html
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3772078Z ./.nojekyll
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3772394Z ./play.html
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3977538Z ./THIRD_PARTY_NOTICES.txt
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3980734Z ##[endgroup]
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3995931Z ##[end-action id=__actions_upload-pages-artifact.__run;outcome=success;conclusion=success;duration_ms=38]
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.3999720Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run_2]
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4005188Z ##[end-action id=__actions_upload-pages-artifact.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4007928Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run_3]
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4011444Z ##[end-action id=__actions_upload-pages-artifact.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4013434Z ##[start-action display=Upload artifact;id=__actions_upload-pages-artifact.upload-artifact]
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4065797Z ##[group]Run actions/upload-artifact@v4
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4066086Z with:
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4066455Z   name: github-pages
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4066707Z   path: /home/runner/work/_temp/artifact.tar
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4067002Z   retention-days: 1
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4067238Z   if-no-files-found: error
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4067477Z   compression-level: 6
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4067696Z   overwrite: false
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4067908Z   include-hidden-files: false
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4068141Z env:
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4068327Z   GITHUB_PAGES: true
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.4068536Z ##[endgroup]
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.5805701Z (node:3263) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.5807252Z (Use `node --trace-deprecation ...` to show where the warning was created)
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.5865055Z With the provided path, there will be 1 file uploaded
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.5867152Z Artifact name is valid!
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.5868320Z Root directory input is valid!
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:54.8911673Z Beginning upload of artifact content to blob storage
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:55.3455459Z (node:3263) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:55.7171252Z Uploaded bytes 8388608
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:55.9398633Z Uploaded bytes 14480008
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:55.9740101Z Finished uploading artifact content to blob storage!
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:55.9741180Z SHA256 digest of uploaded artifact zip is 8a80c0457d075f002b28034aa1ca79ed113efdb1572cbe849418494dcd2b879f
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:55.9742588Z Finalizing artifact upload
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:56.3527810Z Artifact github-pages.zip successfully finalized. Artifact ID 15466748850
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:56.3529572Z Artifact github-pages has been successfully uploaded! Final size is 14480008 bytes. Artifact ID is 15466748850
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:56.3537639Z Artifact download URL: https://github.com/libra-sys/betray-the-algorithm/actions/runs/46608909708/artifacts/15466748850
+deploy	Run actions/upload-pages-artifact@v3	2026-12-01T08:39:56.3715446Z ##[end-action id=__actions_upload-pages-artifact.upload-artifact;outcome=success;conclusion=success;duration_ms=1970]
+deploy	Publish static trial	﻿2026-12-01T08:39:56.3793470Z ##[group]Run actions/deploy-pages@v4
+deploy	Publish static trial	2026-12-01T08:39:56.3793791Z with:
+deploy	Publish static trial	2026-12-01T08:39:56.3796597Z   token: ***
+deploy	Publish static trial	2026-12-01T08:39:56.3796825Z   timeout: 600000
+deploy	Publish static trial	2026-12-01T08:39:56.3797042Z   error_count: 10
+deploy	Publish static trial	2026-12-01T08:39:56.3797262Z   reporting_interval: 5000
+deploy	Publish static trial	2026-12-01T08:39:56.3797529Z   artifact_name: github-pages
+deploy	Publish static trial	2026-12-01T08:39:56.3797787Z   preview: false
+deploy	Publish static trial	2026-12-01T08:39:56.3798004Z env:
+deploy	Publish static trial	2026-12-01T08:39:56.3798201Z   GITHUB_PAGES: true
+deploy	Publish static trial	2026-12-01T08:39:56.3798427Z ##[endgroup]
+deploy	Publish static trial	2026-12-01T08:39:56.5756240Z (node:3275) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+deploy	Publish static trial	2026-12-01T08:39:56.5758060Z (Use `node --trace-deprecation ...` to show where the warning was created)
+deploy	Publish static trial	2026-12-01T08:39:56.7201628Z Fetching artifact metadata for "github-pages" in this workflow run
+deploy	Publish static trial	2026-12-01T08:39:56.8372545Z Found 1 artifact(s)
+deploy	Publish static trial	2026-12-01T08:39:56.8388248Z Creating Pages deployment with payload:
+deploy	Publish static trial	2026-12-01T08:39:56.8388804Z {
+deploy	Publish static trial	2026-12-01T08:39:56.8389068Z 	"artifact_id": 15466748850,
+deploy	Publish static trial	2026-12-01T08:39:56.8389639Z 	"pages_build_version": "77ca53a1f3f7b859ce395845d01cb581a6434314",
+deploy	Publish static trial	2026-12-01T08:39:56.8428155Z 	"oidc_token": "***"
+deploy	Publish static trial	2026-12-01T08:39:56.8428499Z }
+deploy	Publish static trial	2026-12-01T08:39:57.6283257Z Created deployment for 77ca53a1f3f7b859ce395845d01cb581a6434314, ID: 77ca53a1f3f7b859ce395845d01cb581a6434314
+deploy	Publish static trial	2026-12-01T08:40:02.6299370Z Getting Pages deployment status...
+deploy	Publish static trial	2026-12-01T08:40:02.7709765Z Reported success!
+deploy	Post Run actions/setup-node@v4	﻿2026-12-01T08:40:02.8004154Z Post job cleanup.
+deploy	Post Run actions/setup-node@v4	2026-12-01T08:40:02.9367139Z (node:3287) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+deploy	Post Run actions/setup-node@v4	2026-12-01T08:40:02.9369204Z (Use `node --trace-deprecation ...` to show where the warning was created)
+deploy	Post Run actions/setup-node@v4	2026-12-01T08:40:02.9681057Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/betray-the-algorithm/betray-the-algorithm --files-from manifest.txt --use-compress-program zstdmt
+deploy	Post Run actions/setup-node@v4	2026-12-01T08:40:03.1774608Z (node:3287) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+deploy	Post Run actions/setup-node@v4	2026-12-01T08:40:03.7145379Z Sent 19977861 of 19977861 (100.0%), 34.8 MBs/sec
+deploy	Post Run actions/setup-node@v4	2026-12-01T08:40:03.8982099Z Cache saved with the key: node-cache-Linux-x64-npm-4c9179c358c65da9bcb16385d43e4b5afd794879e4e133b55c837aa94cbbb81d
+deploy	Post Run actions/checkout@v4	﻿2026-12-01T08:40:03.9175532Z Post job cleanup.
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.0147364Z [command]/usr/bin/git version
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.0201418Z git version 2.56.1
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.0248351Z Temporarily overriding HOME='/home/runner/work/_temp/4c063e7f-8ddd-4cc8-9747-ec092487e03c' before making global git config changes
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.0249699Z Adding repository directory to the temporary git global config as a safe directory
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.0254268Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/betray-the-algorithm/betray-the-algorithm
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.0305141Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.0353135Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.0760918Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.0818610Z http.https://github.com/.extraheader
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.0846620Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.0867356Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.1267780Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+deploy	Post Run actions/checkout@v4	2026-12-01T08:40:04.1312657Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+deploy	Complete job	﻿2026-12-01T08:40:04.1814965Z Evaluate and set environment url
+deploy	Complete job	2026-12-01T08:40:04.1819121Z Evaluated environment url: https://libra-sys.github.io/betray-the-algorithm/
+deploy	Complete job	2026-12-01T08:40:04.1820145Z Cleaning up orphan processes
+deploy	Complete job	2026-12-01T08:40:04.2244673Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/configure-pages@v5, actions/deploy-pages@v4, actions/setup-node@v4, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -1,0 +1,242 @@
+{
+  "createdAt": "2026-12-01T08:37:13.866Z",
+  "revision": "chronological",
+  "source": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\main-demo-actual-gameplay-chronological.mp4",
+  "candidateManifest": "work/v11/v12-public-audio-1620/snapshot-manifest.json",
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.640028",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "pix_fmt": "yuvj420p",
+        "level": 40,
+        "color_range": "pc",
+        "color_space": "bt470bg",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 2844672,
+        "duration": "185.200000",
+        "bit_rate": "6237542",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "5556",
+        "extradata_size": 51,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc62.28.101 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 8890368,
+        "duration": "185.216000",
+        "bit_rate": "124836",
+        "nb_frames": "8683",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "eng",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "format": {
+      "filename": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\main-demo-actual-gameplay-chronological.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "185.216000",
+      "size": "147510427",
+      "bit_rate": "6371390",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf62.12.101"
+      }
+    }
+  },
+  "checks": {
+    "startedAtOrAfter0700": true,
+    "expectedDimensions": true,
+    "frameRate30": true,
+    "adequateActualCaptureRate": false,
+    "hasAudio": true,
+    "fullDecode": true,
+    "durationMatchesCapture": true,
+    "nonSilentAudio": true,
+    "noNonFiniteAudio": true,
+    "actualExit": true,
+    "summaryVisible": true,
+    "captureHadNoRuntimeErrors": true,
+    "stillsExtracted": true
+  },
+  "technicalPassed": false,
+  "audioMetrics": {
+    "peakDb": -4.146514,
+    "rmsDb": -31.564639,
+    "nanSamples": 0,
+    "infiniteSamples": 0,
+    "silenceEvents": [
+      "[Parsed_silencedetect_1 @ 0000016f06c2e100] silence_start: 67.879979\r",
+      "[Parsed_silencedetect_1 @ 0000016f06c2e100] silence_end: 82.462854 | silence_duration: 14.582875\r"
+    ]
+  },
+  "decodeLog": "",
+  "soundAnalysisTail": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\main-demo-actual-gameplay-chronological.mp4':\r\n  Metadata:\r\n    major_brand     : isom\r\n    minor_version   : 512\r\n    compatible_brands: isomiso2avc1mp41\r\n    encoder         : Lavf62.12.101\r\n  Duration: 00:03:05.22, start: 0.000000, bitrate: 6371 kb/s\r\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuvj420p(pc, bt470bg/unknown/unknown, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 6237 kb/s, 30 fps, 30 tbr, 15360 tbn (default)\r\n    Metadata:\r\n      handler_name    : VideoHandler\r\n      encoder         : Lavc62.28.101 libx264\r\n  Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 124 kb/s (default)\r\n    Metadata:\r\n      handler_name    : SoundHandler\r\nStream mapping:\r\n  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))\r\nPress [q] to stop, [?] for help\r\nOutput #0, null, to 'pipe:':\r\n  Metadata:\r\n    major_brand     : isom\r\n    minor_version   : 512\r\n    compatible_brands: isomiso2avc1mp41\r\n    encoder         : Lavf62.12.101\r\n  Stream #0:0(eng): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)\r\n    Metadata:\r\n      encoder         : Lavc62.28.101 pcm_s16le\r\n      handler_name    : SoundHandler\r\n[Parsed_silencedetect_1 @ 0000016f06c2e100] silence_start: 67.879979\r\n[Parsed_silencedetect_1 @ 0000016f06c2e100] silence_end: 82.462854 | silence_duration: 14.582875\r\n[Parsed_astats_2 @ 0000016f06c2d880] Channel: 1\r\n[Parsed_astats_2 @ 0000016f06c2d880] DC offset: 0.000001\r\n[Parsed_astats_2 @ 0000016f06c2d880] Min level: -0.415769\r\n[Parsed_astats_2 @ 0000016f06c2d880] Max level: 0.620404\r\n[Parsed_astats_2 @ 0000016f06c2d880] Min difference: 0.000000\r\n[Parsed_astats_2 @ 0000016f06c2d880] Max difference: 0.115173\r\n[Parsed_astats_2 @ 0000016f06c2d880] Mean difference: 0.000999\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS difference: 0.004371\r\n[Parsed_astats_2 @ 0000016f06c2d880] Peak level dB: -4.146514\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS level dB: -31.564641\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS peak dB: -18.077788\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS through dB: -1295.059527\r\n[Parsed_astats_2 @ 0000016f06c2d880] Crest factor: 23.491261\r\n[Parsed_astats_2 @ 0000016f06c2d880] Flat factor: 0.000000\r\n[Parsed_astats_2 @ 0000016f06c2d880] Peak count: 2\r\n[Parsed_astats_2 @ 0000016f06c2d880] Abs Peak count: 1\r\n[Parsed_astats_2 @ 0000016f06c2d880] Noise floor dB: -inf\r\n[Parsed_astats_2 @ 0000016f06c2d880] Noise floor count: 687779\r\n[Parsed_astats_2 @ 0000016f06c2d880] Entropy: 0.533625\r\n[Parsed_astats_2 @ 0000016f06c2d880] Bit depth: 31/32/32/32\r\n[Parsed_astats_2 @ 0000016f06c2d880] Dynamic range: 246.644807\r\n[Parsed_astats_2 @ 0000016f06c2d880] Zero crossings: 155139\r\n[Parsed_astats_2 @ 0000016f06c2d880] Zero crossings rate: 0.017450\r\n[Parsed_astats_2 @ 0000016f06c2d880] Number of NaNs: 0\r\n[Parsed_astats_2 @ 0000016f06c2d880] Number of Infs: 0\r\n[Parsed_astats_2 @ 0000016f06c2d880] Number of denormals: 0\r\n[Parsed_astats_2 @ 0000016f06c2d880] Channel: 2\r\n[Parsed_astats_2 @ 0000016f06c2d880] DC offset: 0.000001\r\n[Parsed_astats_2 @ 0000016f06c2d880] Min level: -0.415737\r\n[Parsed_astats_2 @ 0000016f06c2d880] Max level: 0.620404\r\n[Parsed_astats_2 @ 0000016f06c2d880] Min difference: 0.000000\r\n[Parsed_astats_2 @ 0000016f06c2d880] Max difference: 0.116080\r\n[Parsed_astats_2 @ 0000016f06c2d880] Mean difference: 0.000999\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS difference: 0.004371\r\n[Parsed_astats_2 @ 0000016f06c2d880] Peak level dB: -4.146514\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS level dB: -31.564638\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS peak dB: -18.077763\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS through dB: -1295.059527\r\n[Parsed_astats_2 @ 0000016f06c2d880] Crest factor: 23.491254\r\n[Parsed_astats_2 @ 0000016f06c2d880] Flat factor: 0.000000\r\n[Parsed_astats_2 @ 0000016f06c2d880] Peak count: 2\r\n[Parsed_astats_2 @ 0000016f06c2d880] Abs Peak count: 1\r\n[Parsed_astats_2 @ 0000016f06c2d880] Noise floor dB: -inf\r\n[Parsed_astats_2 @ 0000016f06c2d880] Noise floor count: 687779\r\n[Parsed_astats_2 @ 0000016f06c2d880] Entropy: 0.533629\r\n[Parsed_astats_2 @ 0000016f06c2d880] Bit depth: 31/32/32/32\r\n[Parsed_astats_2 @ 0000016f06c2d880] Dynamic range: 245.521390\r\n[Parsed_astats_2 @ 0000016f06c2d880] Zero crossings: 155217\r\n[Parsed_astats_2 @ 0000016f06c2d880] Zero crossings rate: 0.017459\r\n[Parsed_astats_2 @ 0000016f06c2d880] Number of NaNs: 0\r\n[Parsed_astats_2 @ 0000016f06c2d880] Number of Infs: 0\r\n[Parsed_astats_2 @ 0000016f06c2d880] Number of denormals: 0\r\n[Parsed_astats_2 @ 0000016f06c2d880] Overall\r\n[Parsed_astats_2 @ 0000016f06c2d880] DC offset: 0.000001\r\n[Parsed_astats_2 @ 0000016f06c2d880] Min level: -0.415769\r\n[Parsed_astats_2 @ 0000016f06c2d880] Max level: 0.620404\r\n[Parsed_astats_2 @ 0000016f06c2d880] Min difference: 0.000000\r\n[Parsed_astats_2 @ 0000016f06c2d880] Max difference: 0.116080\r\n[Parsed_astats_2 @ 0000016f06c2d880] Mean difference: 0.000999\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS difference: 0.004371\r\n[Parsed_astats_2 @ 0000016f06c2d880] Peak level dB: -4.146514\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS level dB: -31.564639\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS peak dB: -18.077763\r\n[Parsed_astats_2 @ 0000016f06c2d880] RMS through dB: -1295.059527\r\n[Parsed_astats_2 @ 0000016f06c2d880] Flat factor: 0.000000\r\n[Parsed_astats_2 @ 0000016f06c2d880] Peak count: 2.000000\r\n[Parsed_astats_2 @ 0000016f06c2d880] Abs Peak count: 1.000000\r\n[Parsed_astats_2 @ 0000016f06c2d880] Noise floor dB: -inf\r\n[Parsed_astats_2 @ 0000016f06c2d880] Noise floor count: 687779.000000\r\n[Parsed_astats_2 @ 0000016f06c2d880] Entropy: 0.533627\r\n[Parsed_astats_2 @ 0000016f06c2d880] Bit depth: 31/32/32/32\r\n[Parsed_astats_2 @ 0000016f06c2d880] Number of samples: 8890368\r\n[Parsed_astats_2 @ 0000016f06c2d880] Number of NaNs: 0.000000\r\n[Parsed_astats_2 @ 0000016f06c2d880] Number of Infs: 0.000000\r\n[Parsed_astats_2 @ 0000016f06c2d880] Number of denormals: 0.000000\r\n[out#0/null @ 0000016f06ba3a00] video:0KiB audio:34728KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\r\nsize=N/A time=00:03:05.21 bitrate=N/A speed= 615x elapsed=0:00:00.30    \r\n",
+  "stills": [
+    {
+      "time": 1,
+      "file": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\qc-stills-chronological\\frame-00-at-1.000s.png",
+      "extracted": true,
+      "error": null
+    },
+    {
+      "time": 5,
+      "file": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\qc-stills-chronological\\frame-01-at-5.000s.png",
+      "extracted": true,
+      "error": null
+    },
+    {
+      "time": 20,
+      "file": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\qc-stills-chronological\\frame-02-at-20.000s.png",
+      "extracted": true,
+      "error": null
+    },
+    {
+      "time": 40,
+      "file": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\qc-stills-chronological\\frame-03-at-40.000s.png",
+      "extracted": true,
+      "error": null
+    },
+    {
+      "time": 60,
+      "file": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\qc-stills-chronological\\frame-04-at-60.000s.png",
+      "extracted": true,
+      "error": null
+    },
+    {
+      "time": 67.979,
+      "file": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\qc-stills-chronological\\frame-05-at-67.979s.png",
+      "extracted": true,
+      "error": null
+    },
+    {
+      "time": 80,
+      "file": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\qc-stills-chronological\\frame-06-at-80.000s.png",
+      "extracted": true,
+      "error": null
+    },
+    {
+      "time": 118.291,
+      "file": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\qc-stills-chronological\\frame-07-at-118.291s.png",
+      "extracted": true,
+      "error": null
+    },
+    {
+      "time": 145.57,
+      "file": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\qc-stills-chronological\\frame-08-at-145.570s.png",
+      "extracted": true,
+      "error": null
+    },
+    {
+      "time": 181.34,
+      "file": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\qc-stills-chronological\\frame-09-at-181.340s.png",
+      "extracted": true,
+      "error": null
+    },
+    {
+      "time": 184.216,
+      "file": "J:\\app-data\\betray-qa-overflow-20261201\\recording-v12-take03\\qc-stills-chronological\\frame-10-at-184.216s.png",
+      "extracted": true,
+      "error": null
+    }
+  ],
+  "visualReview": "PENDING_DIRECT_INSPECTION",
+  "boundary": "Full decode, track metadata and waveform statistics are technical checks. Inspect the extracted actual frames and rhythm before accepting the film; numerical audio checks are not subjective listening or human playtesting. Original game mix only; recorder has no microphone input or narration source."
+}

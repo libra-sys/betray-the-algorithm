@@ -1,6 +1,10 @@
-# ModelScope 部署与本地复现（准备完成，尚未上线）
+# ModelScope 部署：静态最快路线与真实模型另路（静态已Running，真实模型另路）
 
-2026-12-01：正式 Node 服务已具备显式公网配置。尚无用户空间 URL、官方部署要求与平台运行证据；本文不代表已经部署，不代表 GX10 验证。Docker 命令在当前机器不可用，镜像构建与容器运行均为 NOT_RUN。
+**当前最快路线：** 按已核官方ModelScope Studio技能，直接使用预构建静态包创建`sdk_type=static`公开创空间：无需build、无需硬件、无需Docker。部署包已生成，11文件；[静态部署步骤与ZIP摘要](MODELSCOPE_STATIC_QUICKSTART.md)。现已用用户临时授权实际部署成功：Studio https://modelscope.cn/studios/libra4869/betray-the-algorithm ，host https://libra4869-betray-the-algorithm.ms.show ，API/guest Running/public/sdkstatic、公开variables空、free无付费。真实UI验收待报告，不能以Running冒称零错误。平台已实拒非LFS>10MiB，26MB play.html现用LFS上传，space git84ebe55正常快进；不能沿用旧100MB阈值。静态包只提供规则NPC，不代表云端4B。
+
+以下保留完整本地HTTP与Docker真实模型接入路线；容器和云推理未验证，不是当前static包的前置条件。
+
+2026-12-01 16:55：桌面Demo已完成并有限定范围独审READY，源码与GitHub Pages静态试玩已公开；运行代码提交36ecfb2、Pages run46611145247成功。入口play.html?npc=offline及file初始离线不探测API；本机普通HTTP默认auto保持不变。静态站不提供云端真实模型，当前最终公网浏览器结论另记。正式 Node 服务已具备显式公网配置。静态空间已实际Running，下面Docker/云推理路线没有平台运行证据，不能代表真实模型已部署，不代表 GX10 验证。Docker 命令在当前机器不可用，镜像构建与容器运行均为 NOT_RUN。
 
 ## 正式入口与本地启动
 
@@ -58,9 +62,9 @@ NPC_TIMEOUT_MS=25000
 
 `npc.configured` 只代表配置满足，不能证明模型可达。`npc.availability.state=not_checked` 表示尚无请求证据；实际成功模型回答后变为 `observed_available`，失败或模型输出被拒绝后为 `last_request_failed`，附上 checkedAt。它是最近一次请求观察，不是持续在线承诺，健康探针不主动消耗模型调用。strategy 的 availability 始终 not_checked，不能据此宣称模型可用。
 
-当前验证：临时随机端口启动同一 Node 生产服务，真实 HTTP 验证根页面、中文独立 HTML 的 text/html、HTTPS 同源、跨源 403、非法 Host 403、精确代理 Host、错误配置失败。现有服务/NPC测试及部署测试通过，TypeScript 检查通过。Docker、ModelScope 外网入口、平台 Secrets 注入、云推理可达性、WebGL 实机与最终真人验收仍待真实环境完成。
+当前验证：Linux全新CI已有207项程序检查、构建与Pages部署成功；本机曾以临时随机端口启动同一 Node 生产服务，真实 HTTP 验证根页面、中文独立 HTML 的 text/html、HTTPS 同源、跨源 403、非法 Host 403、精确代理 Host、错误配置失败。现有服务/NPC测试及部署测试通过，TypeScript 检查通过。Docker、ModelScope 外网入口、平台 Secrets 注入、云推理可达性、WebGL 实机与最终真人验收仍待真实环境完成。
 
-用户提供官网和空间链接后，还需确认实际 HTTPS Origin、平台探针 Host/PORT、CPU/GPU/内存与推理端点，然后部署并检查公开页面、三个角色的真实模型请求与失败回退。不得把静态页面上线等同于模型已上线。
+如另行部署真实模型HTTP/Docker服务，还需确认实际 HTTPS Origin、平台探针 Host/PORT、CPU/GPU/内存与推理端点，然后部署并检查公开页面、三个角色的真实模型请求与失败回退。不得把静态页面上线等同于模型已上线。
 
 
 
