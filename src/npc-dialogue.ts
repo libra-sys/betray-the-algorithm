@@ -51,6 +51,8 @@ export function mountNpcDialogue(options: NpcDialogueOptions) {
   (options.host ?? document.getElementById('npc-dialogue-root') ?? document.body).append(dialog);
   const get = <T extends HTMLElement>(selector: string) => dialog.querySelector<T>(selector)!;
   const log = get<HTMLDivElement>('.npc-log'), input = get<HTMLTextAreaElement>('textarea'), form = get<HTMLFormElement>('form'), mode = get<HTMLSelectElement>('select'), source = get<HTMLSpanElement>('.npc-source'), status = get<HTMLSpanElement>('.npc-status'), cancel = get<HTMLButtonElement>('[data-cancel-npc]'), memoryPanel = get<HTMLDivElement>('.npc-memory-list');
+  // Static trial links explicitly choose offline dialogue; local HTTP keeps auto.
+  if (location.protocol === 'file:' || new URLSearchParams(location.search).get('npc') === 'offline') mode.value = 'offline';
   let role: NpcRole = 'archivist', open = false, pending: AbortController | null = null, revision = 0, restorePause: (() => void) | null = null, previousFocus: HTMLElement | null = null, configured = false, disposed = false;
   let lastSource = '离线规则对话', clearArmed = false;
   let statusCheck: Promise<void> | null = null, statusController: AbortController | null = null, statusEpoch = 0, statusReady = false, statusUnavailable = false;
@@ -99,10 +101,10 @@ export function mountNpcDialogue(options: NpcDialogueOptions) {
     if (disposed) return;
     if (!open) { previousFocus = document.activeElement as HTMLElement | null; restorePause = options.pauseForDialogue(); open = true; dialog.showModal(); }
     abortRequest('通讯已接入；战斗保持进入前的暂停归属。'); role = NPC_ROLES.includes(nextRole) ? nextRole : 'archivist'; renderHistory(); input.focus();
-    if (location.protocol !== 'file:') {
+    if (mode.value === 'auto' && location.protocol !== 'file:') {
       source.textContent = '正在检查模型配置…';
       const check = checkModelStatus(), epoch = statusEpoch; await check;
-      if (epoch === statusEpoch && !pending && open && statusReady) { source.textContent = mode.value === 'offline' ? '离线规则对话 · 已手动选择' : configuredLabel; source.className = `npc-source ${configured && mode.value === 'auto' ? 'npc-model' : 'npc-offline'}`; }
+      if (epoch === statusEpoch && !pending && open && statusReady) { const activeMode = String(mode.value); source.textContent = activeMode === 'offline' ? '离线规则对话 · 已手动选择' : configuredLabel; source.className = `npc-source ${configured && activeMode === 'auto' ? 'npc-model' : 'npc-offline'}`; }
     }
   }
   async function sendMessage(event: Event) {
