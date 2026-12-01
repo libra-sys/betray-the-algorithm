@@ -1,0 +1,90 @@
+{
+  "live": {
+    "feedback": {
+      "tick": 147,
+      "planId": 1,
+      "success": false,
+      "reason": "这套反制仍有一击造成伤害。格挡也会承伤；要让整套零伤落空才能获得反证。"
+    },
+    "impact": "反证暂未成立：这套反制仍有一击造成伤害。格挡也会承伤；要让整套零伤落空才能获得反证。",
+    "visible": true,
+    "text": "这套反制仍有一击造成伤害。格挡也会承伤；要让整套零伤落空才能获得反证。"
+  },
+  "noPrediction": {
+    "feedback": {
+      "tick": 147,
+      "planId": 1,
+      "success": false,
+      "reason": "本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。"
+    },
+    "impact": "反证暂未成立：本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。",
+    "visible": true
+  },
+  "damagedPrediction": {
+    "evidence": [
+      {
+        "id": 2,
+        "action": "attack",
+        "tick": 36,
+        "position": {
+          "x": 0,
+          "z": 2
+        },
+        "recorded": true,
+        "observable": true
+      },
+      {
+        "id": 3,
+        "action": "attack",
+        "tick": 64,
+        "position": {
+          "x": 0,
+          "z": 2
+        },
+        "recorded": true,
+        "observable": true
+      },
+      {
+        "id": 4,
+        "action": "attack",
+        "tick": 92,
+        "position": {
+          "x": 0,
+          "z": 2
+        },
+        "recorded": true,
+        "observable": true
+      },
+      {
+        "id": 5,
+        "action": "attack",
+        "tick": 120,
+        "position": {
+          "x": 0,
+          "z": 2
+        },
+        "recorded": true,
+        "observable": true
+      },
+      {
+        "id": 6,
+        "action": "attack",
+        "tick": 159,
+        "position": {
+          "x": 0,
+          "z": 2
+        },
+        "recorded": true,
+        "observable": true
+      }
+    ],
+    "feedback": {
+      "tick": 147,
+      "planId": 1,
+      "success": false,
+      "reason": "本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。"
+    },
+    "impact": "反证暂未成立：本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。",
+    "visible": true
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "candidate": "corner-bias-01",
+  "gameUrl": "http://127.0.0.1:8883/",
+  "cases": [
+    {
+      "name": "back",
+      "tick": 172,
+      "hp": 120,
+      "player": {
+        "x": 3.3134344384897845,
+        "z": 9.7
+      },
+      "boss": {
+        "x": 1.039868910011104,
+        "z": 2.060074244215161
+      },
+      "camera": [
+        4.375145782616672,
+        4.1145254890195195,
+        9.45
+      ],
+      "target": [
+        2.9085036420805372,
+        1.05,
+        8.35783418516471
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "paused": false
+    },
+    {
+      "name": "corner",
+      "tick": 327,
+      "hp": 120,
+      "player": {
+        "x": 9.7,
+        "z": 7.057640890824657
+      },
+      "boss": {
+        "x": 5.946896553554601,
+        "z": 6.5749022579815755
+      },
+      "camera": [
+        9.45,
+        3.259229490942821,
+        9.45
+      ],
+      "target": [
+        8.708669616474616,
+        1.05,
+        6.768695092515231
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "paused": false
+    },
+    {
+      "name": "orbited",
+      "tick": 372,
+      "hp": 120,
+      "player": {
+        "x": 9.7,
+        "z": 7.057640890824657
+      },
+      "boss": {
+        "x": 6.997975619399761,
+        "z": 7.499690232244899
+      },
+      "camera": [
+        9.45,
+        3.4505917002993853,
+        4.861712768498299
+      ],
+      "target": [
+        8.799988728935263,
+        1.05,
+        7.137159410006647
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "paused": false
+    },
+    {
+      "name": "zoom",
+      "tick": 405,
+      "hp": 120,
+      "player": {
+        "x": 9.7,
+        "z": 7.057640890824657
+      },
+      "boss": {
+        "x": 6.965672635675423,
+        "z": 7.209956405765727
+      },
+      "camera": [
+        9.45,
+        3.777197598723239,
+        5.292797130701435
+      ],
+      "target": [
+        8.799999984667204,
+        1.05,
+        7.0941923885622105
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "paused": false
+    }
+  ],
+  "errors": [],
+  "boundary": "Actual WASD, right drag and wheel at a naturally reached court boundary. Screenshots require visual inspection; this is not a subjective human camera comfort test."
+}

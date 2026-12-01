@@ -1,0 +1,52 @@
+{
+  "label": "portrait-before-01",
+  "url": "http://127.0.0.1:8889/",
+  "viewport": [
+    390,
+    844
+  ],
+  "frames": [
+    {
+      "name": "default",
+      "tick": 18,
+      "hp": 120,
+      "player": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.20964595093026492,
+        "z": 0.010402408712117247
+      },
+      "yaw": 0.32,
+      "camera": [
+        1.4956041252632013,
+        2.190972606850246,
+        6.066921931226562
+      ],
+      "paused": false
+    },
+    {
+      "name": "guard-forward",
+      "tick": 52,
+      "hp": 120,
+      "player": {
+        "x": -0.2264879236436048,
+        "z": 1.3165504989806411
+      },
+      "boss": {
+        "x": 0.61484404738735,
+        "z": 0.07674319121484026
+      },
+      "yaw": 0.32,
+      "camera": [
+        1.41402951544079,
+        2.190972606850246,
+        5.623802599928288
+      ],
+      "paused": false
+    }
+  ],
+  "errors": [],
+  "boundary": "Actual normal-clock W+G at default yaw, desktop portrait viewport, not a physical phone."
+}

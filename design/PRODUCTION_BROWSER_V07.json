@@ -1,0 +1,20 @@
+{
+  "models": "学习实验的护盾每阶段恢复。人物使用你生成的模型与自动初绑动作，衣料与关节仍需精修。",
+  "hook": "undefined",
+  "sound": "true",
+  "reaction": "过载 +40",
+  "elementUi": "U/O命中上标记 · U↔O超导 · O 就绪 / P 3.2s",
+  "boss": "模拟壳 4047 / 4200",
+  "pauseStable": true,
+  "layout390": {
+    "width": 390,
+    "scrollWidth": 375
+  },
+  "layout844": {
+    "width": 844,
+    "scrollWidth": 829
+  },
+  "http": [],
+  "errors": [],
+  "passed": true
+}

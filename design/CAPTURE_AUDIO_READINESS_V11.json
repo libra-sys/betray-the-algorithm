@@ -1,0 +1,32 @@
+{
+  "beforeUnlock": true,
+  "capture": {
+    "sameStream": true,
+    "tracks": [
+      {
+        "kind": "audio",
+        "state": "live",
+        "label": "MediaStreamAudioDestinationNode"
+      }
+    ],
+    "rms": 0.028594354074161967,
+    "playbackState": "running",
+    "beforeState": "running"
+  },
+  "muted": 0,
+  "unmuted": 0.01000190176480416,
+  "paused": {
+    "rms": 0,
+    "state": "suspended"
+  },
+  "resumed": {
+    "rms": 0.005839404784154513,
+    "state": "running"
+  },
+  "disposedTracks": [
+    "ended"
+  ],
+  "errors": [],
+  "boundary": "Live signal readiness only. No video/audio recording file was made before 07:00. Source is the actual game mix, not microphone.",
+  "passed": true
+}

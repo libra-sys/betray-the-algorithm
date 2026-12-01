@@ -1,0 +1,385 @@
+{
+  "detailsOpen": {
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 25,
+      "musicVoices": 25,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": true,
+    "screen": "play",
+    "frozen": true,
+    "clock": "179.7",
+    "details": true,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "detailsEsc": {
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 21,
+      "musicVoices": 21,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": false,
+    "screen": "play",
+    "frozen": false,
+    "clock": "179.3",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "detailThenSetting": {
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 25,
+      "musicVoices": 25,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": true,
+    "screen": "play",
+    "frozen": true,
+    "clock": "179.7",
+    "details": true,
+    "settings": true,
+    "review": false,
+    "overlay": false
+  },
+  "detailClosedFirst": {
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 25,
+      "musicVoices": 25,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": true,
+    "screen": "play",
+    "frozen": true,
+    "clock": "179.7",
+    "details": false,
+    "settings": true,
+    "review": false,
+    "overlay": false
+  },
+  "settingLastClosed": {
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 21,
+      "musicVoices": 21,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": false,
+    "screen": "play",
+    "frozen": false,
+    "clock": "179.4",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "nestedSettingClosedFirst": {
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 24,
+      "musicVoices": 24,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": true,
+    "screen": "play",
+    "frozen": true,
+    "clock": "179.8",
+    "details": true,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "nestedDetailsClosedLast": {
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 21,
+      "musicVoices": 21,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": false,
+    "screen": "play",
+    "frozen": false,
+    "clock": "179.4",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "settingThenDetail": {
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 25,
+      "musicVoices": 25,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": true,
+    "screen": "play",
+    "frozen": true,
+    "clock": "179.8",
+    "details": false,
+    "settings": true,
+    "review": false,
+    "overlay": true
+  },
+  "detailsUnavailableAfterSetting": true,
+  "settingClosedFirst": {
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 21,
+      "musicVoices": 21,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": false,
+    "screen": "play",
+    "frozen": false,
+    "clock": "179.5",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "detailsUnavailableAfterManualPause": true,
+  "manualPauseSurvives": {
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 25,
+      "musicVoices": 25,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": true,
+    "screen": "play",
+    "frozen": true,
+    "clock": "179.8",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": true
+  },
+  "manualResume": {
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 21,
+      "musicVoices": 21,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": false,
+    "screen": "play",
+    "frozen": false,
+    "clock": "179.4",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "detailsToReview": {
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 25,
+      "musicVoices": 25,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": true,
+    "screen": "play",
+    "frozen": true,
+    "clock": "179.8",
+    "details": false,
+    "settings": false,
+    "review": true,
+    "overlay": false
+  },
+  "reviewEsc": {
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 21,
+      "musicVoices": 21,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": false,
+    "screen": "play",
+    "frozen": false,
+    "clock": "179.4",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "restart": {
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 23,
+      "musicVoices": 23,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "paused": false,
+    "screen": "play",
+    "frozen": false,
+    "clock": "179.6",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "audioMismatch": [],
+  "errors": [],
+  "passed": true
+}

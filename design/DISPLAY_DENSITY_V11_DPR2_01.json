@@ -1,0 +1,34 @@
+{
+  "candidate": "alpha06",
+  "label": "dpr2-01",
+  "dpr": 2,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "seconds": 10,
+  "metrics": {
+    "samples": 383,
+    "medianMs": 16.799999999999272,
+    "p95Ms": 33.600000000000364,
+    "meanFps": 38.17288429529666,
+    "over50ms": 11,
+    "devicePixelRatio": 2,
+    "canvas": [
+      3840,
+      2160
+    ],
+    "drawingBuffer": [
+      3840,
+      2160
+    ],
+    "gpu": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "tick": 631,
+    "hp": 83,
+    "paused": false,
+    "geometries": 120,
+    "drawCalls": 109
+  },
+  "errors": [],
+  "boundary": "Native desktop GPU in headless Chrome, actual J/U/O under emulated display density. Other QA browsers may be concurrent. Not physical monitor latency, mobile hardware, a full-match benchmark or subjective hand feel."
+}

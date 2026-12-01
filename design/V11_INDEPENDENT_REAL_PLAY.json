@@ -1,0 +1,4073 @@
+{
+  "scope": "v11 evolving dev snapshot, normal clock, actual CDP key events only; no manual advance/state mutation; automated visible-plan timing is not human playtest",
+  "milestones": [
+    {
+      "wallSeconds": 0.024,
+      "tick": 1,
+      "hp": 120,
+      "boss": 4200,
+      "auth": 0
+    },
+    {
+      "wallSeconds": 3.779,
+      "tick": 227,
+      "hp": 120,
+      "boss": 3959,
+      "auth": 1
+    },
+    {
+      "wallSeconds": 34.085,
+      "tick": 1984,
+      "hp": 120,
+      "boss": 2617,
+      "auth": 2
+    },
+    {
+      "wallSeconds": 67.181,
+      "tick": 3921,
+      "hp": 112,
+      "boss": 962,
+      "auth": 3
+    }
+  ],
+  "wallSeconds": 96.486,
+  "final": {
+    "screen": "play",
+    "paused": false,
+    "yaw": 0.32,
+    "audio": {
+      "state": "running",
+      "scene": "victory",
+      "paused": false,
+      "activeVoices": 34,
+      "musicVoices": 34,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "game": {
+      "exitTarget": {
+        "x": 0,
+        "z": -12.5
+      },
+      "campaign": true,
+      "protocol": {
+        "fields": [],
+        "truth": [
+          {
+            "id": 193,
+            "action": "dodge",
+            "tick": 5320,
+            "position": {
+              "x": -0.7735253611892623,
+              "z": 0.3416524958227204
+            },
+            "recorded": false,
+            "observable": true
+          },
+          {
+            "id": 194,
+            "action": "advance",
+            "tick": 5337,
+            "position": {
+              "x": 0.30757784255724807,
+              "z": -1.9161659206337605
+            },
+            "recorded": false,
+            "observable": true
+          },
+          {
+            "id": 195,
+            "action": "attack",
+            "tick": 5345,
+            "position": {
+              "x": -0.1353986858812244,
+              "z": -1.769368192346239
+            },
+            "recorded": false,
+            "observable": true
+          },
+          {
+            "id": 196,
+            "action": "attack",
+            "tick": 5372,
+            "position": {
+              "x": -1.0798958090742494,
+              "z": -1.1774675451430832
+            },
+            "recorded": false,
+            "observable": true
+          },
+          {
+            "id": 197,
+            "action": "attack",
+            "tick": 5394,
+            "position": {
+              "x": -1.3661067831646823,
+              "z": -0.9857303534399063
+            },
+            "recorded": false,
+            "observable": true
+          },
+          {
+            "id": 198,
+            "action": "attack",
+            "tick": 5416,
+            "position": {
+              "x": -1.3661067831646823,
+              "z": -0.9857303534399063
+            },
+            "recorded": false,
+            "observable": true
+          },
+          {
+            "id": 199,
+            "action": "attack",
+            "tick": 5442,
+            "position": {
+              "x": -1.3661067831646823,
+              "z": -0.9857303534399063
+            },
+            "recorded": false,
+            "observable": true
+          },
+          {
+            "id": 200,
+            "action": "retreat",
+            "tick": 5457,
+            "position": {
+              "x": -1.3586271389493096,
+              "z": -1.0006244025934852
+            },
+            "recorded": false,
+            "observable": true
+          },
+          {
+            "id": 201,
+            "action": "retreat",
+            "tick": 5505,
+            "position": {
+              "x": -0.36533038714783017,
+              "z": -2.9785541301887526
+            },
+            "recorded": false,
+            "observable": true
+          },
+          {
+            "id": 202,
+            "action": "retreat",
+            "tick": 5553,
+            "position": {
+              "x": 0.10385736505497417,
+              "z": -5.908628694908312
+            },
+            "recorded": false,
+            "observable": true
+          },
+          {
+            "id": 203,
+            "action": "retreat",
+            "tick": 5601,
+            "position": {
+              "x": 0.11503798913469471,
+              "z": -8.872058740948505
+            },
+            "recorded": false,
+            "observable": true
+          },
+          {
+            "id": 204,
+            "action": "retreat",
+            "tick": 5649,
+            "position": {
+              "x": 0.02443925140928567,
+              "z": -11.84290111617109
+            },
+            "recorded": false,
+            "observable": true
+          }
+        ],
+        "evidence": [],
+        "proofs": [],
+        "authorizations": 3,
+        "sequence": 15,
+        "factSequence": 204,
+        "proofSequence": 18,
+        "predictions": {},
+        "resolved": {}
+      },
+      "protocolEvents": [
+        {
+          "id": 1,
+          "tick": 20,
+          "kind": "record",
+          "x": 0.10471501901521625,
+          "z": 1.7914833118498978
+        },
+        {
+          "id": 2,
+          "tick": 147,
+          "kind": "proof",
+          "x": 1.7723438257070303,
+          "z": 1.6239961780054784
+        },
+        {
+          "id": 3,
+          "tick": 227,
+          "kind": "verdict",
+          "x": 0.4110497446143561,
+          "z": 0.09713023534983514,
+          "damage": 65
+        },
+        {
+          "id": 4,
+          "tick": 485,
+          "kind": "proof",
+          "x": 2.1110781731261516,
+          "z": -2.978769191015483
+        },
+        {
+          "id": 5,
+          "tick": 505,
+          "kind": "record",
+          "x": 1.7232532495564294,
+          "z": -3.624564379139575
+        },
+        {
+          "id": 6,
+          "tick": 535,
+          "kind": "verdict",
+          "x": 0.06424735468655013,
+          "z": 0.3672145947816926,
+          "damage": 80
+        },
+        {
+          "id": 7,
+          "tick": 653,
+          "kind": "proof",
+          "x": -0.9017262233778225,
+          "z": -2.0378377963907885
+        },
+        {
+          "id": 8,
+          "tick": 755,
+          "kind": "record",
+          "x": -0.7096862666494503,
+          "z": -0.44770773975736683
+        },
+        {
+          "id": 9,
+          "tick": 785,
+          "kind": "verdict",
+          "x": -0.31640832812513314,
+          "z": 0.1909098790647757,
+          "damage": 80
+        },
+        {
+          "id": 10,
+          "tick": 898,
+          "kind": "proof",
+          "x": -1.3155374480946302,
+          "z": 0.758710241682515
+        },
+        {
+          "id": 11,
+          "tick": 999,
+          "kind": "verdict",
+          "x": 1.2068089515146079,
+          "z": 0.4927959153985904,
+          "damage": 80
+        },
+        {
+          "id": 12,
+          "tick": 1075,
+          "kind": "proof",
+          "x": 1.003475462653898,
+          "z": 3.264495893942323
+        },
+        {
+          "id": 13,
+          "tick": 1089,
+          "kind": "record",
+          "x": 1.1081904816691146,
+          "z": 3.0559792057922177
+        },
+        {
+          "id": 14,
+          "tick": 1255,
+          "kind": "proof",
+          "x": 2.7770709540634906,
+          "z": 1.1747838414019962
+        },
+        {
+          "id": 15,
+          "tick": 1275,
+          "kind": "verdict",
+          "x": 0.7697528614003826,
+          "z": 0.2450750903275056,
+          "damage": 80
+        },
+        {
+          "id": 16,
+          "tick": 1421,
+          "kind": "proof",
+          "x": 2.0206357747320816,
+          "z": -0.6695994572554633
+        },
+        {
+          "id": 17,
+          "tick": 1492,
+          "kind": "record",
+          "x": 1.5092541578741037,
+          "z": -1.3319630858880505
+        },
+        {
+          "id": 18,
+          "tick": 1565,
+          "kind": "proof",
+          "x": 0.30283617643422156,
+          "z": -1.9378142673332304
+        },
+        {
+          "id": 19,
+          "tick": 1594,
+          "kind": "verdict",
+          "x": 0.5676726047972427,
+          "z": -0.05611092278226277,
+          "damage": 80
+        },
+        {
+          "id": 20,
+          "tick": 1651,
+          "kind": "verdict",
+          "x": 0.3652601056825993,
+          "z": 0.05963146174448289,
+          "damage": 130
+        },
+        {
+          "id": 21,
+          "tick": 1909,
+          "kind": "proof",
+          "x": -3.468745533849523,
+          "z": 0.5211165033836038
+        },
+        {
+          "id": 22,
+          "tick": 1938,
+          "kind": "record",
+          "x": -3.3428151246986357,
+          "z": 1.373291450009994
+        },
+        {
+          "id": 23,
+          "tick": 1984,
+          "kind": "verdict",
+          "x": -0.06942164840650916,
+          "z": 0.10055577025027611,
+          "damage": 80
+        },
+        {
+          "id": 24,
+          "tick": 2089,
+          "kind": "proof",
+          "x": -1.161744393967378,
+          "z": 2.3814595687660582
+        },
+        {
+          "id": 25,
+          "tick": 2204,
+          "kind": "record",
+          "x": -0.22988835195944904,
+          "z": 0.9499370508518576
+        },
+        {
+          "id": 26,
+          "tick": 2234,
+          "kind": "verdict",
+          "x": -0.22119834241610928,
+          "z": -0.17499019190585802,
+          "damage": 80
+        },
+        {
+          "id": 27,
+          "tick": 2379,
+          "kind": "reject",
+          "x": 2.3578738201302287,
+          "z": 1.3199736081953042,
+          "reason": "这套反制仍有一击造成伤害。格挡也会承伤；要让整套零伤落空才能获得反证。"
+        },
+        {
+          "id": 28,
+          "tick": 2553,
+          "kind": "proof",
+          "x": 2.089511533664756,
+          "z": -0.6383829257766995
+        },
+        {
+          "id": 29,
+          "tick": 2576,
+          "kind": "record",
+          "x": 2.2126761326029967,
+          "z": -1.4613669502262532
+        },
+        {
+          "id": 30,
+          "tick": 2775,
+          "kind": "reject",
+          "x": -0.11614197878280472,
+          "z": -3.2047743077883037,
+          "reason": "本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。"
+        },
+        {
+          "id": 31,
+          "tick": 2823,
+          "kind": "verdict",
+          "x": -0.7224007910241881,
+          "z": -0.6791195861611229,
+          "damage": 80
+        },
+        {
+          "id": 32,
+          "tick": 2856,
+          "kind": "record",
+          "x": -0.5896978595559021,
+          "z": -1.4840485346436867
+        },
+        {
+          "id": 33,
+          "tick": 3012,
+          "kind": "proof",
+          "x": -2.013550986679564,
+          "z": -1.01219869371951
+        },
+        {
+          "id": 34,
+          "tick": 3051,
+          "kind": "verdict",
+          "x": -0.2811420036802531,
+          "z": -0.03864135519416492,
+          "damage": 80
+        },
+        {
+          "id": 35,
+          "tick": 3135,
+          "kind": "proof",
+          "x": -1.5400656667810164,
+          "z": 0.798999818807644
+        },
+        {
+          "id": 36,
+          "tick": 3181,
+          "kind": "record",
+          "x": -1.4457764382328822,
+          "z": 1.6616603174545725
+        },
+        {
+          "id": 37,
+          "tick": 3237,
+          "kind": "verdict",
+          "x": -0.3478529571579779,
+          "z": 0.39620809960701525,
+          "damage": 65
+        },
+        {
+          "id": 38,
+          "tick": 3459,
+          "kind": "proof",
+          "x": -0.10531201441079091,
+          "z": 2.3348282968381047
+        },
+        {
+          "id": 39,
+          "tick": 3479,
+          "kind": "verdict",
+          "x": -0.6952820262754597,
+          "z": 0.16217259707416903,
+          "damage": 80
+        },
+        {
+          "id": 40,
+          "tick": 3580,
+          "kind": "reject",
+          "x": -0.139665027284277,
+          "z": 0.98043946876787,
+          "reason": "打断成功，但这套反制未完整执行，因此不生成反证。想取证时要让整套招式执行并落空。"
+        },
+        {
+          "id": 41,
+          "tick": 3713,
+          "kind": "record",
+          "x": -0.139665027284277,
+          "z": 0.98043946876787
+        },
+        {
+          "id": 42,
+          "tick": 3802,
+          "kind": "proof",
+          "x": 0.20497235322341628,
+          "z": -0.9821315065824979
+        },
+        {
+          "id": 43,
+          "tick": 3921,
+          "kind": "verdict",
+          "x": -1.9322303027077437,
+          "z": -0.8463799523296525,
+          "damage": 65
+        },
+        {
+          "id": 44,
+          "tick": 4179,
+          "kind": "proof",
+          "x": -0.9819976062797742,
+          "z": -2.4508093599520224
+        },
+        {
+          "id": 45,
+          "tick": 4200,
+          "kind": "verdict",
+          "x": -1.870764949650326,
+          "z": -0.4332786117338246,
+          "damage": 80
+        },
+        {
+          "id": 46,
+          "tick": 4359,
+          "kind": "proof",
+          "x": -2.2763337165163375,
+          "z": -1.7201884111048489
+        },
+        {
+          "id": 47,
+          "tick": 4436,
+          "kind": "verdict",
+          "x": -2.141269152068296,
+          "z": -0.6555617631391514,
+          "damage": 80
+        },
+        {
+          "id": 48,
+          "tick": 4761,
+          "kind": "proof",
+          "x": -3.4513885004350793,
+          "z": -0.00883737621427233
+        },
+        {
+          "id": 49,
+          "tick": 4781,
+          "kind": "verdict",
+          "x": -1.6855163718291142,
+          "z": -0.24748022651381696,
+          "damage": 80
+        }
+      ],
+      "lastProtocolFeedback": {
+        "tick": 5329,
+        "planId": 26,
+        "success": false,
+        "reason": "本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。"
+      },
+      "campaignPrediction": null,
+      "actualAction": "retreat",
+      "protocolSequence": 49,
+      "campaignPlan": null,
+      "lastCampaignPlanId": 26,
+      "imprintAchieved": true,
+      "coreDefeatedAt": 5456,
+      "learner": {
+        "seed": 20261130,
+        "alpha": 0.35,
+        "gamma": 0.8,
+        "epsilon": 0.3,
+        "table": {},
+        "counts": {},
+        "random": {
+          "value": 60461932959
+        },
+        "updates": 26,
+        "frozen": true,
+        "lastUpdate": {
+          "state": "near|attack",
+          "action": "advance",
+          "reward": -1,
+          "oldQ": -1.00556149596875,
+          "newQ": -1.0036149723796874,
+          "tdDelta": 0.0055614959687499965,
+          "target": -1,
+          "nextState": "near|dodge",
+          "nextMax": 0,
+          "step": 26
+        }
+      },
+      "mode": "standard",
+      "playMode": "duel",
+      "testSeed": 6120707,
+      "scenarios": [
+        {
+          "cue": "attack",
+          "distance": "near",
+          "bossPosition": {
+            "x": -2,
+            "z": 1
+          },
+          "outward": {
+            "x": 0.34289780745545134,
+            "z": 0.9393727128473789
+          },
+          "playerPosition": {
+            "x": -1.3142043850890972,
+            "z": 2.878745425694758
+          },
+          "delay": 0.18267703494057058,
+          "id": 0
+        },
+        {
+          "cue": "dodge",
+          "distance": "far",
+          "bossPosition": {
+            "x": -2,
+            "z": 1
+          },
+          "outward": {
+            "x": -0.9067021802217337,
+            "z": -0.42177145041023684
+          },
+          "playerPosition": {
+            "x": -5.445468284842588,
+            "z": -0.6027315115588998
+          },
+          "delay": 0.0906113086733967,
+          "id": 1
+        },
+        {
+          "cue": "attack",
+          "distance": "far",
+          "bossPosition": {
+            "x": -2,
+            "z": 1
+          },
+          "outward": {
+            "x": -0.34289780745545134,
+            "z": -0.9393727128473789
+          },
+          "playerPosition": {
+            "x": -3.303011668330715,
+            "z": -2.5696163088200397
+          },
+          "delay": 0.1609172709286213,
+          "id": 2
+        },
+        {
+          "cue": "advance",
+          "distance": "near",
+          "bossPosition": {
+            "x": -2,
+            "z": 1
+          },
+          "outward": {
+            "x": 0.9393727128473789,
+            "z": -0.3428978074554514
+          },
+          "playerPosition": {
+            "x": -0.12125457430524222,
+            "z": 0.3142043850890972
+          },
+          "delay": 0.09649941988289357,
+          "id": 3
+        },
+        {
+          "cue": "retreat",
+          "distance": "near",
+          "bossPosition": {
+            "x": -2,
+            "z": 1
+          },
+          "outward": {
+            "x": 0.4217714504102364,
+            "z": -0.9067021802217339
+          },
+          "playerPosition": {
+            "x": -1.1564570991795273,
+            "z": -0.8134043604434678
+          },
+          "delay": 0.178069808203727,
+          "id": 4
+        },
+        {
+          "cue": "dodge",
+          "distance": "near",
+          "bossPosition": {
+            "x": -2,
+            "z": 1
+          },
+          "outward": {
+            "x": 0.9067021802217339,
+            "z": 0.42177145041023634
+          },
+          "playerPosition": {
+            "x": -0.18659563955653224,
+            "z": 1.8435429008204727
+          },
+          "delay": 0.1792923195939511,
+          "id": 5
+        },
+        {
+          "cue": "advance",
+          "distance": "far",
+          "bossPosition": {
+            "x": -2,
+            "z": 1
+          },
+          "outward": {
+            "x": -0.9393727128473791,
+            "z": 0.34289780745545084
+          },
+          "playerPosition": {
+            "x": -5.5696163088200406,
+            "z": 2.303011668330713
+          },
+          "delay": 0.15573342675343155,
+          "id": 6
+        },
+        {
+          "cue": "retreat",
+          "distance": "far",
+          "bossPosition": {
+            "x": -2,
+            "z": 1
+          },
+          "outward": {
+            "x": -0.4217714504102369,
+            "z": 0.9067021802217337
+          },
+          "playerPosition": {
+            "x": -3.6027315115589,
+            "z": 4.445468284842588
+          },
+          "delay": 0.12061026540584863,
+          "id": 7
+        }
+      ],
+      "playerPosition": {
+        "x": 0.012415620188626998,
+        "z": -12.0290420351964
+      },
+      "bossPosition": {
+        "x": -1.9892085889078335,
+        "z": -0.5683047436845582
+      },
+      "playerFacing": {
+        "x": 0.4487786529223517,
+        "z": -0.8936429492147294
+      },
+      "lastMoveDirection": {
+        "x": 0.4487786529223517,
+        "z": -0.8936429492147294
+      },
+      "lockedPosition": {
+        "x": -0.7735253611892623,
+        "z": 0.3416524958227204
+      },
+      "playerRadius": 0.3,
+      "dangerRadius": 1.25,
+      "hp": 100,
+      "bossHp": 0,
+      "stamina": 100,
+      "tick": 5652,
+      "elapsed": 94.2,
+      "phase": "recover",
+      "phaseTime": 0,
+      "attackCd": 0,
+      "dodgeCd": 0,
+      "dodgeTime": 0,
+      "feintCd": 0,
+      "attackFlash": 0,
+      "feintFlash": 0,
+      "moveId": null,
+      "movePhase": "idle",
+      "moveElapsed": 0,
+      "moveFacing": {
+        "x": -0.830802407657535,
+        "z": 0.5565674796737975
+      },
+      "comboStep": 0,
+      "branchWindow": 0,
+      "energy": 62,
+      "skillCd": 0,
+      "parryCd": 0,
+      "parryWindow": 0,
+      "counterWindow": 0,
+      "guardCounterWindow": 0,
+      "dodgeFollowWindow": 0,
+      "skillFollowWindow": 0,
+      "guarding": false,
+      "lastDefense": "dodge",
+      "dodgeCounterWindow": 0,
+      "counterProtection": 0,
+      "perfectDodgeFlash": 0,
+      "perfectDodges": 25,
+      "dodgeCharges": 2,
+      "dodgeRecharge": 0,
+      "chargingHeavy": false,
+      "heavyChargeLevel": 0,
+      "heavyChargeTicks": 0,
+      "bossDaze": 0,
+      "bossStaggerTime": 0,
+      "hurtStun": 0,
+      "enemy": {
+        "position": {
+          "x": -1.9892085889078335,
+          "z": -0.5683047436845582
+        },
+        "random": {
+          "value": 47640972268
+        },
+        "plan": null,
+        "emitted": 0,
+        "sequence": 26,
+        "observeUntil": 6092,
+        "recoveryUntil": 6056,
+        "recentAction": "attack",
+        "ready": {},
+        "lastTick": 5455,
+        "dashDistance": 0.6185216125850662
+      },
+      "elements": {
+        "fields": [],
+        "statuses": {},
+        "cooldown": {},
+        "sequence": 0,
+        "lastStep": -1
+      },
+      "elementEvents": [],
+      "elementalDamageDealt": 1365,
+      "elementalDamageTaken": 0,
+      "reactions": 0,
+      "frostCd": 0,
+      "thermalCd": 0,
+      "enemyFrame": null,
+      "lastEnemyHit": {
+        "id": "26:0",
+        "index": 0,
+        "time": 5329,
+        "area": {
+          "type": "circle",
+          "x": -0.7735253611892623,
+          "z": 0.3416524958227204,
+          "radius": 1.25
+        },
+        "parryable": true,
+        "damage": 9,
+        "element": "heat",
+        "field": {
+          "element": "heat",
+          "radius": 1.25,
+          "durationTicks": 270,
+          "pulseDamage": 1
+        }
+      },
+      "combatLog": [
+        {
+          "tick": 7,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 20,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 20
+        },
+        {
+          "tick": 39,
+          "kind": "cancel",
+          "moveId": "skill",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 39,
+          "kind": "move-start",
+          "moveId": "skill-follow"
+        },
+        {
+          "tick": 46,
+          "kind": "impact",
+          "moveId": "skill-follow",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 63,
+          "kind": "cancel",
+          "moveId": "skill-follow",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 63,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 70,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 85,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 85,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 94,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 117,
+          "kind": "move-end",
+          "moveId": "light2"
+        },
+        {
+          "tick": 147,
+          "kind": "perfect-dodge",
+          "enemyHitId": "1:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 156,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 163,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 163,
+          "kind": "move-start",
+          "moveId": "arc-counter"
+        },
+        {
+          "tick": 168,
+          "kind": "impact",
+          "moveId": "arc-counter",
+          "hit": true,
+          "damage": 38
+        },
+        {
+          "tick": 190,
+          "kind": "cancel",
+          "moveId": "arc-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 190,
+          "kind": "move-start",
+          "moveId": "field-ultimate"
+        },
+        {
+          "tick": 227,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 227,
+          "kind": "impact",
+          "moveId": "field-ultimate",
+          "hit": true,
+          "damage": 90
+        },
+        {
+          "tick": 263,
+          "kind": "cancel",
+          "moveId": "field-ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 263,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 270,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 285,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 285,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 294,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 311,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 311,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 325,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 16
+        },
+        {
+          "tick": 347,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 347,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 354,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 369,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 369,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 378,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 395,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 395,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 409,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 12
+        },
+        {
+          "tick": 440,
+          "kind": "move-end",
+          "moveId": "light3"
+        },
+        {
+          "tick": 455,
+          "kind": "perfect-dodge",
+          "enemyHitId": "2:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 455,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 485,
+          "kind": "perfect-dodge",
+          "enemyHitId": "2:1",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 485,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:1",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 492,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 505,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 524,
+          "kind": "cancel",
+          "moveId": "skill",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 524,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 535,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 562,
+          "kind": "move-end",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 569,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 576,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 591,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 591,
+          "kind": "move-start",
+          "moveId": "ultimate"
+        },
+        {
+          "tick": 628,
+          "kind": "impact",
+          "moveId": "ultimate",
+          "hit": true,
+          "damage": 90
+        },
+        {
+          "tick": 643,
+          "kind": "cancel",
+          "moveId": "ultimate",
+          "reason": "闪避取消起手或恢复"
+        },
+        {
+          "tick": 653,
+          "kind": "perfect-dodge",
+          "enemyHitId": "3:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 653,
+          "kind": "enemy-strike",
+          "enemyHitId": "3:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 671,
+          "kind": "move-start",
+          "moveId": "dodge-counter"
+        },
+        {
+          "tick": 676,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 676,
+          "kind": "impact",
+          "moveId": "dodge-counter",
+          "hit": true,
+          "damage": 34
+        },
+        {
+          "tick": 698,
+          "kind": "cancel",
+          "moveId": "dodge-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 698,
+          "kind": "move-start",
+          "moveId": "dodge-follow"
+        },
+        {
+          "tick": 703,
+          "kind": "impact",
+          "moveId": "dodge-follow",
+          "hit": true,
+          "damage": 17
+        },
+        {
+          "tick": 720,
+          "kind": "cancel",
+          "moveId": "dodge-follow",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 720,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 727,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 742,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 742,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 755,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 26
+        },
+        {
+          "tick": 774,
+          "kind": "cancel",
+          "moveId": "skill",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 774,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 785,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 23
+        },
+        {
+          "tick": 805,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 805,
+          "kind": "move-start",
+          "moveId": "skill-follow"
+        },
+        {
+          "tick": 812,
+          "kind": "impact",
+          "moveId": "skill-follow",
+          "hit": true,
+          "damage": 23
+        },
+        {
+          "tick": 829,
+          "kind": "cancel",
+          "moveId": "skill-follow",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 829,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 836,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 851,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 851,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 860,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 883,
+          "kind": "move-end",
+          "moveId": "light2"
+        },
+        {
+          "tick": 898,
+          "kind": "perfect-dodge",
+          "enemyHitId": "4:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 898,
+          "kind": "enemy-strike",
+          "enemyHitId": "4:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 915,
+          "kind": "move-start",
+          "moveId": "field-ultimate"
+        },
+        {
+          "tick": 917,
+          "kind": "cancel",
+          "moveId": "field-ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 917,
+          "kind": "move-start",
+          "moveId": "arc-counter"
+        },
+        {
+          "tick": 922,
+          "kind": "impact",
+          "moveId": "arc-counter",
+          "hit": true,
+          "damage": 38
+        },
+        {
+          "tick": 944,
+          "kind": "cancel",
+          "moveId": "arc-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 944,
+          "kind": "move-start",
+          "moveId": "dodge-follow"
+        },
+        {
+          "tick": 949,
+          "kind": "impact",
+          "moveId": "dodge-follow",
+          "hit": true,
+          "damage": 13
+        },
+        {
+          "tick": 966,
+          "kind": "cancel",
+          "moveId": "dodge-follow",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 966,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 973,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 988,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 988,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 999,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 1026,
+          "kind": "move-end",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 1045,
+          "kind": "perfect-dodge",
+          "enemyHitId": "5:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 1045,
+          "kind": "enemy-strike",
+          "enemyHitId": "5:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 1075,
+          "kind": "enemy-strike",
+          "enemyHitId": "5:1",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 1076,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 1089,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 20
+        },
+        {
+          "tick": 1108,
+          "kind": "cancel",
+          "moveId": "skill",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1108,
+          "kind": "move-start",
+          "moveId": "skill-follow"
+        },
+        {
+          "tick": 1115,
+          "kind": "impact",
+          "moveId": "skill-follow",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 1132,
+          "kind": "cancel",
+          "moveId": "skill-follow",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1132,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 1139,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 1154,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1154,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 1163,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 1186,
+          "kind": "move-end",
+          "moveId": "light2"
+        },
+        {
+          "tick": 1255,
+          "kind": "perfect-dodge",
+          "enemyHitId": "6:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 1255,
+          "kind": "enemy-strike",
+          "enemyHitId": "6:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 1264,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 1275,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 1275,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 1295,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1295,
+          "kind": "move-start",
+          "moveId": "field-ultimate"
+        },
+        {
+          "tick": 1299,
+          "kind": "cancel",
+          "moveId": "field-ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1299,
+          "kind": "move-start",
+          "moveId": "dodge-counter"
+        },
+        {
+          "tick": 1304,
+          "kind": "impact",
+          "moveId": "dodge-counter",
+          "hit": true,
+          "damage": 44
+        },
+        {
+          "tick": 1326,
+          "kind": "cancel",
+          "moveId": "dodge-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1326,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 1333,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 1348,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1348,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 1357,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 1374,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1374,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 1388,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 16
+        },
+        {
+          "tick": 1416,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "闪避取消起手或恢复"
+        },
+        {
+          "tick": 1421,
+          "kind": "perfect-dodge",
+          "enemyHitId": "7:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 1421,
+          "kind": "enemy-strike",
+          "enemyHitId": "7:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 1479,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 1492,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 20
+        },
+        {
+          "tick": 1518,
+          "kind": "move-end",
+          "moveId": "skill"
+        },
+        {
+          "tick": 1565,
+          "kind": "perfect-dodge",
+          "enemyHitId": "8:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 1565,
+          "kind": "enemy-strike",
+          "enemyHitId": "8:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 1583,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 1594,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 1614,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1614,
+          "kind": "move-start",
+          "moveId": "field-ultimate"
+        },
+        {
+          "tick": 1651,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 1651,
+          "kind": "impact",
+          "moveId": "field-ultimate",
+          "hit": true,
+          "damage": 90
+        },
+        {
+          "tick": 1687,
+          "kind": "cancel",
+          "moveId": "field-ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1687,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 1694,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 1709,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1709,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 1718,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 1735,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1735,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 1749,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 16
+        },
+        {
+          "tick": 1771,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1771,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 1778,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 1793,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1793,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 1802,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 1819,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 1819,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 1833,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 12
+        },
+        {
+          "tick": 1864,
+          "kind": "move-end",
+          "moveId": "light3"
+        },
+        {
+          "tick": 1879,
+          "kind": "perfect-dodge",
+          "enemyHitId": "9:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 1879,
+          "kind": "enemy-strike",
+          "enemyHitId": "9:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 1909,
+          "kind": "perfect-dodge",
+          "enemyHitId": "9:1",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 1909,
+          "kind": "enemy-strike",
+          "enemyHitId": "9:1",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 1925,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 1938,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 20
+        },
+        {
+          "tick": 1964,
+          "kind": "move-end",
+          "moveId": "skill"
+        },
+        {
+          "tick": 1973,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 1984,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 2004,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2004,
+          "kind": "move-start",
+          "moveId": "ultimate"
+        },
+        {
+          "tick": 2041,
+          "kind": "impact",
+          "moveId": "ultimate",
+          "hit": true,
+          "damage": 90
+        },
+        {
+          "tick": 2079,
+          "kind": "cancel",
+          "moveId": "ultimate",
+          "reason": "闪避取消起手或恢复"
+        },
+        {
+          "tick": 2089,
+          "kind": "perfect-dodge",
+          "enemyHitId": "10:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 2089,
+          "kind": "enemy-strike",
+          "enemyHitId": "10:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 2116,
+          "kind": "move-start",
+          "moveId": "dodge-counter"
+        },
+        {
+          "tick": 2121,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 2121,
+          "kind": "impact",
+          "moveId": "dodge-counter",
+          "hit": true,
+          "damage": 34
+        },
+        {
+          "tick": 2143,
+          "kind": "cancel",
+          "moveId": "dodge-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2143,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 2150,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 2165,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2165,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 2174,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 2191,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2191,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 2204,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 26
+        },
+        {
+          "tick": 2223,
+          "kind": "cancel",
+          "moveId": "skill",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2223,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 2234,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 23
+        },
+        {
+          "tick": 2254,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2254,
+          "kind": "move-start",
+          "moveId": "skill-follow"
+        },
+        {
+          "tick": 2261,
+          "kind": "impact",
+          "moveId": "skill-follow",
+          "hit": true,
+          "damage": 23
+        },
+        {
+          "tick": 2278,
+          "kind": "cancel",
+          "moveId": "skill-follow",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2278,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 2285,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 2300,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2300,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 2309,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 2332,
+          "kind": "move-end",
+          "moveId": "light2"
+        },
+        {
+          "tick": 2349,
+          "kind": "perfect-dodge",
+          "enemyHitId": "11:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 2349,
+          "kind": "enemy-strike",
+          "enemyHitId": "11:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 2379,
+          "kind": "hit",
+          "enemyHitId": "11:1",
+          "damage": 8
+        },
+        {
+          "tick": 2379,
+          "kind": "enemy-strike",
+          "enemyHitId": "11:1",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 2403,
+          "kind": "move-start",
+          "moveId": "ultimate"
+        },
+        {
+          "tick": 2440,
+          "kind": "impact",
+          "moveId": "ultimate",
+          "hit": true,
+          "damage": 90
+        },
+        {
+          "tick": 2476,
+          "kind": "cancel",
+          "moveId": "ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2476,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 2483,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 2503,
+          "kind": "move-end",
+          "moveId": "light1"
+        },
+        {
+          "tick": 2553,
+          "kind": "perfect-dodge",
+          "enemyHitId": "12:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 2553,
+          "kind": "enemy-strike",
+          "enemyHitId": "12:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 2563,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 2576,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 20
+        },
+        {
+          "tick": 2595,
+          "kind": "cancel",
+          "moveId": "skill",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2595,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 2599,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2599,
+          "kind": "move-start",
+          "moveId": "arc-counter"
+        },
+        {
+          "tick": 2604,
+          "kind": "impact",
+          "moveId": "arc-counter",
+          "hit": true,
+          "damage": 38
+        },
+        {
+          "tick": 2626,
+          "kind": "cancel",
+          "moveId": "arc-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2626,
+          "kind": "move-start",
+          "moveId": "skill-follow"
+        },
+        {
+          "tick": 2633,
+          "kind": "impact",
+          "moveId": "skill-follow",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 2650,
+          "kind": "cancel",
+          "moveId": "skill-follow",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2650,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 2657,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 2672,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2672,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 2681,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 2704,
+          "kind": "move-end",
+          "moveId": "light2"
+        },
+        {
+          "tick": 2745,
+          "kind": "perfect-dodge",
+          "enemyHitId": "13:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 2745,
+          "kind": "enemy-strike",
+          "enemyHitId": "13:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 2775,
+          "kind": "enemy-strike",
+          "enemyHitId": "13:1",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 2785,
+          "kind": "move-start",
+          "moveId": "dodge-counter"
+        },
+        {
+          "tick": 2790,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 2790,
+          "kind": "impact",
+          "moveId": "dodge-counter",
+          "hit": true,
+          "damage": 34
+        },
+        {
+          "tick": 2812,
+          "kind": "cancel",
+          "moveId": "dodge-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2812,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 2823,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 23
+        },
+        {
+          "tick": 2843,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2843,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 2856,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 26
+        },
+        {
+          "tick": 2875,
+          "kind": "cancel",
+          "moveId": "skill",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2875,
+          "kind": "move-start",
+          "moveId": "ultimate"
+        },
+        {
+          "tick": 2912,
+          "kind": "impact",
+          "moveId": "ultimate",
+          "hit": true,
+          "damage": 117
+        },
+        {
+          "tick": 2948,
+          "kind": "cancel",
+          "moveId": "ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2948,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 2955,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 2970,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 2970,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 2979,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 3002,
+          "kind": "move-end",
+          "moveId": "light2"
+        },
+        {
+          "tick": 3012,
+          "kind": "perfect-dodge",
+          "enemyHitId": "14:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 3012,
+          "kind": "enemy-strike",
+          "enemyHitId": "14:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 3013,
+          "kind": "move-start",
+          "moveId": "arc-counter"
+        },
+        {
+          "tick": 3018,
+          "kind": "impact",
+          "moveId": "arc-counter",
+          "hit": true,
+          "damage": 38
+        },
+        {
+          "tick": 3040,
+          "kind": "cancel",
+          "moveId": "arc-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3040,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 3051,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 3071,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3071,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 3078,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 3093,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3093,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 3102,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 3125,
+          "kind": "move-end",
+          "moveId": "light2"
+        },
+        {
+          "tick": 3135,
+          "kind": "perfect-dodge",
+          "enemyHitId": "15:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 3135,
+          "kind": "enemy-strike",
+          "enemyHitId": "15:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 3168,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 3181,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 20
+        },
+        {
+          "tick": 3200,
+          "kind": "cancel",
+          "moveId": "skill",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3200,
+          "kind": "move-start",
+          "moveId": "field-ultimate"
+        },
+        {
+          "tick": 3237,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 3237,
+          "kind": "impact",
+          "moveId": "field-ultimate",
+          "hit": true,
+          "damage": 90
+        },
+        {
+          "tick": 3273,
+          "kind": "cancel",
+          "moveId": "field-ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3273,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 3280,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 3295,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3295,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 3304,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 3321,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3321,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 3335,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 16
+        },
+        {
+          "tick": 3357,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3357,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 3364,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 3379,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3379,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 3388,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 3405,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3405,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 3419,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 12
+        },
+        {
+          "tick": 3450,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "闪避取消起手或恢复"
+        },
+        {
+          "tick": 3459,
+          "kind": "perfect-dodge",
+          "enemyHitId": "16:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 3459,
+          "kind": "enemy-strike",
+          "enemyHitId": "16:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 3468,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 3479,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 3494,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3494,
+          "kind": "move-start",
+          "moveId": "arc-counter"
+        },
+        {
+          "tick": 3499,
+          "kind": "impact",
+          "moveId": "arc-counter",
+          "hit": true,
+          "damage": 38
+        },
+        {
+          "tick": 3521,
+          "kind": "cancel",
+          "moveId": "arc-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3521,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 3528,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 3543,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3543,
+          "kind": "move-start",
+          "moveId": "ultimate"
+        },
+        {
+          "tick": 3580,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 3580,
+          "kind": "impact",
+          "moveId": "ultimate",
+          "hit": true,
+          "damage": 90
+        },
+        {
+          "tick": 3616,
+          "kind": "cancel",
+          "moveId": "ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3616,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 3623,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 3638,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3638,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 3647,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 3664,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3664,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 3678,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 16
+        },
+        {
+          "tick": 3700,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3700,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 3713,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 26
+        },
+        {
+          "tick": 3732,
+          "kind": "cancel",
+          "moveId": "skill",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3732,
+          "kind": "move-start",
+          "moveId": "skill-follow"
+        },
+        {
+          "tick": 3739,
+          "kind": "impact",
+          "moveId": "skill-follow",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 3756,
+          "kind": "cancel",
+          "moveId": "skill-follow",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3756,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 3763,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 3783,
+          "kind": "move-end",
+          "moveId": "light1"
+        },
+        {
+          "tick": 3802,
+          "kind": "perfect-dodge",
+          "enemyHitId": "18:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 3802,
+          "kind": "enemy-strike",
+          "enemyHitId": "18:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 3811,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 3813,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3813,
+          "kind": "move-start",
+          "moveId": "dodge-counter"
+        },
+        {
+          "tick": 3818,
+          "kind": "impact",
+          "moveId": "dodge-counter",
+          "hit": true,
+          "damage": 34
+        },
+        {
+          "tick": 3840,
+          "kind": "cancel",
+          "moveId": "dodge-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3840,
+          "kind": "move-start",
+          "moveId": "dodge-follow"
+        },
+        {
+          "tick": 3845,
+          "kind": "impact",
+          "moveId": "dodge-follow",
+          "hit": true,
+          "damage": 13
+        },
+        {
+          "tick": 3862,
+          "kind": "cancel",
+          "moveId": "dodge-follow",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3862,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 3869,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 3884,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3884,
+          "kind": "move-start",
+          "moveId": "field-ultimate"
+        },
+        {
+          "tick": 3921,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 3921,
+          "kind": "impact",
+          "moveId": "field-ultimate",
+          "hit": true,
+          "damage": 90
+        },
+        {
+          "tick": 3957,
+          "kind": "cancel",
+          "moveId": "field-ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3957,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 3964,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 3979,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 3979,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 3988,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 4005,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4005,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 4019,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 16
+        },
+        {
+          "tick": 4041,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4041,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 4048,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 4063,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4063,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 4072,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 4089,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4089,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 4103,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 12
+        },
+        {
+          "tick": 4125,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4125,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 4132,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 4147,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4147,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 4156,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 4171,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "闪避取消起手或恢复"
+        },
+        {
+          "tick": 4179,
+          "kind": "perfect-dodge",
+          "enemyHitId": "20:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 4179,
+          "kind": "enemy-strike",
+          "enemyHitId": "20:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 4189,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 4200,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 4220,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4220,
+          "kind": "move-start",
+          "moveId": "ultimate"
+        },
+        {
+          "tick": 4222,
+          "kind": "cancel",
+          "moveId": "ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4222,
+          "kind": "move-start",
+          "moveId": "dodge-counter"
+        },
+        {
+          "tick": 4227,
+          "kind": "impact",
+          "moveId": "dodge-counter",
+          "hit": true,
+          "damage": 34
+        },
+        {
+          "tick": 4249,
+          "kind": "cancel",
+          "moveId": "dodge-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4249,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 4256,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 4271,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4271,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 4280,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 4297,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4297,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 4311,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 12
+        },
+        {
+          "tick": 4333,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4333,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 4340,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 4359,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "闪避取消起手或恢复"
+        },
+        {
+          "tick": 4359,
+          "kind": "perfect-dodge",
+          "enemyHitId": "21:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 4359,
+          "kind": "enemy-strike",
+          "enemyHitId": "21:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 4390,
+          "kind": "move-start",
+          "moveId": "dodge-counter"
+        },
+        {
+          "tick": 4395,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 4395,
+          "kind": "impact",
+          "moveId": "dodge-counter",
+          "hit": true,
+          "damage": 34
+        },
+        {
+          "tick": 4425,
+          "kind": "cancel",
+          "moveId": "dodge-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4425,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 4436,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 23
+        },
+        {
+          "tick": 4456,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4456,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 4463,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 4478,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4478,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 4487,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 4504,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4504,
+          "kind": "move-start",
+          "moveId": "ultimate"
+        },
+        {
+          "tick": 4541,
+          "kind": "impact",
+          "moveId": "ultimate",
+          "hit": true,
+          "damage": 90
+        },
+        {
+          "tick": 4577,
+          "kind": "cancel",
+          "moveId": "ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4577,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 4584,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 4599,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4599,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 4608,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 4617,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "受到敌人攻击"
+        },
+        {
+          "tick": 4617,
+          "kind": "hit",
+          "enemyHitId": "22:0",
+          "damage": 12
+        },
+        {
+          "tick": 4617,
+          "kind": "enemy-strike",
+          "enemyHitId": "22:0",
+          "hit": true,
+          "damage": 12
+        },
+        {
+          "tick": 4629,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 4643,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 12
+        },
+        {
+          "tick": 4665,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4665,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 4672,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 4687,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4687,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 4696,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 4713,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4713,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 4727,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 12
+        },
+        {
+          "tick": 4749,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4749,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 4753,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "闪避取消起手或恢复"
+        },
+        {
+          "tick": 4761,
+          "kind": "perfect-dodge",
+          "enemyHitId": "23:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 4761,
+          "kind": "enemy-strike",
+          "enemyHitId": "23:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 4770,
+          "kind": "move-start",
+          "moveId": "thermal-burst"
+        },
+        {
+          "tick": 4781,
+          "kind": "impact",
+          "moveId": "thermal-burst",
+          "hit": true,
+          "damage": 18
+        },
+        {
+          "tick": 4801,
+          "kind": "cancel",
+          "moveId": "thermal-burst",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4801,
+          "kind": "move-start",
+          "moveId": "dodge-follow"
+        },
+        {
+          "tick": 4806,
+          "kind": "impact",
+          "moveId": "dodge-follow",
+          "hit": true,
+          "damage": 13
+        },
+        {
+          "tick": 4823,
+          "kind": "cancel",
+          "moveId": "dodge-follow",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4823,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 4830,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 4845,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4845,
+          "kind": "move-start",
+          "moveId": "ultimate"
+        },
+        {
+          "tick": 4882,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 4882,
+          "kind": "impact",
+          "moveId": "ultimate",
+          "hit": true,
+          "damage": 90
+        },
+        {
+          "tick": 4918,
+          "kind": "cancel",
+          "moveId": "ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4918,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 4925,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 4940,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4940,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 4949,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 4966,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 4966,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 4980,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 16
+        },
+        {
+          "tick": 5002,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 5002,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 5009,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 5024,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 5024,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 5033,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 5050,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 5050,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 5064,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 12
+        },
+        {
+          "tick": 5086,
+          "kind": "cancel",
+          "moveId": "light3",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 5086,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 5093,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 5101,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "闪避取消起手或恢复"
+        },
+        {
+          "tick": 5110,
+          "kind": "perfect-dodge",
+          "enemyHitId": "25:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 5110,
+          "kind": "enemy-strike",
+          "enemyHitId": "25:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 5140,
+          "kind": "perfect-dodge",
+          "enemyHitId": "25:1",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 5140,
+          "kind": "enemy-strike",
+          "enemyHitId": "25:1",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 5183,
+          "kind": "move-start",
+          "moveId": "dodge-counter"
+        },
+        {
+          "tick": 5188,
+          "kind": "impact",
+          "moveId": "dodge-counter",
+          "hit": true,
+          "damage": 34
+        },
+        {
+          "tick": 5210,
+          "kind": "cancel",
+          "moveId": "dodge-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 5210,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 5217,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 5232,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 5232,
+          "kind": "move-start",
+          "moveId": "ultimate"
+        },
+        {
+          "tick": 5269,
+          "kind": "impact",
+          "moveId": "ultimate",
+          "hit": true,
+          "damage": 90
+        },
+        {
+          "tick": 5305,
+          "kind": "cancel",
+          "moveId": "ultimate",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 5305,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 5312,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 5320,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "闪避取消起手或恢复"
+        },
+        {
+          "tick": 5329,
+          "kind": "perfect-dodge",
+          "enemyHitId": "26:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 5329,
+          "kind": "enemy-strike",
+          "enemyHitId": "26:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 5345,
+          "kind": "move-start",
+          "moveId": "dodge-counter"
+        },
+        {
+          "tick": 5350,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 5350,
+          "kind": "impact",
+          "moveId": "dodge-counter",
+          "hit": true,
+          "damage": 34
+        },
+        {
+          "tick": 5372,
+          "kind": "cancel",
+          "moveId": "dodge-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 5372,
+          "kind": "move-start",
+          "moveId": "dodge-follow"
+        },
+        {
+          "tick": 5377,
+          "kind": "impact",
+          "moveId": "dodge-follow",
+          "hit": true,
+          "damage": 17
+        },
+        {
+          "tick": 5394,
+          "kind": "cancel",
+          "moveId": "dodge-follow",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 5394,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 5401,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 5
+        },
+        {
+          "tick": 5416,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 5416,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 5425,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 5442,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 5442,
+          "kind": "move-start",
+          "moveId": "light3"
+        },
+        {
+          "tick": 5456,
+          "kind": "impact",
+          "moveId": "light3",
+          "hit": true,
+          "damage": 1
+        },
+        {
+          "tick": 5487,
+          "kind": "move-end",
+          "moveId": "light3"
+        }
+      ],
+      "combatActionCounts": {
+        "attack": 106,
+        "dodge": 25,
+        "feint": 0,
+        "heavy": 0,
+        "skill": 11,
+        "frost": 0,
+        "thermal": 16,
+        "ultimate": 15,
+        "parry": 0,
+        "guard": 0
+      },
+      "hurtFlash": 0,
+      "bossFlash": 0,
+      "playerMoving": true,
+      "exposed": true,
+      "changed": true,
+      "bonusSpent": false,
+      "lastDamage": 1,
+      "hits": 140,
+      "damageDealt": 4200,
+      "damageTaken": 20,
+      "betrayals": 18,
+      "round": 26,
+      "history": [
+        "attack",
+        "attack",
+        "attack",
+        "attack",
+        "dodge",
+        "advance",
+        "dodge",
+        "advance",
+        "attack",
+        "attack",
+        "attack",
+        "attack",
+        "dodge",
+        "advance",
+        "attack",
+        "attack",
+        "attack",
+        "attack",
+        "attack",
+        "retreat",
+        "retreat",
+        "retreat",
+        "retreat",
+        "retreat"
+      ],
+      "lastWarningAction": "dodge",
+      "lockedHistoryCount": 24,
+      "prediction": {
+        "action": "advance",
+        "confidence": 0.23574803498179212,
+        "probabilities": {
+          "attack": 0.26622828227315803,
+          "dodge": 0.23179540047189176,
+          "advance": 0.23574803498179212,
+          "retreat": 0.26622828227315803
+        }
+      },
+      "lockedSource": "local",
+      "result": "win",
+      "stage": "single-train",
+      "stageTicks": 5652,
+      "demoTraining": false,
+      "lastDecision": {
+        "state": "near|attack",
+        "action": "advance",
+        "exploring": true,
+        "reason": "ε=0.30：本次探索另一个反制，结果会反馈给 Q 表。",
+        "epsilon": 0.3,
+        "values": {
+          "attack": -0.8839709374999999,
+          "dodge": -1.02246999421875,
+          "advance": -1.00556149596875,
+          "retreat": -0.8839709374999999
+        }
+      },
+      "lastUpdate": {
+        "state": "near|attack",
+        "action": "advance",
+        "reward": -1,
+        "oldQ": -1.00556149596875,
+        "newQ": -1.0036149723796874,
+        "tdDelta": 0.0055614959687499965,
+        "target": -1,
+        "nextState": "near|dodge",
+        "nextMax": 0,
+        "step": 26
+      },
+      "trainingCounts": {
+        "attack": 148,
+        "dodge": 25,
+        "advance": 21,
+        "retreat": 10
+      },
+      "stageTrainingCounts": {
+        "attack": 148,
+        "dodge": 25,
+        "advance": 21,
+        "retreat": 10
+      },
+      "stateCounts": {
+        "near|attack": 25,
+        "near|advance": 1
+      },
+      "report": {
+        "before": null,
+        "after": null
+      },
+      "summary": "三份权限已收回，裁决核心已停机。零走出第零号裁决庭：预测可以描述过去，不能替你决定未来。用时 94.2 秒，造成伤害 4200，承受伤害 20，先知完成 26 次真实 Q 更新。",
+      "message": "三份权限已收回，裁决核心已停机。零走出第零号裁决庭：预测可以描述过去，不能替你决定未来。用时 94.2 秒，造成伤害 4200，承受伤害 20，先知完成 26 次真实 Q 更新。",
+      "events": [
+        "duel-feedback:147:1:-1",
+        "duel-feedback:485:2:-1",
+        "duel-feedback:653:3:-1",
+        "duel-feedback:898:4:-1",
+        "duel-feedback:1075:5:-1",
+        "duel-feedback:1255:6:-1",
+        "duel-feedback:1421:7:-1",
+        "duel-feedback:1565:8:-1",
+        "duel-feedback:1909:9:-1",
+        "duel-feedback:2089:10:-1",
+        "duel-feedback:2379:11:0",
+        "duel-feedback:2553:12:-1",
+        "duel-feedback:2775:13:-1",
+        "duel-feedback:3012:14:-1",
+        "duel-feedback:3135:15:-1",
+        "duel-feedback:3459:16:-1",
+        "duel-feedback:3580:17:-1",
+        "duel-feedback:3802:18:-1",
+        "duel-feedback:3921:19:-1",
+        "duel-feedback:4179:20:-1",
+        "duel-feedback:4359:21:-1",
+        "duel-feedback:4617:22:1",
+        "duel-feedback:4761:23:-1",
+        "duel-feedback:4882:24:-1",
+        "duel-feedback:5140:25:-1",
+        "duel-feedback:5329:26:-1"
+      ],
+      "testLog": [],
+      "recentSignal": "retreat",
+      "dodgeDirection": {
+        "x": 0.4487786529223554,
+        "z": -0.8936429492147274
+      },
+      "lastObserved": 5649,
+      "stageRound": 0,
+      "scenario": null,
+      "responseStarted": false,
+      "updatesAtTestStart": 0,
+      "testAttempts": 0,
+      "testHits": 0,
+      "testUnseen": 0,
+      "trainingPositions": [],
+      "timeLimit": 180,
+      "impactResolved": true,
+      "lastLightStep": 0,
+      "pendingCommand": null,
+      "pendingPerfect": null,
+      "previousAttack": false,
+      "currentAttackPressed": false,
+      "duelPolicy": null,
+      "staggerPunishUsed": false,
+      "elementSequence": 0
+    }
+  },
+  "errors": [],
+  "summary": "不可泛化 · 主线结算\n\n判决已撤销。\n\n三份权限已收回，裁决核心已停机。零走出第零号裁决庭：预测可以描述过去，不能替你决定未来。用时 94.2 秒，造成伤害 4200，承受伤害 20，先知完成 26 次真实 Q 更新。\n\n零的选择由真实行动、锁定预测和成功反证共同决定；本次只证明模型有明确的情境边界。\n\n录痕证据 0 条 · 反证凭证 0 张 · 授权 3/3\n用时 94.2秒 · 造成伤害 4200 · 承受伤害 20\n重新挑战主线 ↻\n返回入口"
+}

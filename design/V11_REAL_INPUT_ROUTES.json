@@ -1,0 +1,2033 @@
+{
+  "version": "v11 ongoing iteration, not frozen; normal continuous game clock with automated key timing",
+  "routes": {
+    "JH": {
+      "seen": true,
+      "tick": 52,
+      "hp": 120,
+      "move": "thrust",
+      "position": {
+        "x": 0.17728096681190378,
+        "z": 1.1176330361996571
+      },
+      "boss": {
+        "x": 0.6628738593885589,
+        "z": -0.11358664619254223
+      },
+      "daze": 8.4,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 13,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 20,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 35,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 35,
+          "kind": "move-start",
+          "moveId": "thrust"
+        },
+        {
+          "tick": 46,
+          "kind": "impact",
+          "moveId": "thrust",
+          "hit": true,
+          "damage": 16
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "heavy-thrust",
+          "activeClip": "Thrust"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 21,
+        "musicVoices": 19,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "JJH": {
+      "seen": true,
+      "tick": 71,
+      "hp": 120,
+      "move": "sweep",
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.8053658717303456,
+        "z": 0.1666834148077672
+      },
+      "daze": 13.02,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 6,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 13,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 28,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 28,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 37,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 54,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 54,
+          "kind": "move-start",
+          "moveId": "sweep"
+        },
+        {
+          "tick": 70,
+          "kind": "impact",
+          "moveId": "sweep",
+          "hit": true,
+          "damage": 21
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "heavy-sweep",
+          "activeClip": "Sweep"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 16,
+        "musicVoices": 14,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "KJ-during-dodge": {
+      "seen": true,
+      "tick": 24,
+      "hp": 120,
+      "move": "dash-attack",
+      "position": {
+        "x": 0.04917835351980582,
+        "z": 0.6199881495798254
+      },
+      "boss": {
+        "x": 0.3294005265276955,
+        "z": -0.23245682792343736
+      },
+      "daze": 5.46,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 13,
+          "kind": "move-start",
+          "moveId": "dash-attack"
+        },
+        {
+          "tick": 17,
+          "kind": "impact",
+          "moveId": "dash-attack",
+          "hit": true,
+          "damage": 13
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "dash-attack",
+          "activeClip": "DashAttack"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 25,
+        "musicVoices": 23,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "KJ-after-dodge": {
+      "seen": true,
+      "tick": 35,
+      "hp": 120,
+      "move": "dodge-follow",
+      "position": {
+        "x": -0.28304713987662455,
+        "z": -0.04482548334110538
+      },
+      "boss": {
+        "x": 0.576745736672275,
+        "z": -0.009895265941459496
+      },
+      "daze": 5.46,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 25,
+          "kind": "move-start",
+          "moveId": "dodge-follow"
+        },
+        {
+          "tick": 30,
+          "kind": "impact",
+          "moveId": "dodge-follow",
+          "hit": true,
+          "damage": 13
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "dodge-attack",
+          "activeClip": "DodgeAttack"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 23,
+        "musicVoices": 21,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "UJ": {
+      "seen": true,
+      "tick": 51,
+      "hp": 120,
+      "move": "skill-follow",
+      "position": {
+        "x": 0.1712756690169659,
+        "z": 1.218549652759185
+      },
+      "boss": {
+        "x": 0.6387445142147825,
+        "z": -0.08587685217824381
+      },
+      "daze": 15.96,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 6,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 19,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 20
+        },
+        {
+          "tick": 38,
+          "kind": "cancel",
+          "moveId": "skill",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 38,
+          "kind": "move-start",
+          "moveId": "skill-follow"
+        },
+        {
+          "tick": 45,
+          "kind": "impact",
+          "moveId": "skill-follow",
+          "hit": true,
+          "damage": 18
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "skill-followup",
+          "activeClip": "SkillFollowup"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 20,
+        "musicVoices": 18,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "OH": {
+      "seen": true,
+      "tick": 71,
+      "hp": 120,
+      "move": "frost-shatter",
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.8053658717303456,
+        "z": 0.1666834148077672
+      },
+      "daze": 10.08,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 8,
+          "kind": "move-start",
+          "moveId": "frost-field"
+        },
+        {
+          "tick": 24,
+          "kind": "impact",
+          "moveId": "frost-field",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 49,
+          "kind": "move-end",
+          "moveId": "frost-field"
+        },
+        {
+          "tick": 53,
+          "kind": "move-start",
+          "moveId": "frost-shatter"
+        },
+        {
+          "tick": 69,
+          "kind": "impact",
+          "moveId": "frost-shatter",
+          "hit": true,
+          "damage": 24
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "heavy-strike",
+          "activeClip": "Heavy"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 16,
+        "musicVoices": 15,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "FJ": {
+      "seen": true,
+      "tick": 159,
+      "hp": 120,
+      "move": "riposte",
+      "position": {
+        "x": 0.14874441241439917,
+        "z": 1.7394714991109512
+      },
+      "boss": {
+        "x": 0.9931298420259104,
+        "z": 0.2605153045322649
+      },
+      "daze": 41.34,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 140,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 147,
+          "kind": "parry",
+          "enemyHitId": "1:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 149,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 149,
+          "kind": "move-start",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 154,
+          "kind": "impact",
+          "moveId": "riposte",
+          "hit": true,
+          "damage": 27
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "parry-counter",
+          "activeClip": "Riposte"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 25,
+        "musicVoices": 21,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "GJ": {
+      "seen": true,
+      "tick": 160,
+      "hp": 117,
+      "move": "guard-counter",
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.5191527845475592,
+        "z": 1.0906946049594417
+      },
+      "daze": 13.14,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 147,
+          "kind": "guard",
+          "enemyHitId": "1:0",
+          "damage": 3,
+          "hit": true
+        },
+        {
+          "tick": 147,
+          "kind": "hit",
+          "enemyHitId": "1:0",
+          "damage": 3
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": true,
+          "damage": 3
+        },
+        {
+          "tick": 149,
+          "kind": "move-start",
+          "moveId": "guard-counter"
+        },
+        {
+          "tick": 156,
+          "kind": "impact",
+          "moveId": "guard-counter",
+          "hit": true,
+          "damage": 17
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 24,
+        "musicVoices": 21,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "GH": {
+      "seen": true,
+      "tick": 168,
+      "hp": 117,
+      "move": "guard-heavy",
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.4462332372431975,
+        "z": 1.2184144973328532
+      },
+      "daze": 17.759999999999998,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 147,
+          "kind": "guard",
+          "enemyHitId": "1:0",
+          "damage": 3,
+          "hit": true
+        },
+        {
+          "tick": 147,
+          "kind": "hit",
+          "enemyHitId": "1:0",
+          "damage": 3
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": true,
+          "damage": 3
+        },
+        {
+          "tick": 151,
+          "kind": "move-start",
+          "moveId": "guard-heavy"
+        },
+        {
+          "tick": 166,
+          "kind": "impact",
+          "moveId": "guard-heavy",
+          "hit": true,
+          "damage": 28
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "heavy-sweep",
+          "activeClip": "Sweep"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 20,
+        "musicVoices": 18,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "perfect-KJ": {
+      "seen": true,
+      "tick": 157,
+      "hp": 120,
+      "move": "dodge-counter",
+      "position": {
+        "x": 0.08643315236381055,
+        "z": 0.774102956730091
+      },
+      "boss": {
+        "x": 0.8108309737650061,
+        "z": 0.5798150354657944
+      },
+      "daze": 34,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 147,
+          "kind": "perfect-dodge",
+          "enemyHitId": "1:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 148,
+          "kind": "move-start",
+          "moveId": "dodge-counter"
+        },
+        {
+          "tick": 153,
+          "kind": "impact",
+          "moveId": "dodge-counter",
+          "hit": true,
+          "damage": 34
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "dodge-counter",
+          "activeClip": "DodgeCounter"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 24,
+        "musicVoices": 21,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "record-perfect-KJ": {
+      "seen": true,
+      "tick": 157,
+      "hp": 120,
+      "move": "arc-counter",
+      "position": {
+        "x": 0.09255229657313846,
+        "z": 0.36400089808943775
+      },
+      "boss": {
+        "x": 0.8108309737650061,
+        "z": 0.5798150354657944
+      },
+      "daze": 42.4,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 7,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 20,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 20
+        },
+        {
+          "tick": 46,
+          "kind": "move-end",
+          "moveId": "skill"
+        },
+        {
+          "tick": 147,
+          "kind": "perfect-dodge",
+          "enemyHitId": "1:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 148,
+          "kind": "move-start",
+          "moveId": "arc-counter"
+        },
+        {
+          "tick": 153,
+          "kind": "impact",
+          "moveId": "arc-counter",
+          "hit": true,
+          "damage": 38
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "dodge-counter",
+          "activeClip": "DodgeCounter"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 24,
+        "musicVoices": 21,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "stagger-H": {
+      "seen": true,
+      "tick": 443,
+      "hp": 120,
+      "move": "stagger-punish",
+      "position": {
+        "x": 0.4649697248551776,
+        "z": 1.0670967259947073
+      },
+      "boss": {
+        "x": 1.0230160817544691,
+        "z": 0.158729352946935
+      },
+      "daze": 0,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 140,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 147,
+          "kind": "parry",
+          "enemyHitId": "1:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 157,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 157,
+          "kind": "move-start",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 162,
+          "kind": "impact",
+          "moveId": "riposte",
+          "hit": true,
+          "damage": 27
+        },
+        {
+          "tick": 190,
+          "kind": "move-end",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 275,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 282,
+          "kind": "parry",
+          "enemyHitId": "2:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 282,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 292,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 292,
+          "kind": "move-start",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 297,
+          "kind": "impact",
+          "moveId": "riposte",
+          "hit": true,
+          "damage": 27
+        },
+        {
+          "tick": 325,
+          "kind": "move-end",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 405,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 411,
+          "kind": "parry",
+          "enemyHitId": "3:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 411,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 411,
+          "kind": "enemy-strike",
+          "enemyHitId": "3:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 425,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 425,
+          "kind": "move-start",
+          "moveId": "stagger-punish"
+        },
+        {
+          "tick": 442,
+          "kind": "impact",
+          "moveId": "stagger-punish",
+          "hit": true,
+          "damage": 75
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "stagger-punish",
+          "activeClip": "StaggerPunish"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "enemy-stagger",
+          "activeClip": "Stagger"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 17,
+        "musicVoices": 15,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "I-normal": {
+      "seen": true,
+      "tick": 522,
+      "hp": 120,
+      "move": "ultimate",
+      "position": {
+        "x": 0.4649697248551776,
+        "z": 1.0670967259947073
+      },
+      "boss": {
+        "x": 1.0230160817544691,
+        "z": 0.158729352946935
+      },
+      "daze": 0,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 140,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 147,
+          "kind": "parry",
+          "enemyHitId": "1:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 157,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 157,
+          "kind": "move-start",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 162,
+          "kind": "impact",
+          "moveId": "riposte",
+          "hit": true,
+          "damage": 27
+        },
+        {
+          "tick": 190,
+          "kind": "move-end",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 275,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 282,
+          "kind": "parry",
+          "enemyHitId": "2:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 282,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 292,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 292,
+          "kind": "move-start",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 297,
+          "kind": "impact",
+          "moveId": "riposte",
+          "hit": true,
+          "damage": 27
+        },
+        {
+          "tick": 325,
+          "kind": "move-end",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 405,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 411,
+          "kind": "parry",
+          "enemyHitId": "3:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 411,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 411,
+          "kind": "enemy-strike",
+          "enemyHitId": "3:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 425,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 425,
+          "kind": "move-start",
+          "moveId": "stagger-punish"
+        },
+        {
+          "tick": 442,
+          "kind": "impact",
+          "moveId": "stagger-punish",
+          "hit": true,
+          "damage": 75
+        },
+        {
+          "tick": 477,
+          "kind": "move-end",
+          "moveId": "stagger-punish"
+        },
+        {
+          "tick": 478,
+          "kind": "move-start",
+          "moveId": "ultimate"
+        },
+        {
+          "tick": 515,
+          "kind": "impact",
+          "moveId": "ultimate",
+          "hit": true,
+          "damage": 117
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "ultimate",
+          "activeClip": "Ultimate"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "enemy-stagger",
+          "activeClip": "Stagger"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 23,
+        "musicVoices": 22,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    },
+    "I-with-proof": {
+      "seen": true,
+      "tick": 423,
+      "hp": 108,
+      "move": "field-ultimate",
+      "position": {
+        "x": 0.12896715331092004,
+        "z": 1.254038746937622
+      },
+      "boss": {
+        "x": 0.8897751086818857,
+        "z": 0.06415693444813256
+      },
+      "daze": 0,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 147,
+          "kind": "hit",
+          "enemyHitId": "1:0",
+          "damage": 12
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": true,
+          "damage": 12
+        },
+        {
+          "tick": 159,
+          "kind": "move-start",
+          "moveId": "feint"
+        },
+        {
+          "tick": 175,
+          "kind": "move-end",
+          "moveId": "feint"
+        },
+        {
+          "tick": 187,
+          "kind": "move-start",
+          "moveId": "feint"
+        },
+        {
+          "tick": 203,
+          "kind": "move-end",
+          "moveId": "feint"
+        },
+        {
+          "tick": 215,
+          "kind": "move-start",
+          "moveId": "feint"
+        },
+        {
+          "tick": 231,
+          "kind": "move-end",
+          "moveId": "feint"
+        },
+        {
+          "tick": 243,
+          "kind": "move-start",
+          "moveId": "feint"
+        },
+        {
+          "tick": 259,
+          "kind": "move-end",
+          "moveId": "feint"
+        },
+        {
+          "tick": 271,
+          "kind": "move-start",
+          "moveId": "feint"
+        },
+        {
+          "tick": 287,
+          "kind": "move-end",
+          "moveId": "feint"
+        },
+        {
+          "tick": 297,
+          "kind": "perfect-dodge",
+          "enemyHitId": "2:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 297,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 327,
+          "kind": "perfect-dodge",
+          "enemyHitId": "2:1",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 327,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:1",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 328,
+          "kind": "move-start",
+          "moveId": "arc-counter"
+        },
+        {
+          "tick": 333,
+          "kind": "impact",
+          "moveId": "arc-counter",
+          "hit": true,
+          "damage": 38
+        },
+        {
+          "tick": 355,
+          "kind": "cancel",
+          "moveId": "arc-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 355,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 362,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 382,
+          "kind": "move-end",
+          "moveId": "light1"
+        },
+        {
+          "tick": 385,
+          "kind": "move-start",
+          "moveId": "field-ultimate"
+        },
+        {
+          "tick": 422,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 422,
+          "kind": "impact",
+          "moveId": "field-ultimate",
+          "hit": true,
+          "damage": 90
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "activeState": "ultimate",
+          "activeClip": "Ultimate"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "activeState": "enemy-stagger",
+          "activeClip": "Stagger"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 24,
+        "musicVoices": 17,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      }
+    }
+  },
+  "proofPrepared": {
+    "tick": 327,
+    "proofs": [
+      {
+        "id": "proof-1",
+        "planId": 2,
+        "issuedAt": 327,
+        "expiresAt": 1227,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": 1
+      }
+    ]
+  },
+  "errors": []
+}

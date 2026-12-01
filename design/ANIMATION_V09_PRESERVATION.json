@@ -1,0 +1,72 @@
+{
+  "zero": {
+    "accessors": {
+      "POSITION": "fefdff0a761de1bdcb87068660fc566edbcb2da29d2aaf00652e14b869df4bdc",
+      "NORMAL": "4e67ac633b1553e40609d57fe3f78a105f421765ea0995ce4cf1fb040a6e2407",
+      "TEXCOORD_0": "81e6f235c9cc2180983f3bf0f34d1633c82ea30c887a68c0c2e179b224844b8c",
+      "JOINTS_0": "742da0eb03ed2336d51d2d2e8ee0b5b8bf8837a818e00b059c17bc4a73b15de9",
+      "WEIGHTS_0": "a02d35588cc7b811f3191171a391b69378ccf26dce1e96f5f12d74466513389c",
+      "indices": "bcc63e64edd99170ec769ec54593ea17560e6e856a05388e41ea24e71b38706b"
+    },
+    "structure": "a2e3d7932c9a0a467b6d68710f51fc86d10aa65aa311b59e091d90b8335fcf74",
+    "images": [
+      "471c4d57d226fda08735ad7303feb72f9d4478a125800dbddf98a4ae816cda24",
+      "94e74f4de9eda639c424c15b22d0daf51c3cf55bb5dab17a364be7e9151fc146",
+      "6e9d8b1e6e273fd621815cdab1fb5c955c8d8d2b6fc0e1492e916ce8a1835c1b"
+    ],
+    "clips": [
+      "Idle",
+      "Run",
+      "Attack1",
+      "Attack2",
+      "Attack3",
+      "Thrust",
+      "Sweep",
+      "Heavy",
+      "DodgeAttack",
+      "Riposte",
+      "GuardCounter",
+      "SkillFollowup",
+      "Dodge",
+      "Guard",
+      "Parry",
+      "Skill",
+      "Ultimate",
+      "Feint",
+      "Hit",
+      "Victory",
+      "Defeat",
+      "DashAttack",
+      "DodgeCounter",
+      "StaggerPunish"
+    ]
+  },
+  "oracle": {
+    "accessors": {
+      "POSITION": "5a876b5bd875c4fe70060f4820b37334612be6368127dcc30e005749aa2cf6b8",
+      "NORMAL": "a9157e4dc390ecac15512c8c065e5bce79d81c0ac901a3bc72d8f2de57ad8495",
+      "TEXCOORD_0": "80ac94e198d87497b69655827b25f53610fd7ecc4a3307742e00b71a8f44aa68",
+      "JOINTS_0": "b24af71b9a7a01adc0ca813b4fea93a05ffcba7167ce6a72b6b74aad0a553e15",
+      "WEIGHTS_0": "f5e771c684efc73fa15d18e077b94511cf0f9cd2040f465860911acd555eb37c",
+      "indices": "457b23b3f15525c4f6d5295ec78c44d09729908aeafdd8d285d2eb7ce01da56e"
+    },
+    "structure": "ee9615ded58006469a5d744e9d57703ffe756d075d51b77675c5e5867eca47f6",
+    "images": [
+      "c7f291965bf060b1e279c18e69684f7daae1e94d2c457ba7d15ac324a447f9c2",
+      "ad8a25a31a82adcd4470bea95e8dc9fb31e5e98115c37596ea6a264b7da55c60",
+      "7e23fc8bdf478380c18e378bcf6382afa4ec193652d68c12aff8e8971c6fcbcd"
+    ],
+    "clips": [
+      "Idle",
+      "Cast",
+      "Hit",
+      "Exposed",
+      "Slash",
+      "DoubleSlash",
+      "Lunge",
+      "Recover",
+      "Stagger",
+      "Defeat"
+    ]
+  }
+}

@@ -1,0 +1,520 @@
+{
+  "cases": [
+    {
+      "expected": "guard-counter",
+      "guarded": {
+        "tick": 147,
+        "hp": 117,
+        "phase": "idle",
+        "move": null,
+        "model": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeTime": 0.43333333333333357,
+          "activeDuration": 1,
+          "activeState": "guard",
+          "activeClip": "Guard"
+        },
+        "last": [
+          {
+            "tick": 147,
+            "kind": "guard",
+            "enemyHitId": "1:0",
+            "damage": 3,
+            "hit": true
+          },
+          {
+            "tick": 147,
+            "kind": "hit",
+            "enemyHitId": "1:0",
+            "damage": 3
+          },
+          {
+            "tick": 147,
+            "kind": "enemy-strike",
+            "enemyHitId": "1:0",
+            "hit": true,
+            "damage": 3
+          }
+        ]
+      },
+      "contact": {
+        "tick": 156,
+        "hp": 117,
+        "phase": "active",
+        "move": "guard-counter",
+        "model": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeTime": 0.14999999856948842,
+          "activeDuration": 0.5199999809265137,
+          "activeState": "guard-counter",
+          "activeClip": "GuardCounter"
+        },
+        "last": [
+          {
+            "tick": 147,
+            "kind": "guard",
+            "enemyHitId": "1:0",
+            "damage": 3,
+            "hit": true
+          },
+          {
+            "tick": 147,
+            "kind": "hit",
+            "enemyHitId": "1:0",
+            "damage": 3
+          },
+          {
+            "tick": 147,
+            "kind": "enemy-strike",
+            "enemyHitId": "1:0",
+            "hit": true,
+            "damage": 3
+          },
+          {
+            "tick": 148,
+            "kind": "move-start",
+            "moveId": "guard-counter"
+          },
+          {
+            "tick": 155,
+            "kind": "impact",
+            "moveId": "guard-counter",
+            "hit": true,
+            "damage": 17
+          }
+        ]
+      },
+      "feet": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -3.7265746044568004e-9,
+          "maxWorldY": 0.21050804119572852,
+          "supportLow2": 0.007964133818319013,
+          "left": {
+            "count": 4139,
+            "min": 0.021268746799150254,
+            "low2": 0.026260062016046807
+          },
+          "right": {
+            "count": 3734,
+            "min": -3.7265746044568004e-9,
+            "low2": 0.007964133818319013
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 6.722534542924485e-10,
+          "maxWorldY": 0.20765947498857293,
+          "supportLow2": 0.007156493759468296,
+          "left": {
+            "count": 1867,
+            "min": 0.006916262358067771,
+            "low2": 0.011290680968687272
+          },
+          "right": {
+            "count": 2061,
+            "min": 6.722534542924485e-10,
+            "low2": 0.007156493759468296
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "expected": "guard-heavy",
+      "guarded": {
+        "tick": 147,
+        "hp": 117,
+        "phase": "idle",
+        "move": null,
+        "model": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeTime": 0.5666666666666664,
+          "activeDuration": 1,
+          "activeState": "guard",
+          "activeClip": "Guard"
+        },
+        "last": [
+          {
+            "tick": 147,
+            "kind": "guard",
+            "enemyHitId": "1:0",
+            "damage": 3,
+            "hit": true
+          },
+          {
+            "tick": 147,
+            "kind": "hit",
+            "enemyHitId": "1:0",
+            "damage": 3
+          },
+          {
+            "tick": 147,
+            "kind": "enemy-strike",
+            "enemyHitId": "1:0",
+            "hit": true,
+            "damage": 3
+          }
+        ]
+      },
+      "contact": {
+        "tick": 166,
+        "hp": 117,
+        "phase": "active",
+        "move": "guard-heavy",
+        "model": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeTime": 0.2666666666955658,
+          "activeDuration": 0.8100000023841858,
+          "activeState": "guard-heavy-strike",
+          "activeClip": "GuardHeavy"
+        },
+        "last": [
+          {
+            "tick": 147,
+            "kind": "guard",
+            "enemyHitId": "1:0",
+            "damage": 3,
+            "hit": true
+          },
+          {
+            "tick": 147,
+            "kind": "hit",
+            "enemyHitId": "1:0",
+            "damage": 3
+          },
+          {
+            "tick": 147,
+            "kind": "enemy-strike",
+            "enemyHitId": "1:0",
+            "hit": true,
+            "damage": 3
+          },
+          {
+            "tick": 151,
+            "kind": "move-start",
+            "moveId": "guard-heavy"
+          },
+          {
+            "tick": 166,
+            "kind": "impact",
+            "moveId": "guard-heavy",
+            "hit": true,
+            "damage": 28
+          }
+        ]
+      },
+      "feet": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -4.49998375368077e-9,
+          "maxWorldY": 0.21471262105703878,
+          "supportLow2": 0.00887441826465016,
+          "left": {
+            "count": 4139,
+            "min": 0.023235580922194944,
+            "low2": 0.02863299286341361
+          },
+          "right": {
+            "count": 3734,
+            "min": -4.49998375368077e-9,
+            "low2": 0.00887441826465016
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 4.54392570065857e-10,
+          "maxWorldY": 0.19389815366514807,
+          "supportLow2": 0.0009073957028323244,
+          "left": {
+            "count": 1867,
+            "min": 4.54392570065857e-10,
+            "low2": 0.0013881955873425473
+          },
+          "right": {
+            "count": 2061,
+            "min": 0.000014082055824564513,
+            "low2": 0.0009073957028323244
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    }
+  ],
+  "trueUnblockedHit": {
+    "tick": 147,
+    "hp": 108,
+    "phase": "idle",
+    "move": null,
+    "model": {
+      "clipNames": [
+        "Idle",
+        "Run",
+        "Attack1",
+        "Attack2",
+        "Attack3",
+        "Thrust",
+        "Sweep",
+        "Heavy",
+        "DodgeAttack",
+        "Riposte",
+        "GuardCounter",
+        "SkillFollowup",
+        "Dodge",
+        "Guard",
+        "Parry",
+        "Skill",
+        "Ultimate",
+        "Feint",
+        "Hit",
+        "Victory",
+        "Defeat",
+        "DashAttack",
+        "DodgeCounter",
+        "StaggerPunish",
+        "ChargeHeavy",
+        "GuardMove",
+        "ChargedHeavy",
+        "GuardHeavy",
+        "RecordField",
+        "VeilField",
+        "ProofRewrite",
+        "RevokeVerdict"
+      ],
+      "bones": 18,
+      "skinnedMeshes": 1,
+      "gripCorrectiveVertices": 714,
+      "locomotion": {
+        "active": false,
+        "weight": 0,
+        "speed": 0,
+        "phase": 0,
+        "supportSamples": 0,
+        "maxSupportError": 0,
+        "unreachableSamples": 0,
+        "supportUnreachableSamples": 0,
+        "correctiveSteps": 0
+      },
+      "activeTime": 0.01666666666666705,
+      "activeDuration": 0.25,
+      "activeState": "hit",
+      "activeClip": "Hit"
+    },
+    "last": [
+      {
+        "tick": 147,
+        "kind": "hit",
+        "enemyHitId": "1:0",
+        "damage": 12
+      },
+      {
+        "tick": 147,
+        "kind": "enemy-strike",
+        "enemyHitId": "1:0",
+        "hit": true,
+        "damage": 12
+      }
+    ]
+  },
+  "errors": [],
+  "boundary": "Actual G then a short J/H through a naturally executed enemy hit. No manual clock, altered health, authorization or result.",
+  "passed": true
+}

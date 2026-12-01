@@ -1,0 +1,77 @@
+{
+  "scope": "alpha05 cold file with AudioContext constructor observation only; real mouse and keys, continuous defeat clock, no game mutation or video",
+  "started": {
+    "noDev": true,
+    "audio": [
+      {
+        "state": "running",
+        "time": 0.09066666666666667
+      }
+    ],
+    "title": "背叛算法",
+    "clock": "179.8",
+    "overlay": false
+  },
+  "paused": {
+    "noDev": true,
+    "audio": [
+      {
+        "state": "suspended",
+        "time": 0.10133333333333333
+      }
+    ],
+    "title": "先暂停一下。",
+    "clock": "179.8",
+    "overlay": true
+  },
+  "home": {
+    "noDev": true,
+    "audio": [
+      {
+        "state": "running",
+        "time": 0.2613333333333333
+      }
+    ],
+    "title": "背叛算法",
+    "clock": "180.0",
+    "overlay": true
+  },
+  "startedAgain": {
+    "noDev": true,
+    "audio": [
+      {
+        "state": "running",
+        "time": 0.42133333333333334
+      }
+    ],
+    "title": "背叛算法",
+    "clock": "179.9",
+    "overlay": false
+  },
+  "restarted": {
+    "noDev": true,
+    "audio": [
+      {
+        "state": "running",
+        "time": 0.552
+      }
+    ],
+    "title": "先暂停一下。",
+    "clock": "179.9",
+    "overlay": false
+  },
+  "defeat": {
+    "noDev": true,
+    "audio": [
+      {
+        "state": "running",
+        "time": 25.88
+      }
+    ],
+    "title": "先知完成了判定。",
+    "clock": "154.6",
+    "overlay": true
+  },
+  "errors": [],
+  "passed": true
+}

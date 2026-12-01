@@ -1,0 +1,316 @@
+{
+  "routes": {
+    "overload": {
+      "tick": 57,
+      "hp": 120,
+      "bossHp": 4119,
+      "move": "overload-burst",
+      "reactions": [
+        {
+          "owner": "player",
+          "kind": "reaction",
+          "reaction": "overload",
+          "label": "过载",
+          "element": "heat",
+          "x": 0.5863592050849008,
+          "z": 0.08669148558061084,
+          "radius": 2,
+          "damage": 40,
+          "id": 4,
+          "tick": 52
+        }
+      ],
+      "fields": [
+        {
+          "id": "field-1",
+          "owner": "player",
+          "element": "shock",
+          "x": 0,
+          "z": 2,
+          "radius": 2.6,
+          "createdAt": 14,
+          "expiresAt": 284,
+          "nextPulse": 89,
+          "pulseInterval": 45,
+          "pulseDamage": 3
+        },
+        {
+          "id": "field-2",
+          "owner": "player",
+          "element": "heat",
+          "x": 0.3960749846017336,
+          "z": 0.19289607200561498,
+          "radius": 1.6,
+          "createdAt": 52,
+          "expiresAt": 232,
+          "nextPulse": 82,
+          "pulseInterval": 45,
+          "pulseDamage": 2
+        }
+      ],
+      "graphics": {
+        "fieldCapacity": 8,
+        "burstCapacity": 12,
+        "activeFields": 2,
+        "activeBursts": [
+          {
+            "key": "player:2",
+            "style": "shock",
+            "born": 44
+          },
+          {
+            "key": "player:4",
+            "style": "overload",
+            "born": 52
+          }
+        ],
+        "spawned": 2,
+        "dropped": 0,
+        "ignoredExpiry": 0,
+        "seen": 4,
+        "tick": 57,
+        "disposed": false
+      },
+      "model": "skill",
+      "clip": "Skill"
+    },
+    "shatter": {
+      "tick": 57,
+      "hp": 120,
+      "bossHp": 4131,
+      "move": "frost-shatter",
+      "reactions": [
+        {
+          "owner": "player",
+          "kind": "reaction",
+          "reaction": "shatter",
+          "label": "碎冰",
+          "element": "frost",
+          "x": 0.6199250982574999,
+          "z": 0.09657075977318527,
+          "radius": 1.4,
+          "damage": 34,
+          "id": 3,
+          "tick": 55
+        }
+      ],
+      "fields": [
+        {
+          "id": "field-1",
+          "owner": "player",
+          "element": "frost",
+          "x": 0,
+          "z": 2,
+          "radius": 2.6,
+          "createdAt": 17,
+          "expiresAt": 287,
+          "nextPulse": 92,
+          "pulseInterval": 45,
+          "pulseDamage": 3
+        }
+      ],
+      "graphics": {
+        "fieldCapacity": 8,
+        "burstCapacity": 12,
+        "activeFields": 1,
+        "activeBursts": [
+          {
+            "key": "player:2",
+            "style": "frost",
+            "born": 47
+          },
+          {
+            "key": "player:3",
+            "style": "shatter",
+            "born": 55
+          }
+        ],
+        "spawned": 2,
+        "dropped": 0,
+        "ignoredExpiry": 0,
+        "seen": 3,
+        "tick": 57,
+        "disposed": false
+      },
+      "model": "heavy-strike",
+      "clip": "Heavy"
+    },
+    "superconduct": {
+      "tick": 57,
+      "hp": 120,
+      "bossHp": 4149,
+      "move": "frost-field",
+      "reactions": [
+        {
+          "owner": "player",
+          "kind": "reaction",
+          "reaction": "superconduct",
+          "label": "超导",
+          "element": "frost",
+          "x": 0.6088110805868437,
+          "z": 0.09302255990177784,
+          "radius": 1.4,
+          "damage": 20,
+          "id": 4,
+          "tick": 54
+        }
+      ],
+      "fields": [
+        {
+          "id": "field-1",
+          "owner": "player",
+          "element": "shock",
+          "x": 0,
+          "z": 2,
+          "radius": 2.6,
+          "createdAt": 14,
+          "expiresAt": 284,
+          "nextPulse": 89,
+          "pulseInterval": 45,
+          "pulseDamage": 3
+        },
+        {
+          "id": "field-2",
+          "owner": "player",
+          "element": "frost",
+          "x": 0,
+          "z": 2,
+          "radius": 2.6,
+          "createdAt": 54,
+          "expiresAt": 324,
+          "nextPulse": 84,
+          "pulseInterval": 45,
+          "pulseDamage": 3
+        }
+      ],
+      "graphics": {
+        "fieldCapacity": 8,
+        "burstCapacity": 12,
+        "activeFields": 2,
+        "activeBursts": [
+          {
+            "key": "player:2",
+            "style": "shock",
+            "born": 44
+          },
+          {
+            "key": "player:4",
+            "style": "superconduct",
+            "born": 54
+          }
+        ],
+        "spawned": 2,
+        "dropped": 0,
+        "ignoredExpiry": 0,
+        "seen": 4,
+        "tick": 57,
+        "disposed": false
+      },
+      "model": "skill",
+      "clip": "Skill"
+    },
+    "melt": {
+      "tick": 57,
+      "hp": 120,
+      "bossHp": 4139,
+      "move": "thermal-burst",
+      "reactions": [
+        {
+          "owner": "player",
+          "kind": "reaction",
+          "reaction": "melt",
+          "label": "融解",
+          "element": "heat",
+          "x": 0.5528713071448511,
+          "z": 0.07651594074668516,
+          "radius": 1.4,
+          "damage": 32,
+          "id": 4,
+          "tick": 49
+        }
+      ],
+      "fields": [
+        {
+          "id": "field-1",
+          "owner": "player",
+          "element": "frost",
+          "x": 0,
+          "z": 2,
+          "radius": 2.6,
+          "createdAt": 17,
+          "expiresAt": 287,
+          "nextPulse": 92,
+          "pulseInterval": 45,
+          "pulseDamage": 3
+        },
+        {
+          "id": "field-2",
+          "owner": "player",
+          "element": "heat",
+          "x": 0.38537025528817326,
+          "z": 0.24173671870816538,
+          "radius": 1.6,
+          "createdAt": 49,
+          "expiresAt": 229,
+          "nextPulse": 79,
+          "pulseInterval": 45,
+          "pulseDamage": 2
+        }
+      ],
+      "graphics": {
+        "fieldCapacity": 8,
+        "burstCapacity": 12,
+        "activeFields": 2,
+        "activeBursts": [
+          {
+            "key": "player:2",
+            "style": "frost",
+            "born": 47
+          },
+          {
+            "key": "player:4",
+            "style": "melt",
+            "born": 49
+          }
+        ],
+        "spawned": 2,
+        "dropped": 0,
+        "ignoredExpiry": 0,
+        "seen": 4,
+        "tick": 57,
+        "disposed": false
+      },
+      "model": "skill",
+      "clip": "Skill"
+    }
+  },
+  "lesson": {
+    "result": "win",
+    "updates": 30,
+    "report": {
+      "before": {
+        "attempts": 8,
+        "hits": 2,
+        "successRate": 0.25,
+        "evades": 6,
+        "seed": 6120707,
+        "policyUpdatesBefore": 15,
+        "policyUpdatesAfter": 15,
+        "unseenPositions": 8
+      },
+      "after": {
+        "attempts": 8,
+        "hits": 4,
+        "successRate": 0.5,
+        "evades": 4,
+        "seed": 6120707,
+        "policyUpdatesBefore": 30,
+        "policyUpdatesAfter": 30,
+        "unseenPositions": 8
+      }
+    }
+  },
+  "pauseStable": true,
+  "errors": [],
+  "passed": true
+}

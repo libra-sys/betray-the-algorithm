@@ -1,0 +1,833 @@
+{
+  "scope": "v11 evolving dev snapshot, normal clock, actual CDP key events only; no manual advance/state mutation; automated visible-plan timing is not human playtest",
+  "milestones": [
+    {
+      "wallSeconds": 0.021,
+      "tick": 0,
+      "hp": 120,
+      "boss": 4200,
+      "auth": 0
+    }
+  ],
+  "authorizedGame": {
+    "exitTarget": {
+      "x": 0,
+      "z": -12.5
+    },
+    "campaign": true,
+    "protocol": {
+      "fields": [
+        {
+          "id": "protocol-field-1",
+          "owner": "player",
+          "kind": "record",
+          "x": 0.10471501901521625,
+          "z": 1.7914833118498978,
+          "radius": 2.8,
+          "createdAt": 24,
+          "expiresAt": 504
+        }
+      ],
+      "truth": [
+        {
+          "id": 1,
+          "action": "attack",
+          "tick": 11,
+          "position": {
+            "x": 0,
+            "z": 2
+          },
+          "recorded": false,
+          "observable": true
+        },
+        {
+          "id": 2,
+          "action": "advance",
+          "tick": 11,
+          "position": {
+            "x": 0.00747964421537259,
+            "z": 1.9851059508464213
+          },
+          "recorded": false,
+          "observable": true
+        },
+        {
+          "id": 3,
+          "action": "attack",
+          "tick": 43,
+          "position": {
+            "x": 0.1825033188550912,
+            "z": 1.6365852006526789
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 4,
+          "action": "attack",
+          "tick": 67,
+          "position": {
+            "x": 0.332882677961465,
+            "z": 0.8508460274184838
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 5,
+          "action": "attack",
+          "tick": 89,
+          "position": {
+            "x": 0.332882677961465,
+            "z": 0.8508460274184838
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 6,
+          "action": "dodge",
+          "tick": 137,
+          "position": {
+            "x": 0.332882677961465,
+            "z": 0.8508460274184838
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 7,
+          "action": "attack",
+          "tick": 154,
+          "position": {
+            "x": 2.6116721984590208,
+            "z": 1.9952315923704902
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 8,
+          "action": "attack",
+          "tick": 162,
+          "position": {
+            "x": 2.444696627665309,
+            "z": 1.8013621030500269
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 9,
+          "action": "attack",
+          "tick": 189,
+          "position": {
+            "x": 1.5785023452072744,
+            "z": 0.8829800977966782
+          },
+          "recorded": true,
+          "observable": true
+        }
+      ],
+      "evidence": [
+        {
+          "id": 3,
+          "action": "attack",
+          "tick": 43,
+          "position": {
+            "x": 0.1825033188550912,
+            "z": 1.6365852006526789
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 4,
+          "action": "attack",
+          "tick": 67,
+          "position": {
+            "x": 0.332882677961465,
+            "z": 0.8508460274184838
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 5,
+          "action": "attack",
+          "tick": 89,
+          "position": {
+            "x": 0.332882677961465,
+            "z": 0.8508460274184838
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 6,
+          "action": "dodge",
+          "tick": 137,
+          "position": {
+            "x": 0.332882677961465,
+            "z": 0.8508460274184838
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 7,
+          "action": "attack",
+          "tick": 154,
+          "position": {
+            "x": 2.6116721984590208,
+            "z": 1.9952315923704902
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 8,
+          "action": "attack",
+          "tick": 162,
+          "position": {
+            "x": 2.444696627665309,
+            "z": 1.8013621030500269
+          },
+          "recorded": true,
+          "observable": true
+        },
+        {
+          "id": 9,
+          "action": "attack",
+          "tick": 189,
+          "position": {
+            "x": 1.5785023452072744,
+            "z": 0.8829800977966782
+          },
+          "recorded": true,
+          "observable": true
+        }
+      ],
+      "proofs": [],
+      "authorizations": 1,
+      "sequence": 1,
+      "factSequence": 9,
+      "proofSequence": 1,
+      "predictions": {},
+      "resolved": {}
+    },
+    "protocolEvents": [
+      {
+        "id": 1,
+        "tick": 24,
+        "kind": "record",
+        "x": 0.10471501901521625,
+        "z": 1.7914833118498978
+      },
+      {
+        "id": 2,
+        "tick": 147,
+        "kind": "proof",
+        "x": 1.8073935441657656,
+        "z": 1.5913308047403703
+      },
+      {
+        "id": 3,
+        "tick": 226,
+        "kind": "verdict",
+        "x": 0.44933544904408323,
+        "z": 0.06774056880096645,
+        "damage": 65
+      }
+    ],
+    "lastProtocolFeedback": {
+      "tick": 147,
+      "planId": 1,
+      "success": true,
+      "reason": "反证成立：你改变了锁定后的真实行动，让整套反制零伤落空。靠近后按P命中回写。"
+    },
+    "campaignPrediction": {
+      "action": "attack",
+      "confidence": 1,
+      "samples": 3
+    },
+    "actualAction": "attack",
+    "protocolSequence": 3,
+    "campaignPlan": null,
+    "lastCampaignPlanId": 1,
+    "imprintAchieved": true,
+    "coreDefeatedAt": null,
+    "learner": {
+      "seed": 20261130,
+      "alpha": 0.35,
+      "gamma": 0.8,
+      "epsilon": 0.3,
+      "table": {},
+      "counts": {},
+      "random": {
+        "value": 1851826943
+      },
+      "updates": 1,
+      "frozen": false,
+      "lastUpdate": {
+        "state": "near|attack",
+        "action": "attack",
+        "reward": -1,
+        "oldQ": 0,
+        "newQ": -0.35,
+        "tdDelta": -1,
+        "target": -1,
+        "nextState": "near|dodge",
+        "nextMax": 0,
+        "step": 1
+      }
+    },
+    "mode": "standard",
+    "playMode": "duel",
+    "testSeed": 6120707,
+    "scenarios": [
+      {
+        "cue": "attack",
+        "distance": "near",
+        "bossPosition": {
+          "x": -2,
+          "z": 1
+        },
+        "outward": {
+          "x": 0.34289780745545134,
+          "z": 0.9393727128473789
+        },
+        "playerPosition": {
+          "x": -1.3142043850890972,
+          "z": 2.878745425694758
+        },
+        "delay": 0.18267703494057058,
+        "id": 0
+      },
+      {
+        "cue": "dodge",
+        "distance": "far",
+        "bossPosition": {
+          "x": -2,
+          "z": 1
+        },
+        "outward": {
+          "x": -0.9067021802217337,
+          "z": -0.42177145041023684
+        },
+        "playerPosition": {
+          "x": -5.445468284842588,
+          "z": -0.6027315115588998
+        },
+        "delay": 0.0906113086733967,
+        "id": 1
+      },
+      {
+        "cue": "attack",
+        "distance": "far",
+        "bossPosition": {
+          "x": -2,
+          "z": 1
+        },
+        "outward": {
+          "x": -0.34289780745545134,
+          "z": -0.9393727128473789
+        },
+        "playerPosition": {
+          "x": -3.303011668330715,
+          "z": -2.5696163088200397
+        },
+        "delay": 0.1609172709286213,
+        "id": 2
+      },
+      {
+        "cue": "advance",
+        "distance": "near",
+        "bossPosition": {
+          "x": -2,
+          "z": 1
+        },
+        "outward": {
+          "x": 0.9393727128473789,
+          "z": -0.3428978074554514
+        },
+        "playerPosition": {
+          "x": -0.12125457430524222,
+          "z": 0.3142043850890972
+        },
+        "delay": 0.09649941988289357,
+        "id": 3
+      },
+      {
+        "cue": "retreat",
+        "distance": "near",
+        "bossPosition": {
+          "x": -2,
+          "z": 1
+        },
+        "outward": {
+          "x": 0.4217714504102364,
+          "z": -0.9067021802217339
+        },
+        "playerPosition": {
+          "x": -1.1564570991795273,
+          "z": -0.8134043604434678
+        },
+        "delay": 0.178069808203727,
+        "id": 4
+      },
+      {
+        "cue": "dodge",
+        "distance": "near",
+        "bossPosition": {
+          "x": -2,
+          "z": 1
+        },
+        "outward": {
+          "x": 0.9067021802217339,
+          "z": 0.42177145041023634
+        },
+        "playerPosition": {
+          "x": -0.18659563955653224,
+          "z": 1.8435429008204727
+        },
+        "delay": 0.1792923195939511,
+        "id": 5
+      },
+      {
+        "cue": "advance",
+        "distance": "far",
+        "bossPosition": {
+          "x": -2,
+          "z": 1
+        },
+        "outward": {
+          "x": -0.9393727128473791,
+          "z": 0.34289780745545084
+        },
+        "playerPosition": {
+          "x": -5.5696163088200406,
+          "z": 2.303011668330713
+        },
+        "delay": 0.15573342675343155,
+        "id": 6
+      },
+      {
+        "cue": "retreat",
+        "distance": "far",
+        "bossPosition": {
+          "x": -2,
+          "z": 1
+        },
+        "outward": {
+          "x": -0.4217714504102369,
+          "z": 0.9067021802217337
+        },
+        "playerPosition": {
+          "x": -3.6027315115589,
+          "z": 4.445468284842588
+        },
+        "delay": 0.12061026540584863,
+        "id": 7
+      }
+    ],
+    "playerPosition": {
+      "x": 1.5785023452072744,
+      "z": 0.8829800977966782
+    },
+    "bossPosition": {
+      "x": 0.44933544904408323,
+      "z": 0.06774056880096645
+    },
+    "playerFacing": {
+      "x": -0.6834132132271399,
+      "z": -0.7300317664229112
+    },
+    "lastMoveDirection": {
+      "x": -0.6721817382030993,
+      "z": -0.7403861903265486
+    },
+    "lockedPosition": {
+      "x": 1.244493952081145,
+      "z": -0.3465431192104898
+    },
+    "playerRadius": 0.3,
+    "dangerRadius": 0.45,
+    "hp": 120,
+    "bossHp": 3959,
+    "stamina": 77.58333333333407,
+    "tick": 226,
+    "elapsed": 3.7666666666666666,
+    "phase": "recover",
+    "phaseTime": 0.5,
+    "attackCd": 0.8633333333333345,
+    "dodgeCd": 0,
+    "dodgeTime": 0,
+    "feintCd": 0,
+    "attackFlash": 0.15,
+    "feintFlash": 0,
+    "moveId": "field-ultimate",
+    "movePhase": "active",
+    "moveElapsed": 0.6333333333333336,
+    "moveFacing": {
+      "x": -0.6834132132271399,
+      "z": -0.7300317664229112
+    },
+    "comboStep": 0,
+    "branchWindow": 0,
+    "energy": 0,
+    "skillCd": 0.4166666666666758,
+    "parryCd": 0,
+    "parryWindow": 0,
+    "counterWindow": 0,
+    "guardCounterWindow": 0,
+    "dodgeFollowWindow": 0,
+    "skillFollowWindow": 0,
+    "guarding": false,
+    "lastDefense": "dodge",
+    "dodgeCounterWindow": 0,
+    "counterProtection": 0,
+    "perfectDodgeFlash": 0,
+    "perfectDodges": 1,
+    "dodgeCharges": 2,
+    "dodgeRecharge": 0,
+    "chargingHeavy": false,
+    "heavyChargeLevel": 0,
+    "heavyChargeTicks": 0,
+    "bossDaze": 0,
+    "bossStaggerTime": 2.4,
+    "hurtStun": 0,
+    "enemy": {
+      "position": {
+        "x": 0.44933544904408323,
+        "z": 0.06774056880096645
+      },
+      "random": {
+        "value": 1851826943
+      },
+      "plan": null,
+      "emitted": 0,
+      "sequence": 1,
+      "observeUntil": 406,
+      "recoveryUntil": 370,
+      "recentAction": "attack",
+      "ready": {},
+      "lastTick": 226,
+      "dashDistance": 0.6049172347896637
+    },
+    "elements": {
+      "fields": [],
+      "statuses": {},
+      "cooldown": {},
+      "sequence": 0,
+      "lastStep": -1
+    },
+    "elementEvents": [],
+    "elementalDamageDealt": 65,
+    "elementalDamageTaken": 0,
+    "reactions": 0,
+    "frostCd": 0,
+    "thermalCd": 2.3000000000000043,
+    "enemyFrame": {
+      "phase": "recover",
+      "phaseTime": 0,
+      "position": {
+        "x": 0.44933544904408323,
+        "z": 0.06774056880096645
+      },
+      "plan": null,
+      "nextHit": null,
+      "events": []
+    },
+    "lastEnemyHit": {
+      "id": "1:0",
+      "index": 0,
+      "time": 147,
+      "area": {
+        "type": "lane",
+        "x": 1.244493952081145,
+        "z": -0.3465431192104898,
+        "direction": {
+          "x": -0.605755089413334,
+          "z": 0.7956511620363813
+        },
+        "length": 10,
+        "width": 1.4
+      },
+      "parryable": true,
+      "damage": 12,
+      "element": "shock"
+    },
+    "combatLog": [
+      {
+        "tick": 11,
+        "kind": "move-start",
+        "moveId": "skill"
+      },
+      {
+        "tick": 24,
+        "kind": "impact",
+        "moveId": "skill",
+        "hit": true,
+        "damage": 20
+      },
+      {
+        "tick": 43,
+        "kind": "cancel",
+        "moveId": "skill",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 43,
+        "kind": "move-start",
+        "moveId": "skill-follow"
+      },
+      {
+        "tick": 50,
+        "kind": "impact",
+        "moveId": "skill-follow",
+        "hit": true,
+        "damage": 18
+      },
+      {
+        "tick": 67,
+        "kind": "cancel",
+        "moveId": "skill-follow",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 67,
+        "kind": "move-start",
+        "moveId": "light1"
+      },
+      {
+        "tick": 74,
+        "kind": "impact",
+        "moveId": "light1",
+        "hit": true,
+        "damage": 4
+      },
+      {
+        "tick": 89,
+        "kind": "cancel",
+        "moveId": "light1",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 89,
+        "kind": "move-start",
+        "moveId": "light2"
+      },
+      {
+        "tick": 98,
+        "kind": "impact",
+        "moveId": "light2",
+        "hit": true,
+        "damage": 6
+      },
+      {
+        "tick": 121,
+        "kind": "move-end",
+        "moveId": "light2"
+      },
+      {
+        "tick": 147,
+        "kind": "perfect-dodge",
+        "enemyHitId": "1:0",
+        "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+      },
+      {
+        "tick": 147,
+        "kind": "enemy-strike",
+        "enemyHitId": "1:0",
+        "hit": false,
+        "damage": 0
+      },
+      {
+        "tick": 154,
+        "kind": "move-start",
+        "moveId": "thermal-burst"
+      },
+      {
+        "tick": 162,
+        "kind": "cancel",
+        "moveId": "thermal-burst",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 162,
+        "kind": "move-start",
+        "moveId": "arc-counter"
+      },
+      {
+        "tick": 167,
+        "kind": "impact",
+        "moveId": "arc-counter",
+        "hit": true,
+        "damage": 38
+      },
+      {
+        "tick": 189,
+        "kind": "cancel",
+        "moveId": "arc-counter",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 189,
+        "kind": "move-start",
+        "moveId": "field-ultimate"
+      },
+      {
+        "tick": 226,
+        "kind": "stagger",
+        "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+      },
+      {
+        "tick": 226,
+        "kind": "impact",
+        "moveId": "field-ultimate",
+        "hit": true,
+        "damage": 90
+      }
+    ],
+    "combatActionCounts": {
+      "attack": 4,
+      "dodge": 1,
+      "feint": 0,
+      "heavy": 0,
+      "skill": 1,
+      "frost": 0,
+      "thermal": 1,
+      "ultimate": 1,
+      "parry": 0,
+      "guard": 0
+    },
+    "hurtFlash": 0,
+    "bossFlash": 0.1,
+    "playerMoving": false,
+    "exposed": true,
+    "changed": true,
+    "bonusSpent": false,
+    "lastDamage": 90,
+    "hits": 6,
+    "damageDealt": 241,
+    "damageTaken": 0,
+    "betrayals": 1,
+    "round": 1,
+    "history": [
+      "attack",
+      "advance",
+      "attack",
+      "attack",
+      "attack",
+      "dodge",
+      "attack",
+      "attack",
+      "attack"
+    ],
+    "lastWarningAction": "dodge",
+    "lockedHistoryCount": 5,
+    "prediction": {
+      "action": "attack",
+      "confidence": 0.25,
+      "probabilities": {
+        "attack": 0.25,
+        "dodge": 0.25,
+        "advance": 0.25,
+        "retreat": 0.25
+      }
+    },
+    "lockedSource": "local",
+    "result": null,
+    "stage": "single-train",
+    "stageTicks": 226,
+    "demoTraining": false,
+    "lastDecision": {
+      "state": "near|attack",
+      "action": "attack",
+      "exploring": false,
+      "reason": "该共享情境尚未训练：Q 全为 0，按固定次序选择；没有偷看回放答案。",
+      "epsilon": 0.3,
+      "values": {
+        "attack": 0,
+        "dodge": 0,
+        "advance": 0,
+        "retreat": 0
+      }
+    },
+    "lastUpdate": {
+      "state": "near|attack",
+      "action": "attack",
+      "reward": -1,
+      "oldQ": 0,
+      "newQ": -0.35,
+      "tdDelta": -1,
+      "target": -1,
+      "nextState": "near|dodge",
+      "nextMax": 0,
+      "step": 1
+    },
+    "trainingCounts": {
+      "attack": 7,
+      "dodge": 1,
+      "advance": 1,
+      "retreat": 0
+    },
+    "stageTrainingCounts": {
+      "attack": 7,
+      "dodge": 1,
+      "advance": 1,
+      "retreat": 0
+    },
+    "stateCounts": {
+      "near|attack": 1
+    },
+    "report": {
+      "before": null,
+      "after": null
+    },
+    "summary": "先取证，再推翻预测；收回三份权限，击破裁决核心，走向后方出口。",
+    "message": "反证回写已命中，当前权限 1/3。下一锁芯门槛≤2800；需在门槛内重新取证，再命中回写。",
+    "events": [
+      "duel-feedback:147:1:-1"
+    ],
+    "testLog": [],
+    "recentSignal": "attack",
+    "dodgeDirection": {
+      "x": 0.8936429492147274,
+      "z": 0.4487786529223554
+    },
+    "lastObserved": 11,
+    "stageRound": 0,
+    "scenario": null,
+    "responseStarted": false,
+    "updatesAtTestStart": 0,
+    "testAttempts": 0,
+    "testHits": 0,
+    "testUnseen": 0,
+    "trainingPositions": [],
+    "timeLimit": 180,
+    "impactResolved": true,
+    "lastLightStep": 0,
+    "pendingCommand": null,
+    "pendingPerfect": null,
+    "previousAttack": true,
+    "currentAttackPressed": false,
+    "duelPolicy": null,
+    "staggerPunishUsed": false,
+    "elementSequence": 0
+  },
+  "authorizedUi": {
+    "message": "反证回写已命中，当前权限 1/3。下一锁芯门槛≤2800；需在门槛内重新取证，再命中回写。",
+    "meta": "显示学习反馈\n特效：标准\n声音：开启\n设置\n暂停",
+    "target": "等锁定，再换行动避开整套",
+    "counts": "同类6/3 · 凭证0"
+  },
+  "review": {
+    "message": "反证回写已命中，当前权限 1/3。下一锁芯门槛≤2800；需在门槛内重新取证，再命中回写。",
+    "meta": "反证回写已命中，当前权限 1/3。下一锁芯门槛≤2800；需在门槛内重新取证，再命中回写。\n专注战斗视野\n设置\n返回战斗",
+    "combatState": "反证回写已命中，当前权限 1/3。下一锁芯门槛≤2800；需在门槛内重新取证，再命中回写。"
+  },
+  "wallSeconds": 4.234,
+  "errors": []
+}

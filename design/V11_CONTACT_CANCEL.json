@@ -1,0 +1,621 @@
+{
+  "scope": "v11 in-progress actual keys, normal clock, HMR delivery disabled for snapshot stability",
+  "startupCancel": {
+    "tick": 21,
+    "hp": 120,
+    "move": null,
+    "phase": "idle",
+    "elapsed": 0,
+    "charges": 1,
+    "position": {
+      "x": 0.061209895119976265,
+      "z": 0.9517856379826686
+    },
+    "boss": {
+      "x": 0.2547823242430966,
+      "z": -0.056350422855584295
+    },
+    "pending": null,
+    "proofs": [],
+    "auth": 0,
+    "log": [
+      {
+        "tick": 11,
+        "kind": "move-start",
+        "moveId": "light1"
+      },
+      {
+        "tick": 15,
+        "kind": "cancel",
+        "moveId": "light1",
+        "reason": "闪避取消起手或恢复"
+      }
+    ],
+    "events": []
+  },
+  "activeNoCancel": {
+    "tick": 16,
+    "hp": 120,
+    "move": "light1",
+    "phase": "active",
+    "elapsed": 0.19999999999999998,
+    "charges": 2,
+    "position": {
+      "x": 0,
+      "z": 2
+    },
+    "boss": {
+      "x": 0.18642068272194023,
+      "z": 0.00816037120674209
+    },
+    "pending": null,
+    "proofs": [],
+    "auth": 0,
+    "log": [
+      {
+        "tick": 5,
+        "kind": "move-start",
+        "moveId": "light1"
+      },
+      {
+        "tick": 12,
+        "kind": "impact",
+        "moveId": "light1",
+        "hit": true,
+        "damage": 4
+      }
+    ],
+    "events": []
+  },
+  "recoveryCancel": {
+    "tick": 26,
+    "hp": 120,
+    "move": null,
+    "phase": "idle",
+    "elapsed": 0,
+    "charges": 1,
+    "position": {
+      "x": 0.027996427506781017,
+      "z": 0.8003266277661838
+    },
+    "boss": {
+      "x": 0.32205168122895167,
+      "z": -0.06089392775961734
+    },
+    "pending": null,
+    "proofs": [],
+    "auth": 0,
+    "log": [
+      {
+        "tick": 5,
+        "kind": "move-start",
+        "moveId": "light1"
+      },
+      {
+        "tick": 12,
+        "kind": "impact",
+        "moveId": "light1",
+        "hit": true,
+        "damage": 4
+      },
+      {
+        "tick": 19,
+        "kind": "cancel",
+        "moveId": "light1",
+        "reason": "闪避取消起手或恢复"
+      }
+    ],
+    "events": []
+  },
+  "bufferSubmitted": {
+    "tick": 24,
+    "hp": 120,
+    "move": "light1",
+    "phase": "recovery",
+    "elapsed": 0.3,
+    "charges": 2,
+    "position": {
+      "x": 0,
+      "z": 2
+    },
+    "boss": {
+      "x": 0.27914277273011934,
+      "z": 0.01875140906063794
+    },
+    "pending": null,
+    "proofs": [],
+    "auth": 0,
+    "log": [
+      {
+        "tick": 7,
+        "kind": "move-start",
+        "moveId": "light1"
+      },
+      {
+        "tick": 14,
+        "kind": "impact",
+        "moveId": "light1",
+        "hit": true,
+        "damage": 4
+      }
+    ],
+    "events": []
+  },
+  "bufferExecuted": {
+    "tick": 40,
+    "hp": 120,
+    "move": "thrust",
+    "phase": "active",
+    "elapsed": 0.19999999999999998,
+    "charges": 2,
+    "position": {
+      "x": 0.14631232250174372,
+      "z": 1.1119725768400244
+    },
+    "boss": {
+      "x": 0.48838350177274514,
+      "z": -0.051790987642067715
+    },
+    "pending": null,
+    "proofs": [],
+    "auth": 0,
+    "log": [
+      {
+        "tick": 7,
+        "kind": "move-start",
+        "moveId": "light1"
+      },
+      {
+        "tick": 14,
+        "kind": "impact",
+        "moveId": "light1",
+        "hit": true,
+        "damage": 4
+      },
+      {
+        "tick": 29,
+        "kind": "cancel",
+        "moveId": "light1",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 29,
+        "kind": "move-start",
+        "moveId": "thrust"
+      },
+      {
+        "tick": 40,
+        "kind": "impact",
+        "moveId": "thrust",
+        "hit": true,
+        "damage": 16
+      }
+    ],
+    "events": []
+  },
+  "proofObtained": {
+    "tick": 147,
+    "hp": 120,
+    "move": null,
+    "phase": "idle",
+    "elapsed": 0,
+    "charges": 1,
+    "position": {
+      "x": 0.5384510862237296,
+      "z": 0.5287675288621979
+    },
+    "boss": {
+      "x": 1.072768579999099,
+      "z": 0.0024550590824973066
+    },
+    "pending": null,
+    "proofs": [
+      {
+        "id": "proof-1",
+        "planId": 1,
+        "issuedAt": 147,
+        "expiresAt": 1047,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": 1
+      }
+    ],
+    "auth": 0,
+    "log": [
+      {
+        "tick": 5,
+        "kind": "move-start",
+        "moveId": "skill"
+      },
+      {
+        "tick": 18,
+        "kind": "impact",
+        "moveId": "skill",
+        "hit": true,
+        "damage": 20
+      },
+      {
+        "tick": 37,
+        "kind": "cancel",
+        "moveId": "skill",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 37,
+        "kind": "move-start",
+        "moveId": "skill-follow"
+      },
+      {
+        "tick": 44,
+        "kind": "impact",
+        "moveId": "skill-follow",
+        "hit": true,
+        "damage": 18
+      },
+      {
+        "tick": 61,
+        "kind": "cancel",
+        "moveId": "skill-follow",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 61,
+        "kind": "move-start",
+        "moveId": "light1"
+      },
+      {
+        "tick": 68,
+        "kind": "impact",
+        "moveId": "light1",
+        "hit": true,
+        "damage": 4
+      },
+      {
+        "tick": 83,
+        "kind": "cancel",
+        "moveId": "light1",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 83,
+        "kind": "move-start",
+        "moveId": "light2"
+      },
+      {
+        "tick": 92,
+        "kind": "impact",
+        "moveId": "light2",
+        "hit": true,
+        "damage": 6
+      },
+      {
+        "tick": 115,
+        "kind": "move-end",
+        "moveId": "light2"
+      },
+      {
+        "tick": 147,
+        "kind": "perfect-dodge",
+        "enemyHitId": "1:0",
+        "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+      },
+      {
+        "tick": 147,
+        "kind": "enemy-strike",
+        "enemyHitId": "1:0",
+        "hit": false,
+        "damage": 0
+      }
+    ],
+    "events": [
+      {
+        "id": 1,
+        "tick": 18,
+        "kind": "record",
+        "x": 0,
+        "z": 2
+      },
+      {
+        "id": 2,
+        "tick": 147,
+        "kind": "proof",
+        "x": 0.5384510862237296,
+        "z": 0.5287675288621979
+      }
+    ]
+  },
+  "pWhiff": {
+    "tick": 279,
+    "hp": 120,
+    "move": "thermal-burst",
+    "phase": "active",
+    "elapsed": 0.21666666666666665,
+    "charges": 2,
+    "position": {
+      "x": 1.8003736329979514,
+      "z": 6.156934946928305
+    },
+    "boss": {
+      "x": 0.4419567488187448,
+      "z": 1.3268265463525912
+    },
+    "pending": null,
+    "proofs": [
+      {
+        "id": "proof-1",
+        "planId": 1,
+        "issuedAt": 147,
+        "expiresAt": 1047,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": 1
+      }
+    ],
+    "auth": 0,
+    "log": [
+      {
+        "tick": 18,
+        "kind": "impact",
+        "moveId": "skill",
+        "hit": true,
+        "damage": 20
+      },
+      {
+        "tick": 37,
+        "kind": "cancel",
+        "moveId": "skill",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 37,
+        "kind": "move-start",
+        "moveId": "skill-follow"
+      },
+      {
+        "tick": 44,
+        "kind": "impact",
+        "moveId": "skill-follow",
+        "hit": true,
+        "damage": 18
+      },
+      {
+        "tick": 61,
+        "kind": "cancel",
+        "moveId": "skill-follow",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 61,
+        "kind": "move-start",
+        "moveId": "light1"
+      },
+      {
+        "tick": 68,
+        "kind": "impact",
+        "moveId": "light1",
+        "hit": true,
+        "damage": 4
+      },
+      {
+        "tick": 83,
+        "kind": "cancel",
+        "moveId": "light1",
+        "reason": "合法派生衔接"
+      },
+      {
+        "tick": 83,
+        "kind": "move-start",
+        "moveId": "light2"
+      },
+      {
+        "tick": 92,
+        "kind": "impact",
+        "moveId": "light2",
+        "hit": true,
+        "damage": 6
+      },
+      {
+        "tick": 115,
+        "kind": "move-end",
+        "moveId": "light2"
+      },
+      {
+        "tick": 147,
+        "kind": "perfect-dodge",
+        "enemyHitId": "1:0",
+        "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+      },
+      {
+        "tick": 147,
+        "kind": "enemy-strike",
+        "enemyHitId": "1:0",
+        "hit": false,
+        "damage": 0
+      },
+      {
+        "tick": 267,
+        "kind": "move-start",
+        "moveId": "thermal-burst"
+      },
+      {
+        "tick": 278,
+        "kind": "impact",
+        "moveId": "thermal-burst",
+        "hit": false,
+        "damage": 0
+      }
+    ],
+    "events": [
+      {
+        "id": 1,
+        "tick": 18,
+        "kind": "record",
+        "x": 0,
+        "z": 2
+      },
+      {
+        "id": 2,
+        "tick": 147,
+        "kind": "proof",
+        "x": 0.5384510862237296,
+        "z": 0.5287675288621979
+      }
+    ]
+  },
+  "pHit": {
+    "tick": 571,
+    "hp": 88,
+    "move": null,
+    "phase": "idle",
+    "elapsed": 0,
+    "charges": 2,
+    "position": {
+      "x": 1.144021456670346,
+      "z": 4.050787466200549
+    },
+    "boss": {
+      "x": 0.8552062382963129,
+      "z": 1.2537775907014403
+    },
+    "pending": null,
+    "proofs": [
+      {
+        "id": "proof-1",
+        "planId": 1,
+        "issuedAt": 147,
+        "expiresAt": 1047,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": 1
+      }
+    ],
+    "auth": 0,
+    "log": [
+      {
+        "tick": 92,
+        "kind": "impact",
+        "moveId": "light2",
+        "hit": true,
+        "damage": 6
+      },
+      {
+        "tick": 115,
+        "kind": "move-end",
+        "moveId": "light2"
+      },
+      {
+        "tick": 147,
+        "kind": "perfect-dodge",
+        "enemyHitId": "1:0",
+        "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+      },
+      {
+        "tick": 147,
+        "kind": "enemy-strike",
+        "enemyHitId": "1:0",
+        "hit": false,
+        "damage": 0
+      },
+      {
+        "tick": 267,
+        "kind": "move-start",
+        "moveId": "thermal-burst"
+      },
+      {
+        "tick": 278,
+        "kind": "impact",
+        "moveId": "thermal-burst",
+        "hit": false,
+        "damage": 0
+      },
+      {
+        "tick": 305,
+        "kind": "move-end",
+        "moveId": "thermal-burst"
+      },
+      {
+        "tick": 327,
+        "kind": "hit",
+        "enemyHitId": "2:0",
+        "damage": 16
+      },
+      {
+        "tick": 327,
+        "kind": "enemy-strike",
+        "enemyHitId": "2:0",
+        "hit": true,
+        "damage": 16
+      },
+      {
+        "tick": 479,
+        "kind": "move-start",
+        "moveId": "thermal-burst"
+      },
+      {
+        "tick": 489,
+        "kind": "cancel",
+        "moveId": "thermal-burst",
+        "reason": "受到敌人攻击"
+      },
+      {
+        "tick": 489,
+        "kind": "hit",
+        "enemyHitId": "3:0",
+        "damage": 8
+      },
+      {
+        "tick": 489,
+        "kind": "enemy-strike",
+        "enemyHitId": "3:0",
+        "hit": true,
+        "damage": 8
+      },
+      {
+        "tick": 519,
+        "kind": "hit",
+        "enemyHitId": "3:1",
+        "damage": 8
+      },
+      {
+        "tick": 519,
+        "kind": "enemy-strike",
+        "enemyHitId": "3:1",
+        "hit": true,
+        "damage": 8
+      }
+    ],
+    "events": [
+      {
+        "id": 1,
+        "tick": 18,
+        "kind": "record",
+        "x": 0,
+        "z": 2
+      },
+      {
+        "id": 2,
+        "tick": 147,
+        "kind": "proof",
+        "x": 0.5384510862237296,
+        "z": 0.5287675288621979
+      },
+      {
+        "id": 3,
+        "tick": 327,
+        "kind": "reject",
+        "x": 1.2886786943957333,
+        "z": 4.612845333514206,
+        "reason": "本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。"
+      },
+      {
+        "id": 4,
+        "tick": 519,
+        "kind": "reject",
+        "x": 1.144021456670346,
+        "z": 4.050787466200549,
+        "reason": "本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。"
+      }
+    ]
+  },
+  "errors": []
+}

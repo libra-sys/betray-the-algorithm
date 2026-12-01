@@ -1,0 +1,66 @@
+{
+  "dash": {
+    "move": "dash-attack",
+    "perfect": 0
+  },
+  "threat": {
+    "kind": "double-slash",
+    "time": 138,
+    "type": "cone"
+  },
+  "held": {
+    "perfect": 1,
+    "window": 0.8,
+    "autoCounters": 0
+  },
+  "counter": {
+    "move": "dodge-counter",
+    "protection": 0.32
+  },
+  "rendered": {
+    "state": "dodge-counter",
+    "clip": "DodgeCounter",
+    "enemyState": "hit",
+    "geometry": {
+      "type": "cone",
+      "key": "1:0"
+    },
+    "effects": [
+      "arc-dodge-counter",
+      "thrust-dodge-counter",
+      "contact-perfect-dodge",
+      "contact-impact"
+    ],
+    "phase": "recover",
+    "hp": 120
+  },
+  "pauseStable": true,
+  "lesson": {
+    "result": "win",
+    "updates": 30,
+    "report": {
+      "before": {
+        "attempts": 8,
+        "hits": 2,
+        "successRate": 0.25,
+        "evades": 6,
+        "seed": 6120707,
+        "policyUpdatesBefore": 15,
+        "policyUpdatesAfter": 15,
+        "unseenPositions": 8
+      },
+      "after": {
+        "attempts": 8,
+        "hits": 4,
+        "successRate": 0.5,
+        "evades": 4,
+        "seed": 6120707,
+        "policyUpdatesBefore": 30,
+        "policyUpdatesAfter": 30,
+        "unseenPositions": 8
+      }
+    }
+  },
+  "errors": [],
+  "passed": true
+}

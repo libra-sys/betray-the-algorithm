@@ -1,0 +1,1027 @@
+{
+  "candidate": "alpha11",
+  "boundary": "Independent same browser fresh667→844→667, actual public mouse/keys and home navigation; no fixture/manual/state injection or video.",
+  "cases": [
+    {
+      "height": 667,
+      "index": 0,
+      "started": {
+        "screen": "play",
+        "paused": false,
+        "tick": 24,
+        "hp": 120,
+        "viewport": [
+          390,
+          667
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 667,
+          "top": 0,
+          "right": 390,
+          "bottom": 667,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          667
+        ],
+        "aspect": 0.5847076461769115,
+        "fov": 68.26426370546154,
+        "framing": {
+          "actorCount": 2,
+          "fov": 67.8571430146727,
+          "requiredFov": 67.8571430146727,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 5.404147709541829,
+          "baseEnvelope": {
+            "x": 0.696134726305284,
+            "y": 0.5521709733039276
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.27914277273011934,
+          "z": 0.01875140906063794
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "guardVisible": true,
+      "guarding": {
+        "screen": "play",
+        "paused": false,
+        "tick": 298,
+        "hp": 115,
+        "viewport": [
+          390,
+          667
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 667,
+          "top": 0,
+          "right": 390,
+          "bottom": 667,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          667
+        ],
+        "aspect": 0.5847076461769115,
+        "fov": 63.51788952654443,
+        "framing": {
+          "actorCount": 2,
+          "fov": 63.51788952654443,
+          "requiredFov": 63.51788952654443,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 5.6486062227398826,
+          "baseEnvelope": {
+            "x": 0.622611623416389,
+            "y": 0.5081238655575466
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.2567370930656824,
+          "z": 0.5150023185424686
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "review": {
+        "screen": "play",
+        "paused": true,
+        "tick": 307,
+        "hp": 115,
+        "viewport": [
+          390,
+          667
+        ],
+        "css": {
+          "x": 14,
+          "y": 616.484375,
+          "width": 347,
+          "height": 195.1875,
+          "top": 616.484375,
+          "right": 361,
+          "bottom": 811.671875,
+          "left": 14
+        },
+        "buffer": [
+          347,
+          195
+        ],
+        "aspect": 1.7794871794871794,
+        "fov": 45,
+        "framing": null,
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.2567370930656824,
+          "z": 0.5150023185424686
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "returned": {
+        "screen": "play",
+        "paused": false,
+        "tick": 317,
+        "hp": 115,
+        "viewport": [
+          390,
+          667
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 667,
+          "top": 0,
+          "right": 390,
+          "bottom": 667,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          667
+        ],
+        "aspect": 0.5847076461769115,
+        "fov": 63.4998922052323,
+        "framing": {
+          "actorCount": 2,
+          "fov": 63.49989514433867,
+          "requiredFov": 63.49989514433867,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 5.638604138980422,
+          "baseEnvelope": {
+            "x": 0.6206862630733715,
+            "y": 0.5079455936441144
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.2567370930656824,
+          "z": 0.5150023185424686
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "homeStarted": {
+        "screen": "play",
+        "paused": false,
+        "tick": 7,
+        "hp": 120,
+        "viewport": [
+          390,
+          667
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 667,
+          "top": 0,
+          "right": 390,
+          "bottom": 667,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          667
+        ],
+        "aspect": 0.5847076461769115,
+        "fov": 68.61474658941833,
+        "framing": {
+          "actorCount": 2,
+          "fov": 68.52067098640646,
+          "requiredFov": 68.52067098640646,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 5.369039380719928,
+          "baseEnvelope": {
+            "x": 0.6358637480475899,
+            "y": 0.5591017707250252
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.08164860645978103,
+          "z": 0.0014289397569688662
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      }
+    },
+    {
+      "height": 844,
+      "index": 1,
+      "started": {
+        "screen": "play",
+        "paused": false,
+        "tick": 7,
+        "hp": 120,
+        "viewport": [
+          390,
+          844
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          844
+        ],
+        "aspect": 0.46208530805687204,
+        "fov": 55.856690110650874,
+        "framing": {
+          "actorCount": 2,
+          "fov": 55.78284167232699,
+          "requiredFov": 55.78284167232699,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 7.030777899774524,
+          "baseEnvelope": {
+            "x": 0.6202841569588823,
+            "y": 0.43445114543174723
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.08164860645978103,
+          "z": 0.0014289397569688662
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "guardVisible": true,
+      "guarding": {
+        "screen": "play",
+        "paused": false,
+        "tick": 299,
+        "hp": 115,
+        "viewport": [
+          390,
+          844
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          844
+        ],
+        "aspect": 0.46208530805687204,
+        "fov": 51.84465718197881,
+        "framing": {
+          "actorCount": 2,
+          "fov": 51.84465718197881,
+          "requiredFov": 51.84465718197881,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 7.308847736728627,
+          "baseEnvelope": {
+            "x": 0.6178999625582352,
+            "y": 0.3989702832530566
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.2567370930656824,
+          "z": 0.5150023185424686
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "review": {
+        "screen": "play",
+        "paused": true,
+        "tick": 307,
+        "hp": 115,
+        "viewport": [
+          390,
+          844
+        ],
+        "css": {
+          "x": 14,
+          "y": 616.484375,
+          "width": 347,
+          "height": 195.1875,
+          "top": 616.484375,
+          "right": 361,
+          "bottom": 811.671875,
+          "left": 14
+        },
+        "buffer": [
+          347,
+          195
+        ],
+        "aspect": 1.7794871794871794,
+        "fov": 45,
+        "framing": null,
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.2567370930656824,
+          "z": 0.5150023185424686
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "returned": {
+        "screen": "play",
+        "paused": false,
+        "tick": 317,
+        "hp": 115,
+        "viewport": [
+          390,
+          844
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          844
+        ],
+        "aspect": 0.46208530805687204,
+        "fov": 51.803233357553104,
+        "framing": {
+          "actorCount": 2,
+          "fov": 51.80323571037089,
+          "requiredFov": 51.80323571037089,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 7.300757985526523,
+          "baseEnvelope": {
+            "x": 0.6126587079239105,
+            "y": 0.3986035438784009
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.2567370930656824,
+          "z": 0.5150023185424686
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "homeStarted": {
+        "screen": "play",
+        "paused": false,
+        "tick": 8,
+        "hp": 120,
+        "viewport": [
+          390,
+          844
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          844
+        ],
+        "aspect": 0.46208530805687204,
+        "fov": 55.82273662757763,
+        "framing": {
+          "actorCount": 2,
+          "fov": 55.75001340544286,
+          "requiredFov": 55.75001340544286,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 7.0329660812915,
+          "baseEnvelope": {
+            "x": 0.6246442899888579,
+            "y": 0.43415016308085586
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.09330554941766822,
+          "z": 0.0019051665807360975
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      }
+    },
+    {
+      "height": 667,
+      "index": 2,
+      "started": {
+        "screen": "play",
+        "paused": false,
+        "tick": 8,
+        "hp": 120,
+        "viewport": [
+          390,
+          667
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 667,
+          "top": 0,
+          "right": 390,
+          "bottom": 667,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          667
+        ],
+        "aspect": 0.5847076461769115,
+        "fov": 68.61278365074881,
+        "framing": {
+          "actorCount": 2,
+          "fov": 68.48828983903263,
+          "requiredFov": 68.48828983903263,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 5.370749265930429,
+          "baseEnvelope": {
+            "x": 0.639233287096771,
+            "y": 0.5587622726560961
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.09330554941766822,
+          "z": 0.0019051665807360975
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "guardVisible": true,
+      "guarding": {
+        "screen": "play",
+        "paused": false,
+        "tick": 297,
+        "hp": 115,
+        "viewport": [
+          390,
+          667
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 667,
+          "top": 0,
+          "right": 390,
+          "bottom": 667,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          667
+        ],
+        "aspect": 0.5847076461769115,
+        "fov": 63.49896833763207,
+        "framing": {
+          "actorCount": 2,
+          "fov": 63.4998647762852,
+          "requiredFov": 63.4998647762852,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 5.638605797992079,
+          "baseEnvelope": {
+            "x": 0.6206864924025338,
+            "y": 0.507945292814448
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.2567370930656824,
+          "z": 0.5150023185424686
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "review": {
+        "screen": "play",
+        "paused": true,
+        "tick": 306,
+        "hp": 115,
+        "viewport": [
+          390,
+          667
+        ],
+        "css": {
+          "x": 14,
+          "y": 616.484375,
+          "width": 347,
+          "height": 195.1875,
+          "top": 616.484375,
+          "right": 361,
+          "bottom": 811.671875,
+          "left": 14
+        },
+        "buffer": [
+          347,
+          195
+        ],
+        "aspect": 1.7794871794871794,
+        "fov": 45,
+        "framing": null,
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.2567370930656824,
+          "z": 0.5150023185424686
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "returned": {
+        "screen": "play",
+        "paused": false,
+        "tick": 316,
+        "hp": 115,
+        "viewport": [
+          390,
+          667
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 667,
+          "top": 0,
+          "right": 390,
+          "bottom": 667,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          667
+        ],
+        "aspect": 0.5847076461769115,
+        "fov": 63.50936148117823,
+        "framing": {
+          "actorCount": 2,
+          "fov": 63.499895034002954,
+          "requiredFov": 63.499895034002954,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 5.63860414500808,
+          "baseEnvelope": {
+            "x": 0.6206862641096187,
+            "y": 0.507945592551115
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.2567370930656824,
+          "z": 0.5150023185424686
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "homeStarted": {
+        "screen": "play",
+        "paused": false,
+        "tick": 9,
+        "hp": 120,
+        "viewport": [
+          390,
+          667
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 667,
+          "top": 0,
+          "right": 390,
+          "bottom": 667,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          667
+        ],
+        "aspect": 0.5847076461769115,
+        "fov": 68.57699539243428,
+        "framing": {
+          "actorCount": 2,
+          "fov": 68.45345087251921,
+          "requiredFov": 68.45345087251921,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 5.37258932925696,
+          "baseEnvelope": {
+            "x": 0.6428766743808461,
+            "y": 0.5583971515655857
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.10495951648614475,
+          "z": 0.002449374884582629
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      }
+    }
+  ],
+  "messages": [
+    {
+      "width": 390,
+      "height": 667,
+      "long": {
+        "text": "没有反证凭证：先录下习惯，再在冻结预测后改变行动，让整套反制落空。",
+        "kind": "reject",
+        "hidden": false,
+        "rect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 46.78125,
+          "top": 200,
+          "right": 250,
+          "bottom": 246.78125,
+          "left": 10
+        },
+        "client": 45,
+        "scroll": 45,
+        "objective": "hidden",
+        "overlaps": []
+      },
+      "camera": {
+        "screen": "play",
+        "paused": false,
+        "tick": 12,
+        "hp": 120,
+        "viewport": [
+          390,
+          667
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 667,
+          "top": 0,
+          "right": 390,
+          "bottom": 667,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          667
+        ],
+        "aspect": 0.5847076461769115,
+        "fov": 68.52864618130229,
+        "framing": {
+          "actorCount": 2,
+          "fov": 68.36338257391938,
+          "requiredFov": 68.36338257391938,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 5.377348290024304,
+          "baseEnvelope": {
+            "x": 0.6518223553113794,
+            "y": 0.5574539126602058
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.13989959911008418,
+          "z": 0.0044896804320527246
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "restored": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "long": {
+        "text": "没有反证凭证：先录下习惯，再在冻结预测后改变行动，让整套反制落空。",
+        "kind": "reject",
+        "hidden": false,
+        "rect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 46.78125,
+          "top": 200,
+          "right": 250,
+          "bottom": 246.78125,
+          "left": 10
+        },
+        "client": 45,
+        "scroll": 45,
+        "objective": "hidden",
+        "overlaps": []
+      },
+      "camera": {
+        "screen": "play",
+        "paused": false,
+        "tick": 10,
+        "hp": 120,
+        "viewport": [
+          390,
+          844
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "buffer": [
+          390,
+          844
+        ],
+        "aspect": 0.46208530805687204,
+        "fov": 55.80923094031479,
+        "framing": {
+          "actorCount": 2,
+          "fov": 55.706271544984574,
+          "requiredFov": 55.706271544984574,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 7.03588267935905,
+          "baseEnvelope": {
+            "x": 0.6301872403940926,
+            "y": 0.4337492623483767
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.11661011127189116,
+          "z": 0.0030615449993787376
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "restored": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "long": {
+        "text": "没有反证凭证：先录下习惯，再在冻结预测后改变行动，让整套反制落空。",
+        "kind": "reject",
+        "hidden": false,
+        "rect": {
+          "x": 343,
+          "y": 647.40625,
+          "width": 680,
+          "height": 35.59375,
+          "top": 647.40625,
+          "right": 1023,
+          "bottom": 683,
+          "left": 343
+        },
+        "client": 34,
+        "scroll": 34,
+        "objective": "visible",
+        "overlaps": []
+      },
+      "camera": {
+        "screen": "play",
+        "paused": false,
+        "tick": 13,
+        "hp": 120,
+        "viewport": [
+          1366,
+          768
+        ],
+        "css": {
+          "x": 0,
+          "y": 0,
+          "width": 1366,
+          "height": 768,
+          "top": 0,
+          "right": 1366,
+          "bottom": 768,
+          "left": 0
+        },
+        "buffer": [
+          1366,
+          768
+        ],
+        "aspect": 1.7786458333333333,
+        "fov": 45,
+        "framing": null,
+        "yaw": 0.32,
+        "player": {
+          "x": 0,
+          "z": 2
+        },
+        "boss": {
+          "x": 0.15153770010445614,
+          "z": 0.005305594861334066
+        },
+        "models": {
+          "zero": "model",
+          "oracle": "model"
+        }
+      },
+      "restored": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

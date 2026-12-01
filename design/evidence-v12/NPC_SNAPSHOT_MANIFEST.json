@@ -1,0 +1,87 @@
+{
+  "createdAt": "2026-12-01T06:52:50.826Z",
+  "candidate": "v13b功能联调，不是v16最终候选",
+  "naturalBoundary": "Normal game clock, actual CDP keyboard inputs and real local model UI. Automated visible-plan pilot, not human playtesting. No fixture, manual advance, health, permission or outcome writes.",
+  "naturalFinal": {
+    "screen": "summary",
+    "paused": false,
+    "result": "win",
+    "tick": 5523,
+    "hp": 88,
+    "bossHp": 0,
+    "auth": 3,
+    "world": {
+      "archiveClue": true,
+      "reviewAccepted": true,
+      "pledgeRecorded": true
+    },
+    "summary": "三份权限已收回，裁决核心已停机。零走出第零号裁决庭：预测可以描述过去，不能替你决定未来。【公开复核】档案证言与先知的复核承诺一并公开，零的选择成为庭外可追问的记录。用时 92.0 秒，造成伤害 4200，承受伤害 32，先知完成 27 次真实 Q 更新。",
+    "position": {
+      "x": -0.007682943841073625,
+      "z": -12.0478640775681
+    },
+    "proofs": 16,
+    "counts": {
+      "attack": 81,
+      "dodge": 25,
+      "feint": 0,
+      "heavy": 10,
+      "skill": 13,
+      "frost": 0,
+      "thermal": 11,
+      "ultimate": 13,
+      "parry": 0,
+      "guard": 0
+    }
+  },
+  "subsequentFixes": [
+    "First-send status race",
+    "Dialog viewport clipping",
+    "Lesson victory cannot create false court escape memory",
+    "Offline negative requests cannot trigger clue/review actions"
+  ],
+  "files": [
+    {
+      "name": "NPC_NATURAL_V13B.json",
+      "source": "work/natural-npc-v14/report.json",
+      "bytes": 39448,
+      "sha256": "4576964f9a5d66b811f99c8e7bf5b8cf1b3bf213093300c2a464f638abcd208c"
+    },
+    {
+      "name": "NPC_DIALOGUE_V13B.png",
+      "source": "work/natural-npc-v14/dialogue-before-battle.png",
+      "bytes": 158124,
+      "sha256": "3587c7611b87101007cb6d63e60b1ae7fa626807123f50ec3c18b23166259818"
+    },
+    {
+      "name": "NPC_REVIEW_V13B.png",
+      "source": "work/natural-npc-v14/review-earned-authority.png",
+      "bytes": 162077,
+      "sha256": "456efee428935527fac3bfcd8669a599d10b57556d958ba5eaaffd452e547f7c"
+    },
+    {
+      "name": "NPC_ENDING_V13B.png",
+      "source": "work/natural-npc-v14/ending.png",
+      "bytes": 498632,
+      "sha256": "0dd68b2e6a92247d6fe357d5e9b8278771a4f27882357f266c34eed8588010e2"
+    },
+    {
+      "name": "NPC_FIRST_SEND_RACE.json",
+      "source": "work/npc-v12-fast/status-race-results.json",
+      "bytes": 870,
+      "sha256": "e86e06d2885d9dd295dff8fad8ba0305d94ffe9bbb1ddd690ca5139da158ae03"
+    },
+    {
+      "name": "NPC_TARGETED_CHECK.txt",
+      "source": "Targeted checks generated during NPC closeout",
+      "bytes": 1717,
+      "sha256": "6561b910acdc2a9f4244208a4a6a8dbcd6afc95e1ab142a7a2f8f3c7bb374fda"
+    },
+    {
+      "name": "NPC_OFFLINE_REFUSALS.json",
+      "source": "Targeted checks generated during NPC closeout",
+      "bytes": 2082,
+      "sha256": "bb2053c7563b76aaecab65bf7d21d62433a324f5dbb1cddaf3851100169da396"
+    }
+  ]
+}

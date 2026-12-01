@@ -1,0 +1,98 @@
+{
+  "scope": "View-only camera safety and real exit navigation check; no movement/collision/engine changes",
+  "cameraBounds": {
+    "courtXZ": [
+      -9.45,
+      9.45
+    ],
+    "exitTargetZMin": -14,
+    "hallCameraX": [
+      -1.7,
+      1.7
+    ],
+    "hallCameraMaxY": 3.8,
+    "closeWall": "raise and refocus toward player rather than crop body or leave stage"
+  },
+  "edgeChecks": [
+    {
+      "position": [
+        8.5,
+        0
+      ],
+      "yaw": [
+        1.5707963867,
+        4.7123889618
+      ],
+      "outsideCamera": [
+        9.45,
+        4.1603006186,
+        0
+      ]
+    },
+    {
+      "position": [
+        0,
+        8.5
+      ],
+      "yaw": [
+        6.2831852264,
+        3.1415919647
+      ],
+      "outsideCamera": [
+        0,
+        4.1603006186,
+        9.45
+      ]
+    },
+    {
+      "position": [
+        8.5,
+        8.5
+      ],
+      "yaw": [
+        0.7853981171,
+        -2.3561951447
+      ],
+      "outsideCamera": [
+        9.45,
+        4.0141333746,
+        9.45
+      ]
+    }
+  ],
+  "interaction": "All six orientations used real Playwright right mouse down/move/up; screenshots inspected, whole ZERO remains visible and no archive wall sits between camera and character.",
+  "exitCheck": {
+    "preconditions": "boss defeat, three authorizations and approach position were preset to isolate view; not a full campaign replay",
+    "startZ": -8.8,
+    "waitTicks": 75,
+    "passableAfterWait": true,
+    "walk": "49 real game.step moveZ=-1 commands on animation frames, no position injection while walking",
+    "crossedDoorLineZMinus10": true,
+    "result": "win",
+    "endPosition": {
+      "x": 0,
+      "z": -12.066666666666656
+    },
+    "cameraTarget": [
+      0,
+      1,
+      -12.066666666666656
+    ],
+    "cameraPosition": [
+      -1.7,
+      3.0645150089602593,
+      -14
+    ]
+  },
+  "hallClearance": "x +/-1.35, z -10..-12.5 lies on continuous 6.8m-wide floor; open gate slabs translated outside center lane, jambs/inner arch sides beyond the lane; no added collision objects",
+  "evidence": [
+    "visuals/camera-safe-east-0-v15.png",
+    "visuals/camera-safe-east-1-v15.png",
+    "visuals/camera-safe-south-0-v15.png",
+    "visuals/camera-safe-south-1-v15.png",
+    "visuals/camera-safe-corner-0-v15.png",
+    "visuals/camera-safe-corner-1-v15.png",
+    "visuals/camera-real-exit-navigation-v15.png"
+  ],
+  "checks": "TypeScript check and targeted judgment-court-scene/combat-vfx tests pass. Root owns the separate full campaign evidence (manual deterministic browser clock; not normal-clock gameplay) at design/visuals/release-exit-presentation.png."
+}

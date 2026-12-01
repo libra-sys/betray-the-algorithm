@@ -1,0 +1,33 @@
+{
+  "result": {
+    "result": "lose",
+    "tick": 7576,
+    "hp": 0,
+    "boss": 1951,
+    "auth": 0,
+    "position": {
+      "x": 0.45473811715068596,
+      "z": 1.361515312200899
+    },
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 0,
+      "musicVoices": 0,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "history": []
+  },
+  "final": "不可泛化 · 主线结算\n\n先知完成了判定。\n\n零的护盾耗尽，裁决尚未撤销。重新录下习惯，再改变它。用时 126.3 秒，造成伤害 2249，承受伤害 120，先知完成 41 次真实 Q 更新。\n\n零的选择由真实行动、锁定预测和成功反证共同决定；本次只证明模型有明确的情境边界。\n\n录痕证据 12 条 · 反证凭证 3 张 · 授权 0/3\n用时 126.3秒 · 造成伤害 2249 · 承受伤害 120\n重新挑战主线 ↻\n返回入口",
+  "errors": []
+}

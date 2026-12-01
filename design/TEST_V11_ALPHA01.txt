@@ -1,0 +1,209 @@
+
+> betray-the-algorithm@1.0.0 test
+> tsx --test tests/*.test.ts tests/*.test.mjs
+
+{"campaignPolicy":"visible-evidence-and-switch","seed":1,"result":"win","seconds":90.65,"hp":80,"bossHp":0,"authorizations":3,"permissions":[{"authorization":1,"tick":248,"seconds":4.133333333333333,"bossHp":3959},{"authorization":2,"tick":1927,"seconds":32.11666666666667,"bossHp":2644},{"authorization":3,"tick":3981,"seconds":66.35,"bossHp":1104}],"proofEvents":19,"thirdAt":3981,"defeatedAt":5242,"position":{"x":-0.10478249704410086,"z":-12.052058452886177}}
+{"campaignPolicy":"visible-evidence-and-switch","seed":"UI default","result":"win","seconds":96.55,"hp":76,"bossHp":0,"authorizations":3,"permissions":[{"authorization":1,"tick":224,"seconds":3.7333333333333334,"bossHp":3959},{"authorization":2,"tick":2189,"seconds":36.483333333333334,"bossHp":2453},{"authorization":3,"tick":3752,"seconds":62.53333333333333,"bossHp":1281}],"proofEvents":18,"thirdAt":3752,"defeatedAt":5567,"position":{"x":0.061284900298983425,"z":-12.034100756117057}}
+✔ U records three actual attacks without passive samples and commits frequency independent of Q (5.6354ms)
+✔ O blocks both actual action history and per-frame movement observation; audit reveals them (2.9365ms)
+✔ P rejects no proof and an isolated valid proof is consumed only by an actual verdict hit (4.7112ms)
+✔ I consumes three proof fixtures but same-layer targets authorize only one permanent layer (2.8793ms)
+✔ a canceled real enemy plan cannot issue a proof, and no-authority damage cannot bypass the objective (18.8324ms)
+✔ missing recorded prediction and actual guarded damage cannot issue a campaign credential (2.9977ms)
+✔ the exit requires opening time and real travel through its narrow corridor (1.9989ms)
+✔ visible-information campaign policy earns permissions, defeats Boss and exits (seed 1) (48.9641ms)
+✔ visible-information campaign policy earns permissions, defeats Boss and exits (seed UI default) (38.1512ms)
+✔ moves have startup, one active impact and recovery instead of immediate damage (4.5956ms)
+✔ J-J-J has three distinct stages and J-H / J-J-H produce different routes (2.4665ms)
+✔ K-J and U-J have actual timed follow-up moves (1.2064ms)
+✔ F succeeds only inside the real circle on the execution tick and enables a range-limited riposte (1.5811ms)
+✔ parry first and last legal execution ticks work; the next tick is not invulnerable (0.6171ms)
+✔ a successful F accepts an immediate one-tick J riposte without waiting for F recovery (0.5109ms)
+✔ G drains stamina, reduces but does not eliminate damage, and branches to J or H counter (1.0303ms)
+✔ counter and combo windows expire rather than granting permanent branch rewards (1.5115ms)
+✔ startup dodge cancellation prevents pending damage; active attacks cannot be dodge-cancelled (0.8029ms)
+✔ resources, skill cooldown and the 100-energy ultimate are enforced without partial acceptance (2.2848ms)
+✔ impact uses frozen facing and true XZ range; charged heavy differs from uncharged heavy (1.7272ms)
+✔ only actual hits and successful defenses earn energy; new attacks remain attack cues (0.7692ms)
+✔ the expanded move and defense input stream is deterministic with the same seed (32.891ms)
+✔ an early single heavy release is buffered into the legal branch exactly once (1.1193ms)
+✔ held J followed by a single early H release replaces the pending light route (1.5402ms)
+✔ resumed held J cannot steal a heavy branch already buffered by H (0.6067ms)
+✔ buffered attacks expire without execution when stamina is insufficient (0.5698ms)
+✔ offensive buffering cannot bypass skill cooldown or ultimate energy (0.7883ms)
+✔ offensive input outside the short recovery buffer is not saved indefinitely (0.6136ms)
+✔ parry is never auto-delayed and new defense cancels a buffered offensive intent (0.8878ms)
+✔ attack movement preserves its locked visual facing and a rejected dodge cannot turn it (0.3718ms)
+✔ guarding while moving backwards still faces the attacker and blocks the actual circle (0.2525ms)
+{"seconds":64.9,"hp":76,"perfect":13,"staggers":12}
+{"duelPolicy":"legal-combo-and-evasion","result":"win","seconds":64.9,"hp":76,"bossHp":0,"actualDamage":4200,"qUpdates":19}
+{"calibrationBossHp":3600,"result":"win","seconds":56.166666666666664,"hp":81,"bossHp":0,"actualDamage":3600,"qUpdates":16,"perfectDodges":10}
+{"calibrationBossHp":4200,"result":"win","seconds":64.9,"hp":76,"bossHp":0,"actualDamage":4200,"qUpdates":19,"perfectDodges":13}
+{"calibrationBossHp":4800,"result":"win","seconds":76.38333333333333,"hp":64,"bossHp":0,"actualDamage":4800,"qUpdates":23,"perfectDodges":15}
+✔ duel is an explicit independent 180-second mode and lesson remains the default (2.5682ms)
+✔ duel impacts damage the Boss once after startup while lesson retains its experiment shell (4.8001ms)
+✔ duel rejects demonstration control and always honors raw player movement (1.41ms)
+✔ duel has no stage healing, Boss resets, automatic tests or fabricated comparison reports (53.733ms)
+✔ a complete legal duel can be won using telegraphs, movement, combos and earned ultimate energy (31.0389ms)
+✔ balance candidates preserve real 120 HP and account for every point of Boss damage (55.5047ms)
+✔ a passive player actually loses instead of receiving a lesson shield reset (7.1828ms)
+✔ a full evasive duel lasts exactly three minutes and ends in a real timeout (53.0426ms)
+✔ duel defense resolves actual committed skill damage, guard reduction, and parry interruption (5.4092ms)
+✔ lethal impact records only remaining HP and stops any posthumous counterattack (0.8015ms)
+✔ real shock then thermal hit selects overload and adds actual bonus damage (4.3489ms)
+✔ real frost then heavy selects shatter; frost then thermal melts; shock then frost superconducts (3.1961ms)
+✔ actual third light combo finisher conducts an existing shock status (1.5918ms)
+✔ a real perfect dodge inside own electric field branches into a real arc counter (14.7372ms)
+✔ real dodge invulnerability blocks an otherwise due field pulse without applying status (1.0377ms)
+✔ field ultimate consumes own intersecting fields once and only damages actual field contacts (2.8663ms)
+✔ misses, absent status, cooldowns and insufficient resources cannot fake elemental branches (1.7805ms)
+✔ Boss seals create actual fields and three field combinations produce real elemental damage and are counter-interruptible (31.2212ms)
+✔ lethal elemental pulses stop later opposing pulses and terminal games remain immutable (1.2191ms)
+{"scene":"independent-XZ","seconds":150,"before":{"attempts":8,"hits":2,"successRate":0.25,"evades":6,"seed":6120707,"policyUpdatesBefore":15,"policyUpdatesAfter":15,"unseenPositions":8},"after":{"attempts":8,"hits":4,"successRate":0.5,"evades":4,"seed":6120707,"policyUpdatesBefore":30,"policyUpdatesAfter":30,"unseenPositions":8},"updates":30}
+✔ real XZ movement is normalized: diagonal movement is not faster (8.1778ms)
+✔ collision is circular in XZ, not a disguised horizontal band (0.3695ms)
+✔ moving only on Z exits a locked circle while the same X coordinate can still be hit (2.5786ms)
+✔ attacks use real XZ distance and exact reach (2.1869ms)
+✔ actor circles separate and the player cannot walk through ORACLE (3.0279ms)
+✔ dodge snapshots a normalized 2D direction, has real invulnerability and cannot ignore cooldown (0.8466ms)
+✔ prediction locks both coordinates and its deadline before later inputs (1.4884ms)
+✔ relative state representation survives translation and rotation; heldout samples really vary in Z (0.7816ms)
+✔ frozen replay ignores user input and does not change Q, training history, counts or updates (44.3659ms)
+✔ full 3D course learns from actual circular outcomes and compares the same frozen XZ scenes (33.815ms)
+✔ continuing a single behavior has no manufactured generalization improvement (29.5798ms)
+✔ passive manual standard and gentle courses finish without shield interruption (48.2375ms)
+✔ identical seed and 3D input stream reproduce movement, Q and test outcomes (51.5522ms)
+✔ invalid direction input cannot poison positions; terminal states stop further movement (0.9226ms)
+✖ ZERO shipping model has real skinned geometry, bounded 2K textures and valid required animation (129.205ms)
+✖ ORACLE shipping model has real skinned geometry, bounded 2K textures and valid required animation (207.5781ms)
+✔ zero refined combat preserves geometry, original skin weights, face textures and every clip (15.2447ms)
+✔ oracle refined combat preserves geometry, original skin weights, face textures and every clip (31.3073ms)
+✔ runtime attack assets carry explicit source contacts for seven Boss patterns and four player protocols (17.5466ms)
+✔ real blade samples freeze with game tick, pool stays bounded and death/restart clear every layer (12.5065ms)
+✔ real perfect dodge earns a new-input counter, .32s protection and actual hit interrupts combo (22.9648ms)
+✔ holding J does not automatically spend a real perfect-dodge counter opportunity (14.368ms)
+✔ empty and early dodges yield only a dash attack, without a counter reward (19.6396ms)
+✔ two charges can answer separately timed combo hits; empty spam consumes real stamina and charges (8.9591ms)
+✔ red ground wave cannot be parried even with correct facing and an active parry window (2.6811ms)
+✔ actual accumulated hits cause 2.4s stagger and permit H punish only once per break (6.4234ms)
+✔ same observed actions and seed replay duel exactly; lesson keeps actual frozen comparisons (78.9611ms)
+✔ element effects have bounded pools, freeze on game tick, clear on restart and ignore expiry (41.9506ms)
+✔ fields delay real pulses, never friendly fire or duplicate same-tick damage, and expire (1.9024ms)
+✔ being outside a field means no hit; late stepping never fabricates prior position hits (0.2818ms)
+✔ field count is bounded per owner; detonation consumes only own live intersecting fields once (0.5588ms)
+✔ all symmetric elemental pairs react once with consumed status and safe separate Boss bonuses (0.6002ms)
+✔ physical heavy shatters frost; only an explicit finisher conducts shock, and TTL expires (0.2257ms)
+✔ finite field/status replay is deterministic over a long simulated duel (18.9627ms)
+✔ enemy geometry includes finite cone and rounded lane edges without infinite wedges (1.4772ms)
+✔ protocol audit plans distinguish area denial from two frozen retreat checks (3.8803ms)
+✔ all seven attack plans are reproducible, readable, independently timed and explicitly parryable (2.1393ms)
+✔ new frost/electric seals expose a full second warning and create fields only when execution is resolved (2.1908ms)
+✔ three enemy field combinations require real live hostile coverage and generate actual elemental reactions (9.1536ms)
+✔ interrupt cancels later combo hit and gives real recovery before selecting again (0.5848ms)
+✔ seed and observed history reproduce decisions; Q hook runs once per locked plan (7.7401ms)
+{"adaptive":{"result":"win","seconds":151.01666666666665,"hp":120,"betrayals":30},"repetitive":{"result":"lose","seconds":42.85,"bossHp":1172}}
+{"heldAdaptive":{"result":"win","seconds":131.5,"hp":120,"betrayals":27},"heldRepetitive":{"result":"lose","seconds":42.85,"bossHp":1124}}
+✔ probability learner learns, normalizes and forgets old habits (2.0852ms)
+✔ identical legal input streams produce identical collisions and outcomes (18.1686ms)
+✔ locked target, prediction, radius and deadline ignore new history and model replies (0.5827ms)
+✔ movement is relative to Boss on either side; blocked movement creates no sample (0.2117ms)
+✔ only accepted actions teach the learner; cooldowns and stamina are enforced in real steps (0.3405ms)
+✔ strike damages once; exact danger edge is safe and epsilon inside is hit (0.4065ms)
+✔ dodge invulnerability protects the execution tick, then expires (0.2248ms)
+✔ feints train without damage, evade-and-switch exposes, bonus is awarded once per round (0.4736ms)
+✔ latest valid action replaces earlier mismatch; no reward from arbitrary earlier key press (0.6341ms)
+✔ low confidence or too few samples at lock cannot qualify for betrayal (0.4647ms)
+✔ attacks honor exact reach and never award a missed bonus (0.1875ms)
+✔ three minute timeout, defeat, victory and terminal immutability (9.989ms)
+✔ complete legal matches: practiced deception takes 120–180s; repetitive attacking loses (8.2781ms)
+✔ held attack and feint still respect cooldowns and retain full match pacing (8.8201ms)
+✔ audio construction has no device side effects, settings clamp, and disposal works before unlock (2.1801ms)
+✔ full heavy preparation sounds once per real hold, never once per render (1.2803ms)
+✔ adapter emits actual hit/miss/defense/proof cues once across renders and moving history windows (0.6107ms)
+✔ pause prevents cue playback and new game tick resets adapter identities (0.1947ms)
+✔ held heavy has a bounded preparation state without invented hits or action samples (7.8066ms)
+✔ release, guard, dodge, and hurt interrupt visual charge without auto-releasing an attack (2.1467ms)
+✔ the 31/32-tick full-charge boundary and interruption use the same state as actual release damage (1.2029ms)
+✔ court records current/completed paths and closes exit in neutral menu state (68.1877ms)
+{"course":"actual-Q-learning-demo","seconds":150,"updates":30,"before":{"attempts":8,"hits":2,"successRate":0.25,"evades":6,"seed":6120707,"policyUpdatesBefore":15,"policyUpdatesAfter":15,"unseenPositions":8},"after":{"attempts":8,"hits":4,"successRate":0.5,"evades":4,"seed":6120707,"policyUpdatesBefore":30,"policyUpdatesAfter":30,"unseenPositions":8},"states":8}
+✔ heldout cases are independently seeded, fixed, and translated from training layout (2.4161ms)
+✔ single training genuinely updates one state; frozen replay cannot train, append samples or accept user interference (16.2097ms)
+✔ full 150-second demo compares actual collision scores with unchanged frozen policies (18.5296ms)
+✔ repeating only one habit after first replay does not get a scripted improvement (10.3025ms)
+✔ gentle course completes at 180 seconds without the legacy timeout interrupting it (7.1589ms)
+✔ passive manual learners finish standard and gentle courses without shield ending the lesson (16.9757ms)
+✔ manual training preserves four legal moves, cooldowns and genuine action observations (0.4257ms)
+✔ a warning freezes Q choice and target while later movement changes only the real outcome (0.347ms)
+✔ stage transitions visibly renew the experimental shield, and terminal states stop changing (6.1821ms)
+✔ incomplete defeat and time limit produce honest separate end states without fabricated test scores (0.9222ms)
+✔ Q learning uses the actual Bellman TD update including next-state value (13.8949ms)
+✔ seeded epsilon exploration is reproducible and really selects alternative actions (2.7722ms)
+✔ frozen evaluation changes neither Q table, visits, update count nor training RNG (0.829ms)
+✔ state representation shares relative situations without storing absolute coordinates (0.2868ms)
+✔ table snapshots are defensive and invalid reward is rejected (0.5054ms)
+✔ seeded random stream is stable and bounded (0.9026ms)
+✔ normalization centers XZ, grounds feet and scales visible height without flattening hierarchy (4.9604ms)
+✔ Mixamo-prefixed one-shots advance without restarting on repeated render state updates (8.9962ms)
+✔ run loops and missing action falls back to idle; no clips still display a normalized actor (2.0444ms)
+✔ dispose releases shared GPU resources once and is idempotent (1.7161ms)
+✔ invalid model configuration rejects before a network load (0.5722ms)
+✔ one-shot playback adapts to combat duration without changing collision timing or restarting each render (1.7476ms)
+✔ consecutive identical moves restart by action identity without restarting each render (1.7244ms)
+✔ defensive and skill base states select their own clips ahead of similarly named counter and follow-up clips (1.6584ms)
+✔ charge and guarded locomotion are looping poses rather than release attacks (2.6536ms)
+✔ grip corrective changes only weighted distal hand morph and restores source geometry (1.9245ms)
+✔ piecewise contact timing preserves both authored strikes even when attack recovery changes (3.3881ms)
+✔ single authored contact stays fixed when an audit extends a plan with an additional hit (0.5898ms)
+✔ LOD rebuild handles interleaved data, compacts unused vertices and preserves embedded texture bytes (30.6359ms)
+✔ protocol inscriptions retain bounded geometry, freeze at a fixed tick and clear when time restarts (11.8354ms)
+✔ field range uses a radius-exact boundary and every scan/grid/angle stays inside logical circle (6.3011ms)
+✔ record zone captures only supplied real actions, bounds truth/evidence, and never generates passive damage (2.2374ms)
+✔ veil preserves actual truth while hiding new observations and overlap does not leak into prediction (1.5513ms)
+✔ independent frequency prediction requires three fresh samples and dominance .6, snapshots are frozen (0.763ms)
+✔ a real final changed action and executed zero-damage threatened plan issues exactly one proof (0.6328ms)
+✔ invalid outcomes, no actual later record, reverted behavior, and late retries cannot issue proofs (0.9046ms)
+✔ actual proof consumption authorizes one layer per batch; old-layer proofs cannot skip locks (0.9002ms)
+✔ stage-gated successful deception still issues consumable proof but grants no premature authorization (0.3898ms)
+✔ a leftover first-layer proof remains damage-only after another proof authorizes that layer (0.4157ms)
+✔ field cap and replay are deterministic; fields have no automatic pairing, pulses or attached status (18.8379ms)
+✔ missing key falls back; malformed histories and cross-site requests are rejected (48.3406ms)
+✔ model result is validated; API key stays in server-to-provider request (11.1049ms)
+✔ provider failure and malformed model output fall back (7.8387ms)
+ℹ tests 156
+ℹ suites 0
+ℹ pass 154
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1439.9174
+
+✖ failing tests:
+
+test at tests\character-assets.test.mjs:60:3
+✖ ZERO shipping model has real skinned geometry, bounded 2K textures and valid required animation (129.205ms)
+  AssertionError [ERR_ASSERTION]: strictly increasing keyframe times
+      at TestContext.<anonymous> (file:///G:/ai%E5%88%9B%E9%80%A0%E8%80%85%E4%BC%98%E7%A7%80/outputs/betray-the-algorithm/tests/character-assets.test.mjs:119:54)
+      at async Test.run (node:internal/test_runner/test:1313:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\character-assets.test.mjs:60:3
+✖ ORACLE shipping model has real skinned geometry, bounded 2K textures and valid required animation (207.5781ms)
+  AssertionError [ERR_ASSERTION]: strictly increasing keyframe times
+      at TestContext.<anonymous> (file:///G:/ai%E5%88%9B%E9%80%A0%E8%80%85%E4%BC%98%E7%A7%80/outputs/betray-the-algorithm/tests/character-assets.test.mjs:119:54)
+      at async Test.run (node:internal/test_runner/test:1313:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:897:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

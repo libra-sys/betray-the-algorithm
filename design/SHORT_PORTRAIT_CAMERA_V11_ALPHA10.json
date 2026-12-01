@@ -1,0 +1,999 @@
+{
+  "cases": [
+    {
+      "name": "fresh-667",
+      "tick": 302,
+      "hp": 115,
+      "player": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.2567370930656824,
+        "z": 0.5150023185424686
+      },
+      "phase": "strike",
+      "graphics": {
+        "cameraFov": 63.523412449818316,
+        "cameraAspect": 0.5847076461769115,
+        "cameraQuaternion": [
+          -0.11778678595765973,
+          0.15732251400294034,
+          0.0189026004437694,
+          0.9803155570213208
+        ],
+        "cameraLookAt": [
+          0.1229280105729808,
+          1.046928870678593,
+          1.2572375528395627
+        ],
+        "portraitFraming": {
+          "actorCount": 2,
+          "fov": 63.453227898674385,
+          "requiredFov": 63.453227898674385,
+          "limited": false,
+          "behind": 0,
+          "minimumDepth": 5.63006683719823,
+          "baseEnvelope": {
+            "x": 0.6170125023662232,
+            "y": 0.5074834185513484
+          },
+          "limits": {
+            "x": 0.88,
+            "y": 0.34
+          }
+        },
+        "actorFacing": {
+          "zero": {
+            "visual": 2.97039773691972,
+            "physical": 2.97039773691972
+          },
+          "oracle": {
+            "visual": -0.17119491667007294,
+            "physical": -0.17119491667007294
+          }
+        },
+        "telegraph": {
+          "type": "cone",
+          "key": "2:1"
+        },
+        "cameraPosition": [
+          2.2423165079767102,
+          2.698415259835687,
+          7.690393600472426
+        ],
+        "cameraYaw": 0.32,
+        "cameraPitch": 0.24,
+        "cameraDistance": 4.8,
+        "cameraTarget": [
+          0.12836894199002155,
+          1.05,
+          1.257501697464581
+        ],
+        "cameraSafety": {
+          "mode": "court",
+          "targetZMin": -8.8,
+          "positionClamped": false,
+          "closeFraming": false
+        },
+        "playerMeshWorld": {
+          "x": -0.005815717409724181,
+          "y": 0,
+          "z": 2.0336387966628693
+        },
+        "modelStatus": {
+          "zero": "model",
+          "oracle": "model"
+        },
+        "modelInfo": {
+          "zero": {
+            "clipNames": [
+              "Idle",
+              "Run",
+              "Attack1",
+              "Attack2",
+              "Attack3",
+              "Thrust",
+              "Sweep",
+              "Heavy",
+              "DodgeAttack",
+              "Riposte",
+              "GuardCounter",
+              "SkillFollowup",
+              "Dodge",
+              "Guard",
+              "Parry",
+              "Skill",
+              "Ultimate",
+              "Feint",
+              "Hit",
+              "Victory",
+              "Defeat",
+              "DashAttack",
+              "DodgeCounter",
+              "StaggerPunish",
+              "ChargeHeavy",
+              "GuardMove",
+              "ChargedHeavy",
+              "GuardHeavy",
+              "RecordField",
+              "VeilField",
+              "ProofRewrite",
+              "RevokeVerdict"
+            ],
+            "bones": 18,
+            "skinnedMeshes": 1,
+            "gripCorrectiveVertices": 714,
+            "locomotion": {
+              "active": false,
+              "weight": 0,
+              "speed": 0,
+              "phase": 0,
+              "supportSamples": 0,
+              "maxSupportError": 0,
+              "unreachableSamples": 0,
+              "supportUnreachableSamples": 0,
+              "correctiveSteps": 0
+            },
+            "activeTime": 0.7166666666666666,
+            "activeDuration": 1,
+            "activeState": "guard",
+            "activeClip": "Guard"
+          },
+          "oracle": {
+            "clipNames": [
+              "Idle",
+              "Cast",
+              "Hit",
+              "Exposed",
+              "Slash",
+              "DoubleSlash",
+              "Lunge",
+              "Recover",
+              "Stagger",
+              "Defeat",
+              "AuditCast",
+              "DeleteLine",
+              "SealArchive",
+              "DoubleInquiry"
+            ],
+            "bones": 21,
+            "skinnedMeshes": 1,
+            "gripCorrectiveVertices": 0,
+            "locomotion": {
+              "active": false,
+              "weight": 0,
+              "speed": 0,
+              "phase": 0,
+              "supportSamples": 0,
+              "maxSupportError": 0,
+              "unreachableSamples": 0,
+              "supportUnreachableSamples": 0,
+              "correctiveSteps": 0
+            },
+            "activeTime": 0.916666666666667,
+            "activeDuration": 1.5,
+            "activeState": "enemy-double-slash",
+            "activeClip": "DoubleSlash"
+          }
+        },
+        "characterMeshes": 4,
+        "cameraType": "PerspectiveCamera",
+        "drawCalls": 108,
+        "triangles": 277246,
+        "geometries": 100,
+        "textures": 26,
+        "shaderPrograms": 26,
+        "celShaded": true,
+        "outcomePresentation": {
+          "phase": "combat",
+          "unlockProgress": 0,
+          "victoryProgress": 0,
+          "paused": false,
+          "clockSource": "presentation-only-real-time",
+          "reduced": false
+        },
+        "modelRecoil": {
+          "zero": -0.06827565334482343,
+          "oracle": 0,
+          "mode": "additive-chest"
+        },
+        "combatVfx": {
+          "historyCapacity": 20,
+          "eventCapacity": 10,
+          "historySamples": 0,
+          "bladeTracked": true,
+          "trailVertices": 0,
+          "projectedEdge": false,
+          "projectedRange": 0,
+          "projectedArc": 0,
+          "activePanels": 0,
+          "activeEvents": 0,
+          "spawned": 0,
+          "dropped": 0,
+          "tick": 302,
+          "disposed": false
+        },
+        "court": {
+          "name": "第零号裁决庭",
+          "terminals": [
+            "证据",
+            "偏见",
+            "自主"
+          ],
+          "memoryWell": "flat-inlay",
+          "surface": "2048px-original-panel-atlas",
+          "archiveShell": "layered-semicircle",
+          "exterior": "open-sky-city-landing",
+          "instancedBoxes": 616,
+          "staticBatches": 18,
+          "stagePaths": 3,
+          "stages": [
+            {
+              "name": "证据",
+              "state": "current"
+            },
+            {
+              "name": "偏见",
+              "state": "pending"
+            },
+            {
+              "name": "自主",
+              "state": "pending"
+            }
+          ],
+          "collisionObjects": 0,
+          "exit": "closed-rear-boundary",
+          "gateProgress": 0
+        },
+        "protocol": {
+          "fieldCapacity": 8,
+          "eventCapacity": 10,
+          "activeFields": 0,
+          "activeEvents": [],
+          "spawned": 1,
+          "dropped": 0,
+          "seen": 1,
+          "tick": 302,
+          "disposed": false
+        },
+        "elements": {
+          "fieldCapacity": 8,
+          "burstCapacity": 12,
+          "activeFields": 0,
+          "activeBursts": [],
+          "spawned": 0,
+          "dropped": 0,
+          "ignoredExpiry": 0,
+          "seen": 0,
+          "tick": 302,
+          "disposed": false
+        },
+        "move": {
+          "id": null,
+          "phase": "idle",
+          "progress": 0
+        },
+        "effects": [
+          "guard-volume",
+          "contact-guard",
+          "contact-damage"
+        ],
+        "feedback": {
+          "time": 5.033333333333333,
+          "consumedEvents": 6,
+          "missedImpacts": 0,
+          "spawned": 4,
+          "lastKey": "297:4",
+          "lastKind": "damage",
+          "cameraOffset": [
+            -0.018136438056802463,
+            -0.010237097738023115,
+            -0.0008804820833942747
+          ],
+          "poolSize": 12,
+          "active": [
+            {
+              "kind": "guard",
+              "key": "297:3",
+              "age": 0.08333,
+              "position": [
+                0.04770077750845081,
+                1.05,
+                1.7240930667324772
+              ]
+            },
+            {
+              "kind": "damage",
+              "key": "297:4",
+              "age": 0.08333,
+              "position": [
+                0.04770077750845081,
+                1.05,
+                1.7240930667324772
+              ]
+            }
+          ]
+        },
+        "oraclePose": {
+          "phase": "strike",
+          "progress": 0.16666666666666663
+        }
+      },
+      "canvas": {
+        "client": [
+          390,
+          667
+        ],
+        "buffer": [
+          390,
+          667
+        ],
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 667
+        }
+      },
+      "viewport": [
+        390,
+        667
+      ]
+    },
+    {
+      "name": "resized-844",
+      "tick": 302,
+      "hp": 115,
+      "player": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.2567370930656824,
+        "z": 0.5150023185424686
+      },
+      "phase": "strike",
+      "graphics": {
+        "cameraFov": 45,
+        "cameraAspect": 1.7777777777777777,
+        "cameraQuaternion": [
+          -0.11760652364935816,
+          0.15693641182490853,
+          0.018825719362005493,
+          0.9804005612652099
+        ],
+        "cameraLookAt": [
+          0.040771891590834025,
+          1.046928870678593,
+          1.7324364671139179
+        ],
+        "portraitFraming": null,
+        "actorFacing": {
+          "zero": {
+            "visual": 2.97039773691972,
+            "physical": 2.97039773691972
+          },
+          "oracle": {
+            "visual": -0.17119491667007294,
+            "physical": -0.17119491667007294
+          }
+        },
+        "telegraph": {
+          "type": "cone",
+          "key": "2:1"
+        },
+        "cameraPosition": [
+          1.4947185254872066,
+          2.180735509112223,
+          6.157556491214027
+        ],
+        "cameraYaw": 0.32,
+        "cameraPitch": 0.24,
+        "cameraDistance": 4.8,
+        "cameraTarget": [
+          0.04621282300787476,
+          1.05,
+          1.732700611738936
+        ],
+        "cameraSafety": {
+          "mode": "court",
+          "targetZMin": -8.8,
+          "positionClamped": false,
+          "closeFraming": false
+        },
+        "playerMeshWorld": {
+          "x": -0.005815717409724181,
+          "y": 0,
+          "z": 2.0336387966628693
+        },
+        "modelStatus": {
+          "zero": "model",
+          "oracle": "model"
+        },
+        "modelInfo": {
+          "zero": {
+            "clipNames": [
+              "Idle",
+              "Run",
+              "Attack1",
+              "Attack2",
+              "Attack3",
+              "Thrust",
+              "Sweep",
+              "Heavy",
+              "DodgeAttack",
+              "Riposte",
+              "GuardCounter",
+              "SkillFollowup",
+              "Dodge",
+              "Guard",
+              "Parry",
+              "Skill",
+              "Ultimate",
+              "Feint",
+              "Hit",
+              "Victory",
+              "Defeat",
+              "DashAttack",
+              "DodgeCounter",
+              "StaggerPunish",
+              "ChargeHeavy",
+              "GuardMove",
+              "ChargedHeavy",
+              "GuardHeavy",
+              "RecordField",
+              "VeilField",
+              "ProofRewrite",
+              "RevokeVerdict"
+            ],
+            "bones": 18,
+            "skinnedMeshes": 1,
+            "gripCorrectiveVertices": 714,
+            "locomotion": {
+              "active": false,
+              "weight": 0,
+              "speed": 0,
+              "phase": 0,
+              "supportSamples": 0,
+              "maxSupportError": 0,
+              "unreachableSamples": 0,
+              "supportUnreachableSamples": 0,
+              "correctiveSteps": 0
+            },
+            "activeTime": 0.8999999999999999,
+            "activeDuration": 1,
+            "activeState": "guard",
+            "activeClip": "Guard"
+          },
+          "oracle": {
+            "clipNames": [
+              "Idle",
+              "Cast",
+              "Hit",
+              "Exposed",
+              "Slash",
+              "DoubleSlash",
+              "Lunge",
+              "Recover",
+              "Stagger",
+              "Defeat",
+              "AuditCast",
+              "DeleteLine",
+              "SealArchive",
+              "DoubleInquiry"
+            ],
+            "bones": 21,
+            "skinnedMeshes": 1,
+            "gripCorrectiveVertices": 0,
+            "locomotion": {
+              "active": false,
+              "weight": 0,
+              "speed": 0,
+              "phase": 0,
+              "supportSamples": 0,
+              "maxSupportError": 0,
+              "unreachableSamples": 0,
+              "supportUnreachableSamples": 0,
+              "correctiveSteps": 0
+            },
+            "activeTime": 0.9000000000000004,
+            "activeDuration": 1.5,
+            "activeState": "enemy-double-slash",
+            "activeClip": "DoubleSlash"
+          }
+        },
+        "characterMeshes": 4,
+        "cameraType": "PerspectiveCamera",
+        "drawCalls": 116,
+        "triangles": 278090,
+        "geometries": 100,
+        "textures": 26,
+        "shaderPrograms": 26,
+        "celShaded": true,
+        "outcomePresentation": {
+          "phase": "combat",
+          "unlockProgress": 0,
+          "victoryProgress": 0,
+          "paused": false,
+          "clockSource": "presentation-only-real-time",
+          "reduced": false
+        },
+        "modelRecoil": {
+          "zero": -0.06827565334482343,
+          "oracle": 0,
+          "mode": "additive-chest"
+        },
+        "combatVfx": {
+          "historyCapacity": 20,
+          "eventCapacity": 10,
+          "historySamples": 0,
+          "bladeTracked": true,
+          "trailVertices": 0,
+          "projectedEdge": false,
+          "projectedRange": 0,
+          "projectedArc": 0,
+          "activePanels": 0,
+          "activeEvents": 0,
+          "spawned": 0,
+          "dropped": 0,
+          "tick": 302,
+          "disposed": false
+        },
+        "court": {
+          "name": "第零号裁决庭",
+          "terminals": [
+            "证据",
+            "偏见",
+            "自主"
+          ],
+          "memoryWell": "flat-inlay",
+          "surface": "2048px-original-panel-atlas",
+          "archiveShell": "layered-semicircle",
+          "exterior": "open-sky-city-landing",
+          "instancedBoxes": 616,
+          "staticBatches": 18,
+          "stagePaths": 3,
+          "stages": [
+            {
+              "name": "证据",
+              "state": "current"
+            },
+            {
+              "name": "偏见",
+              "state": "pending"
+            },
+            {
+              "name": "自主",
+              "state": "pending"
+            }
+          ],
+          "collisionObjects": 0,
+          "exit": "closed-rear-boundary",
+          "gateProgress": 0
+        },
+        "protocol": {
+          "fieldCapacity": 8,
+          "eventCapacity": 10,
+          "activeFields": 0,
+          "activeEvents": [],
+          "spawned": 1,
+          "dropped": 0,
+          "seen": 1,
+          "tick": 302,
+          "disposed": false
+        },
+        "elements": {
+          "fieldCapacity": 8,
+          "burstCapacity": 12,
+          "activeFields": 0,
+          "activeBursts": [],
+          "spawned": 0,
+          "dropped": 0,
+          "ignoredExpiry": 0,
+          "seen": 0,
+          "tick": 302,
+          "disposed": false
+        },
+        "move": {
+          "id": null,
+          "phase": "idle",
+          "progress": 0
+        },
+        "effects": [
+          "guard-volume",
+          "contact-guard",
+          "contact-damage"
+        ],
+        "feedback": {
+          "time": 5.033333333333333,
+          "consumedEvents": 6,
+          "missedImpacts": 0,
+          "spawned": 4,
+          "lastKey": "297:4",
+          "lastKind": "damage",
+          "cameraOffset": [
+            -0.018136438056802463,
+            -0.010237097738023115,
+            -0.0008804820833942747
+          ],
+          "poolSize": 12,
+          "active": [
+            {
+              "kind": "guard",
+              "key": "297:3",
+              "age": 0.08333,
+              "position": [
+                0.04770077750845081,
+                1.05,
+                1.7240930667324772
+              ]
+            },
+            {
+              "kind": "damage",
+              "key": "297:4",
+              "age": 0.08333,
+              "position": [
+                0.04770077750845081,
+                1.05,
+                1.7240930667324772
+              ]
+            }
+          ]
+        },
+        "oraclePose": {
+          "phase": "strike",
+          "progress": 0.16666666666666663
+        }
+      },
+      "canvas": {
+        "client": [
+          390,
+          844
+        ],
+        "buffer": [
+          1200,
+          675
+        ],
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      },
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "name": "resized-667",
+      "tick": 301,
+      "hp": 115,
+      "player": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.2567370930656824,
+        "z": 0.5150023185424686
+      },
+      "phase": "strike",
+      "graphics": {
+        "cameraFov": 45,
+        "cameraAspect": 1.7777777777777777,
+        "cameraQuaternion": [
+          -0.1176896186471805,
+          0.15713817674106179,
+          0.0188640689329598,
+          0.9803575337480038
+        ],
+        "cameraLookAt": [
+          0.04100679032317576,
+          1.046873836450576,
+          1.730499614322732
+        ],
+        "portraitFraming": null,
+        "actorFacing": {
+          "zero": {
+            "visual": 2.97039773691972,
+            "physical": 2.97039773691972
+          },
+          "oracle": {
+            "visual": -0.17119491667007294,
+            "physical": -0.17119491667007294
+          }
+        },
+        "telegraph": {
+          "type": "cone",
+          "key": "2:1"
+        },
+        "cameraPosition": [
+          1.4955014556824477,
+          2.180552061685499,
+          6.151100212123977
+        ],
+        "cameraYaw": 0.32,
+        "cameraPitch": 0.24,
+        "cameraDistance": 4.8,
+        "cameraTarget": [
+          0.04621285111325971,
+          1.05,
+          1.7327006559329778
+        ],
+        "cameraSafety": {
+          "mode": "court",
+          "targetZMin": -8.8,
+          "positionClamped": false,
+          "closeFraming": false
+        },
+        "playerMeshWorld": {
+          "x": -0.006490767378658524,
+          "y": 0,
+          "z": 2.0375433654447512
+        },
+        "modelStatus": {
+          "zero": "model",
+          "oracle": "model"
+        },
+        "modelInfo": {
+          "zero": {
+            "clipNames": [
+              "Idle",
+              "Run",
+              "Attack1",
+              "Attack2",
+              "Attack3",
+              "Thrust",
+              "Sweep",
+              "Heavy",
+              "DodgeAttack",
+              "Riposte",
+              "GuardCounter",
+              "SkillFollowup",
+              "Dodge",
+              "Guard",
+              "Parry",
+              "Skill",
+              "Ultimate",
+              "Feint",
+              "Hit",
+              "Victory",
+              "Defeat",
+              "DashAttack",
+              "DodgeCounter",
+              "StaggerPunish",
+              "ChargeHeavy",
+              "GuardMove",
+              "ChargedHeavy",
+              "GuardHeavy",
+              "RecordField",
+              "VeilField",
+              "ProofRewrite",
+              "RevokeVerdict"
+            ],
+            "bones": 18,
+            "skinnedMeshes": 1,
+            "gripCorrectiveVertices": 714,
+            "locomotion": {
+              "active": false,
+              "weight": 0,
+              "speed": 0,
+              "phase": 0,
+              "supportSamples": 0,
+              "maxSupportError": 0,
+              "unreachableSamples": 0,
+              "supportUnreachableSamples": 0,
+              "correctiveSteps": 0
+            },
+            "activeTime": 0.016666666666666607,
+            "activeDuration": 1,
+            "activeState": "guard",
+            "activeClip": "Guard"
+          },
+          "oracle": {
+            "clipNames": [
+              "Idle",
+              "Cast",
+              "Hit",
+              "Exposed",
+              "Slash",
+              "DoubleSlash",
+              "Lunge",
+              "Recover",
+              "Stagger",
+              "Defeat",
+              "AuditCast",
+              "DeleteLine",
+              "SealArchive",
+              "DoubleInquiry"
+            ],
+            "bones": 21,
+            "skinnedMeshes": 1,
+            "gripCorrectiveVertices": 0,
+            "locomotion": {
+              "active": false,
+              "weight": 0,
+              "speed": 0,
+              "phase": 0,
+              "supportSamples": 0,
+              "maxSupportError": 0,
+              "unreachableSamples": 0,
+              "supportUnreachableSamples": 0,
+              "correctiveSteps": 0
+            },
+            "activeTime": 0.9000000000000004,
+            "activeDuration": 1.5,
+            "activeState": "enemy-double-slash",
+            "activeClip": "DoubleSlash"
+          }
+        },
+        "characterMeshes": 4,
+        "cameraType": "PerspectiveCamera",
+        "drawCalls": 116,
+        "triangles": 278090,
+        "geometries": 100,
+        "textures": 26,
+        "shaderPrograms": 26,
+        "celShaded": true,
+        "outcomePresentation": {
+          "phase": "combat",
+          "unlockProgress": 0,
+          "victoryProgress": 0,
+          "paused": false,
+          "clockSource": "presentation-only-real-time",
+          "reduced": false
+        },
+        "modelRecoil": {
+          "zero": -0.076200639107084,
+          "oracle": 0,
+          "mode": "additive-chest"
+        },
+        "combatVfx": {
+          "historyCapacity": 20,
+          "eventCapacity": 10,
+          "historySamples": 0,
+          "bladeTracked": true,
+          "trailVertices": 0,
+          "projectedEdge": false,
+          "projectedRange": 0,
+          "projectedArc": 0,
+          "activePanels": 0,
+          "activeEvents": 0,
+          "spawned": 0,
+          "dropped": 0,
+          "tick": 301,
+          "disposed": false
+        },
+        "court": {
+          "name": "第零号裁决庭",
+          "terminals": [
+            "证据",
+            "偏见",
+            "自主"
+          ],
+          "memoryWell": "flat-inlay",
+          "surface": "2048px-original-panel-atlas",
+          "archiveShell": "layered-semicircle",
+          "exterior": "open-sky-city-landing",
+          "instancedBoxes": 616,
+          "staticBatches": 18,
+          "stagePaths": 3,
+          "stages": [
+            {
+              "name": "证据",
+              "state": "current"
+            },
+            {
+              "name": "偏见",
+              "state": "pending"
+            },
+            {
+              "name": "自主",
+              "state": "pending"
+            }
+          ],
+          "collisionObjects": 0,
+          "exit": "closed-rear-boundary",
+          "gateProgress": 0
+        },
+        "protocol": {
+          "fieldCapacity": 8,
+          "eventCapacity": 10,
+          "activeFields": 0,
+          "activeEvents": [],
+          "spawned": 1,
+          "dropped": 0,
+          "seen": 1,
+          "tick": 301,
+          "disposed": false
+        },
+        "elements": {
+          "fieldCapacity": 8,
+          "burstCapacity": 12,
+          "activeFields": 0,
+          "activeBursts": [],
+          "spawned": 0,
+          "dropped": 0,
+          "ignoredExpiry": 0,
+          "seen": 0,
+          "tick": 301,
+          "disposed": false
+        },
+        "move": {
+          "id": null,
+          "phase": "idle",
+          "progress": 0
+        },
+        "effects": [
+          "guard-volume",
+          "contact-guard",
+          "contact-damage"
+        ],
+        "feedback": {
+          "time": 5.016666666666667,
+          "consumedEvents": 6,
+          "missedImpacts": 0,
+          "spawned": 4,
+          "lastKey": "297:4",
+          "lastKind": "damage",
+          "cameraOffset": [
+            -0.017353535966946512,
+            -0.010420545164746843,
+            -0.007336805367485694
+          ],
+          "poolSize": 12,
+          "active": [
+            {
+              "kind": "guard",
+              "key": "297:3",
+              "age": 0.06667,
+              "position": [
+                0.04770077750845081,
+                1.05,
+                1.7240930667324772
+              ]
+            },
+            {
+              "kind": "damage",
+              "key": "297:4",
+              "age": 0.06667,
+              "position": [
+                0.04770077750845081,
+                1.05,
+                1.7240930667324772
+              ]
+            }
+          ]
+        },
+        "oraclePose": {
+          "phase": "strike",
+          "progress": 0.10344827586206895
+        }
+      },
+      "canvas": {
+        "client": [
+          390,
+          667
+        ],
+        "buffer": [
+          1200,
+          675
+        ],
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 667
+        }
+      },
+      "viewport": [
+        390,
+        667
+      ]
+    }
+  ],
+  "errors": [],
+  "boundary": "Normal-clock fresh start and actual G at native guard contact; emulated viewport resize, not physical phone."
+}

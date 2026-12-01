@@ -1,0 +1,490 @@
+{
+  "candidate": "alpha10",
+  "scope": "Independent real mouse/keyboard, continuous clock, no fixtures/manual/game state writes. Portrait desktop emulation, not phone hardware.",
+  "cases": [
+    {
+      "width": 390,
+      "height": 844,
+      "long": {
+        "viewport": [
+          390,
+          844
+        ],
+        "tick": 34,
+        "kind": "reject",
+        "text": "没有反证凭证：先录下习惯，再在冻结预测后改变行动，让整套反制落空。",
+        "hidden": false,
+        "rect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 46.78125,
+          "top": 200,
+          "right": 250,
+          "bottom": 246.78125,
+          "left": 10
+        },
+        "scrollHeight": 45,
+        "clientHeight": 45,
+        "objectiveVisibility": "hidden",
+        "objectiveRect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 73.5,
+          "top": 200,
+          "right": 250,
+          "bottom": 273.5,
+          "left": 10
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "restoredSeen": true,
+      "restored": {
+        "viewport": [
+          390,
+          844
+        ],
+        "tick": 294,
+        "kind": "reject",
+        "text": "反证暂未成立：预测不足：U场内同类行动至少3次、占比60%，等锁定再变招。",
+        "hidden": true,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "scrollHeight": 0,
+        "clientHeight": 0,
+        "objectiveVisibility": "visible",
+        "objectiveRect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 73.5,
+          "top": 200,
+          "right": 250,
+          "bottom": 273.5,
+          "left": 10
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "j": {
+        "viewport": [
+          390,
+          844
+        ],
+        "tick": 26,
+        "kind": "attack",
+        "text": "J连段第1击 · 4",
+        "hidden": false,
+        "rect": {
+          "x": 108,
+          "y": 681.703125,
+          "width": 218,
+          "height": 28.296875,
+          "top": 681.703125,
+          "right": 326,
+          "bottom": 710,
+          "left": 108
+        },
+        "scrollHeight": 26,
+        "clientHeight": 26,
+        "objectiveVisibility": "visible",
+        "objectiveRect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 73.5,
+          "top": 200,
+          "right": 250,
+          "bottom": 273.5,
+          "left": 10
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "jImpact": {
+        "tick": 25,
+        "kind": "impact",
+        "moveId": "light1",
+        "hit": true,
+        "damage": 4
+      },
+      "g": {
+        "viewport": [
+          390,
+          844
+        ],
+        "tick": 154,
+        "kind": "reject",
+        "text": "反证暂未成立：预测不足：U场内同类行动至少3次、占比60%，等锁定再变招。",
+        "hidden": false,
+        "rect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 46.78125,
+          "top": 200,
+          "right": 250,
+          "bottom": 246.78125,
+          "left": 10
+        },
+        "scrollHeight": 45,
+        "clientHeight": 45,
+        "objectiveVisibility": "hidden",
+        "objectiveRect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 73.5,
+          "top": 200,
+          "right": 250,
+          "bottom": 273.5,
+          "left": 10
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "guard": [
+        {
+          "tick": 147,
+          "kind": "guard",
+          "enemyHitId": "1:0",
+          "damage": 3,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 667,
+      "long": {
+        "viewport": [
+          390,
+          667
+        ],
+        "tick": 15,
+        "kind": "reject",
+        "text": "没有反证凭证：先录下习惯，再在冻结预测后改变行动，让整套反制落空。",
+        "hidden": false,
+        "rect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 46.78125,
+          "top": 200,
+          "right": 250,
+          "bottom": 246.78125,
+          "left": 10
+        },
+        "scrollHeight": 45,
+        "clientHeight": 45,
+        "objectiveVisibility": "hidden",
+        "objectiveRect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 73.5,
+          "top": 200,
+          "right": 250,
+          "bottom": 273.5,
+          "left": 10
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "restoredSeen": true,
+      "restored": {
+        "viewport": [
+          390,
+          667
+        ],
+        "tick": 292,
+        "kind": "reject",
+        "text": "反证暂未成立：预测不足：U场内同类行动至少3次、占比60%，等锁定再变招。",
+        "hidden": true,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "scrollHeight": 0,
+        "clientHeight": 0,
+        "objectiveVisibility": "visible",
+        "objectiveRect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 73.5,
+          "top": 200,
+          "right": 250,
+          "bottom": 273.5,
+          "left": 10
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "j": {
+        "viewport": [
+          390,
+          667
+        ],
+        "tick": 15,
+        "kind": "attack",
+        "text": "J连段第1击 · 4",
+        "hidden": false,
+        "rect": {
+          "x": 105,
+          "y": 515.703125,
+          "width": 120,
+          "height": 28.296875,
+          "top": 515.703125,
+          "right": 225,
+          "bottom": 544,
+          "left": 105
+        },
+        "scrollHeight": 26,
+        "clientHeight": 26,
+        "objectiveVisibility": "visible",
+        "objectiveRect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 73.5,
+          "top": 200,
+          "right": 250,
+          "bottom": 273.5,
+          "left": 10
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "jImpact": {
+        "tick": 15,
+        "kind": "impact",
+        "moveId": "light1",
+        "hit": true,
+        "damage": 4
+      },
+      "g": {
+        "viewport": [
+          390,
+          667
+        ],
+        "tick": 154,
+        "kind": "reject",
+        "text": "反证暂未成立：预测不足：U场内同类行动至少3次、占比60%，等锁定再变招。",
+        "hidden": false,
+        "rect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 46.78125,
+          "top": 200,
+          "right": 250,
+          "bottom": 246.78125,
+          "left": 10
+        },
+        "scrollHeight": 45,
+        "clientHeight": 45,
+        "objectiveVisibility": "hidden",
+        "objectiveRect": {
+          "x": 10,
+          "y": 200,
+          "width": 240,
+          "height": 73.5,
+          "top": 200,
+          "right": 250,
+          "bottom": 273.5,
+          "left": 10
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "guard": [
+        {
+          "tick": 147,
+          "kind": "guard",
+          "enemyHitId": "1:0",
+          "damage": 3,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "long": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "tick": 16,
+        "kind": "reject",
+        "text": "没有反证凭证：先录下习惯，再在冻结预测后改变行动，让整套反制落空。",
+        "hidden": false,
+        "rect": {
+          "x": 343,
+          "y": 647.40625,
+          "width": 680,
+          "height": 35.59375,
+          "top": 647.40625,
+          "right": 1023,
+          "bottom": 683,
+          "left": 343
+        },
+        "scrollHeight": 34,
+        "clientHeight": 34,
+        "objectiveVisibility": "visible",
+        "objectiveRect": {
+          "x": 16,
+          "y": 184,
+          "width": 430,
+          "height": 56.75,
+          "top": 184,
+          "right": 446,
+          "bottom": 240.75,
+          "left": 16
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "restoredSeen": true,
+      "restored": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "tick": 298,
+        "kind": "hurt",
+        "text": "护盾 −8",
+        "hidden": true,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "scrollHeight": 0,
+        "clientHeight": 0,
+        "objectiveVisibility": "visible",
+        "objectiveRect": {
+          "x": 16,
+          "y": 184,
+          "width": 430,
+          "height": 56.75,
+          "top": 184,
+          "right": 446,
+          "bottom": 240.75,
+          "left": 16
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "j": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "tick": 15,
+        "kind": "attack",
+        "text": "J连段第1击 · 4",
+        "hidden": true,
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "scrollHeight": 0,
+        "clientHeight": 0,
+        "objectiveVisibility": "visible",
+        "objectiveRect": {
+          "x": 16,
+          "y": 184,
+          "width": 430,
+          "height": 56.75,
+          "top": 184,
+          "right": 446,
+          "bottom": 240.75,
+          "left": 16
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "jImpact": {
+        "tick": 15,
+        "kind": "impact",
+        "moveId": "light1",
+        "hit": true,
+        "damage": 4
+      },
+      "g": {
+        "viewport": [
+          1366,
+          768
+        ],
+        "tick": 154,
+        "kind": "reject",
+        "text": "反证暂未成立：预测不足：U场内同类行动至少3次、占比60%，等锁定再变招。",
+        "hidden": false,
+        "rect": {
+          "x": 343,
+          "y": 647.40625,
+          "width": 680,
+          "height": 35.59375,
+          "top": 647.40625,
+          "right": 1023,
+          "bottom": 683,
+          "left": 343
+        },
+        "scrollHeight": 34,
+        "clientHeight": 34,
+        "objectiveVisibility": "visible",
+        "objectiveRect": {
+          "x": 16,
+          "y": 184,
+          "width": 430,
+          "height": 56.75,
+          "top": 184,
+          "right": 446,
+          "bottom": 240.75,
+          "left": 16
+        },
+        "overlaps": [],
+        "unhittable": []
+      },
+      "guard": [
+        {
+          "tick": 147,
+          "kind": "guard",
+          "enemyHitId": "1:0",
+          "damage": 3,
+          "hit": true
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

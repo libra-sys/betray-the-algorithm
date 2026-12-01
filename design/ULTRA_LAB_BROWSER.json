@@ -1,0 +1,133 @@
+{
+  "state": {
+    "ready": true,
+    "loading": "",
+    "spells": 29
+  },
+  "details": {
+    "spells": [
+      {
+        "id": "lightning",
+        "name": "Lightning"
+      },
+      {
+        "id": "ball-lightning",
+        "name": "Ball Lightning"
+      },
+      {
+        "id": "thunderstorm",
+        "name": "Thunderstorm"
+      },
+      {
+        "id": "fire",
+        "name": "Fire"
+      },
+      {
+        "id": "phoenix",
+        "name": "Phoenix"
+      },
+      {
+        "id": "ember-swarm",
+        "name": "Ember Swarm"
+      },
+      {
+        "id": "water",
+        "name": "Water"
+      },
+      {
+        "id": "tsunami",
+        "name": "Tsunami"
+      },
+      {
+        "id": "ice",
+        "name": "Ice"
+      },
+      {
+        "id": "absolute-zero",
+        "name": "Absolute Zero"
+      },
+      {
+        "id": "blizzard",
+        "name": "Blizzard"
+      },
+      {
+        "id": "earth",
+        "name": "Earth"
+      },
+      {
+        "id": "fissure",
+        "name": "Fissure"
+      },
+      {
+        "id": "lava-geyser",
+        "name": "Lava Geyser"
+      },
+      {
+        "id": "wind",
+        "name": "Wind"
+      },
+      {
+        "id": "dust-devils",
+        "name": "Dust Devils"
+      },
+      {
+        "id": "void",
+        "name": "Void"
+      },
+      {
+        "id": "portal",
+        "name": "Portal"
+      },
+      {
+        "id": "light",
+        "name": "Light"
+      },
+      {
+        "id": "solar-flare",
+        "name": "Solar Flare"
+      },
+      {
+        "id": "aurora-veil",
+        "name": "Aurora Veil"
+      },
+      {
+        "id": "supernova",
+        "name": "Supernova"
+      },
+      {
+        "id": "acid",
+        "name": "Acid"
+      },
+      {
+        "id": "plague-swarm",
+        "name": "Plague Swarm"
+      },
+      {
+        "id": "arcane",
+        "name": "Arcane"
+      },
+      {
+        "id": "starfall",
+        "name": "Starfall"
+      },
+      {
+        "id": "frozen-lightning",
+        "name": "Frozen Lightning"
+      },
+      {
+        "id": "fire-tornado",
+        "name": "Fire Tornado"
+      },
+      {
+        "id": "black-flame",
+        "name": "Black Flame"
+      }
+    ],
+    "entries": 39,
+    "gpu": "Intel(R) Iris(R) Xe Graphics",
+    "fps": "0",
+    "draws": 38
+  },
+  "errors": [],
+  "passed": true
+}

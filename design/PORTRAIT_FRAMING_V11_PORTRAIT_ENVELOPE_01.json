@@ -1,0 +1,52 @@
+{
+  "label": "portrait-envelope-01",
+  "url": "http://127.0.0.1:8883/",
+  "viewport": [
+    390,
+    844
+  ],
+  "frames": [
+    {
+      "name": "default",
+      "tick": 21,
+      "hp": 120,
+      "player": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.24443087678106726,
+        "z": 0.014272959390094814
+      },
+      "yaw": 0.32,
+      "camera": [
+        2.738977213407997,
+        3.1037506923304425,
+        8.985576845313695
+      ],
+      "paused": false
+    },
+    {
+      "name": "guard-forward",
+      "tick": 55,
+      "hp": 120,
+      "player": {
+        "x": -0.21705092682512125,
+        "z": 1.3450275615231144
+      },
+      "boss": {
+        "x": 0.6392519129298637,
+        "z": 0.10082642810629278
+      },
+      "yaw": 0.32,
+      "camera": [
+        2.8422509891556627,
+        3.1037506923304425,
+        8.749000304981099
+      ],
+      "paused": false
+    }
+  ],
+  "errors": [],
+  "boundary": "Actual normal-clock W+G at default yaw, desktop portrait viewport, not a physical phone."
+}

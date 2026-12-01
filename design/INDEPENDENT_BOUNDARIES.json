@@ -1,0 +1,717 @@
+{
+  "mobile": {
+    "protocol": "none",
+    "movement": {
+      "x": 13,
+      "y": 920.703125,
+      "width": 349,
+      "height": 72,
+      "top": 920.703125,
+      "right": 362,
+      "bottom": 992.703125,
+      "left": 13
+    }
+  },
+  "throttled": {
+    "mean": 21.30666666676601,
+    "max": 83.40000000000009,
+    "snapshot": {
+      "screen": "play",
+      "paused": false,
+      "renderer": "three-3d",
+      "graphics": {
+        "telegraph": {
+          "type": "lane",
+          "key": "1:0"
+        },
+        "cameraPosition": [
+          1.6451483958024602,
+          2.190972606850246,
+          6.112492637164025
+        ],
+        "cameraYaw": 0.32,
+        "cameraPitch": 0.24,
+        "cameraDistance": 4.8,
+        "playerMeshWorld": {
+          "x": 0,
+          "y": 0,
+          "z": 2
+        },
+        "modelStatus": {
+          "zero": "model",
+          "oracle": "model"
+        },
+        "modelInfo": {
+          "zero": {
+            "clipNames": [
+              "Idle",
+              "Run",
+              "Attack1",
+              "Attack2",
+              "Attack3",
+              "Thrust",
+              "Sweep",
+              "Heavy",
+              "DodgeAttack",
+              "Riposte",
+              "GuardCounter",
+              "SkillFollowup",
+              "Dodge",
+              "Guard",
+              "Parry",
+              "Skill",
+              "Ultimate",
+              "Feint",
+              "Hit",
+              "Victory",
+              "Defeat",
+              "DashAttack",
+              "DodgeCounter",
+              "StaggerPunish"
+            ],
+            "bones": 18,
+            "skinnedMeshes": 1,
+            "activeState": "idle",
+            "activeClip": "Idle"
+          },
+          "oracle": {
+            "clipNames": [
+              "Idle",
+              "Cast",
+              "Hit",
+              "Exposed",
+              "Slash",
+              "DoubleSlash",
+              "Lunge",
+              "Recover",
+              "Stagger",
+              "Defeat"
+            ],
+            "bones": 21,
+            "skinnedMeshes": 1,
+            "activeState": "enemy-lunge",
+            "activeClip": "Lunge"
+          }
+        },
+        "characterMeshes": 4,
+        "cameraType": "PerspectiveCamera",
+        "drawCalls": 218,
+        "triangles": 252508,
+        "geometries": 69,
+        "celShaded": true,
+        "combatVfx": {
+          "historyCapacity": 20,
+          "eventCapacity": 10,
+          "historySamples": 0,
+          "bladeTracked": true,
+          "trailVertices": 0,
+          "activePanels": 0,
+          "activeEvents": 0,
+          "spawned": 0,
+          "dropped": 0,
+          "tick": 106,
+          "disposed": false
+        },
+        "court": {
+          "name": "第零号裁决庭",
+          "terminals": [
+            "证据",
+            "偏见",
+            "自主"
+          ],
+          "memoryWell": "flat-inlay",
+          "stagePaths": 3,
+          "stages": [
+            {
+              "name": "证据",
+              "state": "current"
+            },
+            {
+              "name": "偏见",
+              "state": "pending"
+            },
+            {
+              "name": "自主",
+              "state": "pending"
+            }
+          ],
+          "collisionObjects": 0,
+          "exit": "closed-rear-boundary"
+        },
+        "protocol": {
+          "fieldCapacity": 8,
+          "eventCapacity": 10,
+          "activeFields": 0,
+          "activeEvents": [],
+          "spawned": 0,
+          "dropped": 0,
+          "seen": 0,
+          "tick": 106,
+          "disposed": false
+        },
+        "elements": {
+          "fieldCapacity": 8,
+          "burstCapacity": 12,
+          "activeFields": 0,
+          "activeBursts": [],
+          "spawned": 0,
+          "dropped": 0,
+          "ignoredExpiry": 0,
+          "seen": 0,
+          "tick": 106,
+          "disposed": false
+        },
+        "move": {
+          "id": null,
+          "phase": "idle",
+          "progress": 0
+        },
+        "effects": [],
+        "feedback": {
+          "time": 1.7666666666666666,
+          "consumedEvents": 0,
+          "missedImpacts": 0,
+          "spawned": 0,
+          "lastKey": "",
+          "lastKind": null,
+          "cameraOffset": [
+            0,
+            0,
+            0
+          ],
+          "poolSize": 12,
+          "active": []
+        },
+        "oraclePose": {
+          "phase": "warning",
+          "progress": 0.2807017543859649
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 13,
+        "musicVoices": 13,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "game": {
+        "campaign": true,
+        "protocol": {
+          "fields": [],
+          "truth": [],
+          "evidence": [],
+          "proofs": [],
+          "authorizations": 0,
+          "sequence": 0,
+          "factSequence": 0,
+          "proofSequence": 0,
+          "predictions": {},
+          "resolved": {}
+        },
+        "protocolEvents": [],
+        "campaignPrediction": null,
+        "actualAction": "attack",
+        "protocolSequence": 0,
+        "campaignPlan": {
+          "id": 1,
+          "threatened": true,
+          "executed": 0,
+          "damage": 0
+        },
+        "lastCampaignPlanId": 1,
+        "imprintAchieved": false,
+        "learner": {
+          "seed": 20261130,
+          "alpha": 0.35,
+          "gamma": 0.8,
+          "epsilon": 0.3,
+          "table": {},
+          "counts": {},
+          "random": {
+            "value": 1851826943
+          },
+          "updates": 0,
+          "frozen": false,
+          "lastUpdate": null
+        },
+        "mode": "standard",
+        "playMode": "duel",
+        "testSeed": 6120707,
+        "scenarios": [
+          {
+            "cue": "attack",
+            "distance": "near",
+            "bossPosition": {
+              "x": -2,
+              "z": 1
+            },
+            "outward": {
+              "x": 0.34289780745545134,
+              "z": 0.9393727128473789
+            },
+            "playerPosition": {
+              "x": -1.3142043850890972,
+              "z": 2.878745425694758
+            },
+            "delay": 0.18267703494057058,
+            "id": 0
+          },
+          {
+            "cue": "dodge",
+            "distance": "far",
+            "bossPosition": {
+              "x": -2,
+              "z": 1
+            },
+            "outward": {
+              "x": -0.9067021802217337,
+              "z": -0.42177145041023684
+            },
+            "playerPosition": {
+              "x": -5.445468284842588,
+              "z": -0.6027315115588998
+            },
+            "delay": 0.0906113086733967,
+            "id": 1
+          },
+          {
+            "cue": "attack",
+            "distance": "far",
+            "bossPosition": {
+              "x": -2,
+              "z": 1
+            },
+            "outward": {
+              "x": -0.34289780745545134,
+              "z": -0.9393727128473789
+            },
+            "playerPosition": {
+              "x": -3.303011668330715,
+              "z": -2.5696163088200397
+            },
+            "delay": 0.1609172709286213,
+            "id": 2
+          },
+          {
+            "cue": "advance",
+            "distance": "near",
+            "bossPosition": {
+              "x": -2,
+              "z": 1
+            },
+            "outward": {
+              "x": 0.9393727128473789,
+              "z": -0.3428978074554514
+            },
+            "playerPosition": {
+              "x": -0.12125457430524222,
+              "z": 0.3142043850890972
+            },
+            "delay": 0.09649941988289357,
+            "id": 3
+          },
+          {
+            "cue": "retreat",
+            "distance": "near",
+            "bossPosition": {
+              "x": -2,
+              "z": 1
+            },
+            "outward": {
+              "x": 0.4217714504102364,
+              "z": -0.9067021802217339
+            },
+            "playerPosition": {
+              "x": -1.1564570991795273,
+              "z": -0.8134043604434678
+            },
+            "delay": 0.178069808203727,
+            "id": 4
+          },
+          {
+            "cue": "dodge",
+            "distance": "near",
+            "bossPosition": {
+              "x": -2,
+              "z": 1
+            },
+            "outward": {
+              "x": 0.9067021802217339,
+              "z": 0.42177145041023634
+            },
+            "playerPosition": {
+              "x": -0.18659563955653224,
+              "z": 1.8435429008204727
+            },
+            "delay": 0.1792923195939511,
+            "id": 5
+          },
+          {
+            "cue": "advance",
+            "distance": "far",
+            "bossPosition": {
+              "x": -2,
+              "z": 1
+            },
+            "outward": {
+              "x": -0.9393727128473791,
+              "z": 0.34289780745545084
+            },
+            "playerPosition": {
+              "x": -5.5696163088200406,
+              "z": 2.303011668330713
+            },
+            "delay": 0.15573342675343155,
+            "id": 6
+          },
+          {
+            "cue": "retreat",
+            "distance": "far",
+            "bossPosition": {
+              "x": -2,
+              "z": 1
+            },
+            "outward": {
+              "x": -0.4217714504102369,
+              "z": 0.9067021802217337
+            },
+            "playerPosition": {
+              "x": -3.6027315115589,
+              "z": 4.445468284842588
+            },
+            "delay": 0.12061026540584863,
+            "id": 7
+          }
+        ],
+        "playerPosition": {
+          "x": 0,
+          "z": 2
+        },
+        "bossPosition": {
+          "x": 0.9931298420259104,
+          "z": 0.2605153045322649
+        },
+        "playerFacing": {
+          "x": 0,
+          "z": -1
+        },
+        "lastMoveDirection": {
+          "x": 0,
+          "z": -1
+        },
+        "lockedPosition": {
+          "x": 0.9931298420259104,
+          "z": 0.2605153045322649
+        },
+        "playerRadius": 0.3,
+        "dangerRadius": 0.45,
+        "hp": 120,
+        "bossHp": 4200,
+        "stamina": 100,
+        "tick": 106,
+        "elapsed": 1.7666666666666666,
+        "phase": "warning",
+        "phaseTime": 0.6833333333333333,
+        "attackCd": 0,
+        "dodgeCd": 0,
+        "dodgeTime": 0,
+        "feintCd": 0,
+        "attackFlash": 0,
+        "feintFlash": 0,
+        "moveId": null,
+        "movePhase": "idle",
+        "moveElapsed": 0,
+        "moveFacing": {
+          "x": 0,
+          "z": -1
+        },
+        "comboStep": 0,
+        "branchWindow": 0,
+        "energy": 30,
+        "skillCd": 0,
+        "parryCd": 0,
+        "parryWindow": 0,
+        "counterWindow": 0,
+        "guardCounterWindow": 0,
+        "dodgeFollowWindow": 0,
+        "skillFollowWindow": 0,
+        "guarding": false,
+        "lastDefense": "none",
+        "dodgeCounterWindow": 0,
+        "counterProtection": 0,
+        "perfectDodgeFlash": 0,
+        "perfectDodges": 0,
+        "dodgeCharges": 2,
+        "dodgeRecharge": 0,
+        "bossDaze": 0,
+        "bossStaggerTime": 0,
+        "hurtStun": 0,
+        "enemy": {
+          "position": {
+            "x": 0.9931298420259104,
+            "z": 0.2605153045322649
+          },
+          "random": {
+            "value": 1851826943
+          },
+          "plan": {
+            "id": 1,
+            "kind": "lane-dash",
+            "label": "锁向裁断·直线执行",
+            "policyAction": "attack",
+            "startedAt": 90,
+            "firstTime": 147,
+            "hits": [
+              {
+                "id": "1:0",
+                "index": 0,
+                "time": 147,
+                "area": {
+                  "type": "lane",
+                  "x": 0.9931298420259104,
+                  "z": 0.2605153045322649,
+                  "direction": {
+                    "x": -0.49581470804799727,
+                    "z": 0.8684283362968295
+                  },
+                  "length": 10,
+                  "width": 1.4
+                },
+                "parryable": true,
+                "damage": 12,
+                "element": "shock"
+              }
+            ],
+            "recoverUntil": 213
+          },
+          "emitted": 0,
+          "sequence": 1,
+          "observeUntil": 90,
+          "recoveryUntil": 0,
+          "recentAction": "attack",
+          "ready": {},
+          "lastTick": 106,
+          "dashDistance": 1.1030261827766727
+        },
+        "elements": {
+          "fields": [],
+          "statuses": {},
+          "cooldown": {},
+          "sequence": 0,
+          "lastStep": -1
+        },
+        "elementEvents": [],
+        "elementalDamageDealt": 0,
+        "elementalDamageTaken": 0,
+        "reactions": 0,
+        "frostCd": 0,
+        "thermalCd": 0,
+        "enemyFrame": {
+          "phase": "windup",
+          "phaseTime": 0.26666666666666666,
+          "position": {
+            "x": 0.9931298420259104,
+            "z": 0.2605153045322649
+          },
+          "plan": {
+            "id": 1,
+            "kind": "lane-dash",
+            "label": "锁向裁断·直线执行",
+            "policyAction": "attack",
+            "startedAt": 90,
+            "firstTime": 147,
+            "hits": [
+              {
+                "id": "1:0",
+                "index": 0,
+                "time": 147,
+                "area": {
+                  "type": "lane",
+                  "x": 0.9931298420259104,
+                  "z": 0.2605153045322649,
+                  "direction": {
+                    "x": -0.49581470804799727,
+                    "z": 0.8684283362968295
+                  },
+                  "length": 10,
+                  "width": 1.4
+                },
+                "parryable": true,
+                "damage": 12,
+                "element": "shock"
+              }
+            ],
+            "recoverUntil": 213
+          },
+          "nextHit": {
+            "id": "1:0",
+            "index": 0,
+            "time": 147,
+            "area": {
+              "type": "lane",
+              "x": 0.9931298420259104,
+              "z": 0.2605153045322649,
+              "direction": {
+                "x": -0.49581470804799727,
+                "z": 0.8684283362968295
+              },
+              "length": 10,
+              "width": 1.4
+            },
+            "parryable": true,
+            "damage": 12,
+            "element": "shock"
+          },
+          "events": []
+        },
+        "lastEnemyHit": null,
+        "combatLog": [],
+        "combatActionCounts": {
+          "attack": 0,
+          "dodge": 0,
+          "feint": 0,
+          "heavy": 0,
+          "skill": 0,
+          "frost": 0,
+          "thermal": 0,
+          "ultimate": 0,
+          "parry": 0,
+          "guard": 0
+        },
+        "hurtFlash": 0,
+        "bossFlash": 0,
+        "playerMoving": false,
+        "exposed": false,
+        "changed": false,
+        "bonusSpent": false,
+        "lastDamage": 0,
+        "hits": 0,
+        "damageDealt": 0,
+        "damageTaken": 0,
+        "betrayals": 0,
+        "round": 1,
+        "history": [],
+        "lastWarningAction": null,
+        "lockedHistoryCount": 0,
+        "prediction": {
+          "action": "attack",
+          "confidence": 0.25,
+          "probabilities": {
+            "attack": 0.25,
+            "dodge": 0.25,
+            "advance": 0.25,
+            "retreat": 0.25
+          }
+        },
+        "lockedSource": "local",
+        "result": null,
+        "stage": "single-train",
+        "stageTicks": 106,
+        "demoTraining": false,
+        "lastDecision": {
+          "state": "near|attack",
+          "action": "attack",
+          "exploring": false,
+          "reason": "该共享情境尚未训练：Q 全为 0，按固定次序选择；没有偷看回放答案。",
+          "epsilon": 0.3,
+          "values": {
+            "attack": 0,
+            "dodge": 0,
+            "advance": 0,
+            "retreat": 0
+          }
+        },
+        "lastUpdate": null,
+        "trainingCounts": {
+          "attack": 0,
+          "dodge": 0,
+          "advance": 0,
+          "retreat": 0
+        },
+        "stageTrainingCounts": {
+          "attack": 0,
+          "dodge": 0,
+          "advance": 0,
+          "retreat": 0
+        },
+        "stateCounts": {
+          "near|attack": 1
+        },
+        "report": {
+          "before": null,
+          "after": null
+        },
+        "summary": "先取证，再推翻预测；收回三份权限，击破裁决核心，走向后方出口。",
+        "message": "第零号裁决庭：U展开录痕区，在区内重复L佯攻或J攻击三次，等先知承诺预测后再改变行动。",
+        "events": [],
+        "testLog": [],
+        "recentSignal": "attack",
+        "dodgeDirection": {
+          "x": 0,
+          "z": -1
+        },
+        "lastObserved": -48,
+        "stageRound": 0,
+        "scenario": null,
+        "responseStarted": false,
+        "updatesAtTestStart": 0,
+        "testAttempts": 0,
+        "testHits": 0,
+        "testUnseen": 0,
+        "trainingPositions": [],
+        "timeLimit": 180,
+        "impactResolved": false,
+        "lastLightStep": 0,
+        "pendingCommand": null,
+        "pendingPerfect": null,
+        "previousAttack": false,
+        "currentAttackPressed": false,
+        "duelPolicy": {
+          "id": 1,
+          "state": "near|attack",
+          "action": "attack",
+          "reward": 0,
+          "resolved": 0
+        },
+        "staggerPunishUsed": false,
+        "elementSequence": 0
+      },
+      "rows": [],
+      "heldKeys": [],
+      "touches": 0
+    }
+  },
+  "before": 108,
+  "stall": {
+    "paused": true,
+    "tick": 111,
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 26,
+      "musicVoices": 26,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "overlay": "页面刚才停顿较久，实验已暂停。准备好了就继续。"
+  }
+}

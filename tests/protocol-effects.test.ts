@@ -1,0 +1,12 @@
+import test from 'node:test';import assert from 'node:assert/strict';import * as THREE from 'three';import{createProtocolEffects,type ProtocolEventVisual}from'../src/protocol-effects.ts';
+test('protocol inscriptions retain bounded geometry, freeze at a fixed tick and clear when time restarts',()=>{const scene=new THREE.Scene(),fx=createProtocolEffects(scene);let baseline=0;scene.traverse(()=>baseline++);const fields=[{id:'r',owner:'player' as const,kind:'record' as const,x:0,z:0,radius:2,createdAt:0,expiresAt:90}];const events:ProtocolEventVisual[]=Array.from({length:24},(_,id)=>({id,tick:8,kind:'verdict',x:0,z:0,damage:25}));fx.render({tick:10,fields,events,reduced:false});assert.equal(fx.diagnostics().activeEvents.length,10);assert.equal(fx.diagnostics().dropped,14);const before=scene.toJSON().object;fx.render({tick:10,fields,events,reduced:false});assert.deepEqual(scene.toJSON().object,before);fx.render({tick:50,fields,events:[],reduced:true});assert.equal(fx.diagnostics().activeEvents.length,0);let count=0;scene.traverse(()=>count++);assert.equal(count,baseline);fx.render({tick:0,fields:[],events:[],reduced:false});assert.equal(fx.diagnostics().activeFields,0);assert.equal(fx.diagnostics().spawned,0);fx.dispose();fx.dispose();assert.equal(scene.children.length,0);});
+
+test('field range uses a radius-exact boundary and every scan/grid/angle stays inside logical circle',()=>{
+ const scene=new THREE.Scene(),fx=createProtocolEffects(scene),point=new THREE.Vector3();const radius=2.4,x=3,z=-2;
+ for(const kind of ['record','veil','audit'] as const)for(const tick of [0,20,60,110]){
+  fx.render({tick,fields:[{id:'circle',owner:'player',kind,x,z,radius,createdAt:0,expiresAt:200}],events:[],reduced:false});scene.updateMatrixWorld(true);
+  const slot=scene.getObjectByName('protocol-inscriptions')!.children[0];let checked=0;
+  slot.traverse(object=>{if(!(object instanceof THREE.LineSegments))return;const attribute=object.geometry.getAttribute('position');for(let i=0;i<attribute.count;i++){point.fromBufferAttribute(attribute,i).applyMatrix4(object.matrixWorld);assert.ok(Math.hypot(point.x-x,point.z-z)<=radius+1e-6,`${kind} tick ${tick} exceeds logical radius`);checked++;}});assert.ok(checked>100);
+  const boundary=slot.getObjectByName('actual-circular-range') as THREE.LineSegments;const a=boundary.geometry.getAttribute('position');for(let i=0;i<a.count;i++){point.fromBufferAttribute(a,i);assert.ok(Math.abs(Math.hypot(point.x,point.z)-1)<1e-6);}
+ }fx.dispose();
+});

@@ -1,0 +1,1539 @@
+{
+  "390": {
+    "layout": {
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844,
+        "top": 0,
+        "right": 390,
+        "bottom": 844,
+        "left": 0
+      },
+      "viewport": [
+        390,
+        844
+      ],
+      "scroll": [
+        390,
+        844
+      ],
+      "controls": [
+        {
+          "text": "J\n连击",
+          "font": "11px",
+          "rect": {
+            "x": 14,
+            "y": 740,
+            "width": 69.1875,
+            "height": 44,
+            "top": 740,
+            "right": 83.1875,
+            "bottom": 784,
+            "left": 14
+          },
+          "hit": true
+        },
+        {
+          "text": "H\n重击/蓄力",
+          "font": "11px",
+          "rect": {
+            "x": 87.1875,
+            "y": 740,
+            "width": 69.203125,
+            "height": 44,
+            "top": 740,
+            "right": 156.390625,
+            "bottom": 784,
+            "left": 87.1875
+          },
+          "hit": true
+        },
+        {
+          "text": "K\n闪避",
+          "font": "11px",
+          "rect": {
+            "x": 160.390625,
+            "y": 740,
+            "width": 69.203125,
+            "height": 44,
+            "top": 740,
+            "right": 229.59375,
+            "bottom": 784,
+            "left": 160.390625
+          },
+          "hit": true
+        },
+        {
+          "text": "F\n振刀",
+          "font": "11px",
+          "rect": {
+            "x": 233.59375,
+            "y": 740,
+            "width": 69.203125,
+            "height": 44,
+            "top": 740,
+            "right": 302.796875,
+            "bottom": 784,
+            "left": 233.59375
+          },
+          "hit": true
+        },
+        {
+          "text": "G\n按住防守",
+          "font": "11px",
+          "rect": {
+            "x": 306.796875,
+            "y": 740,
+            "width": 69.1875,
+            "height": 44,
+            "top": 740,
+            "right": 375.984375,
+            "bottom": 784,
+            "left": 306.796875
+          },
+          "hit": true
+        },
+        {
+          "text": "U\n录痕场",
+          "font": "11px",
+          "rect": {
+            "x": 14,
+            "y": 788,
+            "width": 69.1875,
+            "height": 44,
+            "top": 788,
+            "right": 83.1875,
+            "bottom": 832,
+            "left": 14
+          },
+          "hit": true
+        },
+        {
+          "text": "O\n断链场",
+          "font": "11px",
+          "rect": {
+            "x": 87.1875,
+            "y": 788,
+            "width": 69.203125,
+            "height": 44,
+            "top": 788,
+            "right": 156.390625,
+            "bottom": 832,
+            "left": 87.1875
+          },
+          "hit": true
+        },
+        {
+          "text": "P\n反证",
+          "font": "11px",
+          "rect": {
+            "x": 160.390625,
+            "y": 788,
+            "width": 69.203125,
+            "height": 44,
+            "top": 788,
+            "right": 229.59375,
+            "bottom": 832,
+            "left": 160.390625
+          },
+          "hit": true
+        },
+        {
+          "text": "I\n终式",
+          "font": "11px",
+          "rect": {
+            "x": 233.59375,
+            "y": 788,
+            "width": 69.203125,
+            "height": 44,
+            "top": 788,
+            "right": 302.796875,
+            "bottom": 832,
+            "left": 233.59375
+          },
+          "hit": true
+        },
+        {
+          "text": "L\n佯攻",
+          "font": "11px",
+          "rect": {
+            "x": 306.796875,
+            "y": 788,
+            "width": 69.1875,
+            "height": 44,
+            "top": 788,
+            "right": 375.984375,
+            "bottom": 832,
+            "left": 306.796875
+          },
+          "hit": true
+        },
+        {
+          "text": "↑",
+          "font": "14px",
+          "rect": {
+            "x": 56,
+            "y": 351,
+            "width": 44,
+            "height": 44,
+            "top": 351,
+            "right": 100,
+            "bottom": 395,
+            "left": 56
+          },
+          "hit": true
+        },
+        {
+          "text": "←",
+          "font": "14px",
+          "rect": {
+            "x": 7,
+            "y": 400,
+            "width": 44,
+            "height": 44,
+            "top": 400,
+            "right": 51,
+            "bottom": 444,
+            "left": 7
+          },
+          "hit": true
+        },
+        {
+          "text": "↓",
+          "font": "14px",
+          "rect": {
+            "x": 56,
+            "y": 400,
+            "width": 44,
+            "height": 44,
+            "top": 400,
+            "right": 100,
+            "bottom": 444,
+            "left": 56
+          },
+          "hit": true
+        },
+        {
+          "text": "→",
+          "font": "14px",
+          "rect": {
+            "x": 7,
+            "y": 449,
+            "width": 44,
+            "height": 44,
+            "top": 449,
+            "right": 51,
+            "bottom": 493,
+            "left": 7
+          },
+          "hit": true
+        },
+        {
+          "text": "设置",
+          "font": "12px",
+          "rect": {
+            "x": 276,
+            "y": 7,
+            "width": 46,
+            "height": 44,
+            "top": 7,
+            "right": 322,
+            "bottom": 51,
+            "left": 276
+          },
+          "hit": true
+        },
+        {
+          "text": "暂停",
+          "font": "12px",
+          "rect": {
+            "x": 326,
+            "y": 7,
+            "width": 58,
+            "height": 44,
+            "top": 7,
+            "right": 384,
+            "bottom": 51,
+            "left": 326
+          },
+          "hit": true
+        }
+      ],
+      "readout": [
+        {
+          "id": "stage-clock",
+          "text": "179.7",
+          "font": "18px",
+          "rect": {
+            "x": 171,
+            "y": 8,
+            "width": 48,
+            "height": 19.796875,
+            "top": 8,
+            "right": 219,
+            "bottom": 27.796875,
+            "left": 171
+          },
+          "display": "block"
+        },
+        {
+          "id": "freeze-chip",
+          "text": "逼近 / 观察你的习惯",
+          "font": "11px",
+          "rect": {
+            "x": 133.84375,
+            "y": 148,
+            "width": 122.3125,
+            "height": 34.5,
+            "top": 148,
+            "right": 256.15625,
+            "bottom": 182.5,
+            "left": 133.84375
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-target",
+          "text": "目标 · 录下同类行动",
+          "font": "12px",
+          "rect": {
+            "x": 21,
+            "y": 185,
+            "width": 348,
+            "height": 15,
+            "top": 185,
+            "right": 369,
+            "bottom": 200,
+            "left": 21
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-counts",
+          "text": "录痕 0 · 同类 0/3 · 凭证 0（最早—s）",
+          "font": "12px",
+          "rect": {
+            "x": 21,
+            "y": 202,
+            "width": 348,
+            "height": 15,
+            "top": 202,
+            "right": 369,
+            "bottom": 217,
+            "left": 21
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-prediction",
+          "text": "等待先知承诺 · 记录场 0 / 断链场 0",
+          "font": "12px",
+          "rect": {
+            "x": 21,
+            "y": 219,
+            "width": 348,
+            "height": 15,
+            "top": 219,
+            "right": 369,
+            "bottom": 234,
+            "left": 21
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-gate",
+          "text": "授权 0/3 · 下一锁芯 ≤ 4200护盾 · 证据 —s",
+          "font": "12px",
+          "rect": {
+            "x": 21,
+            "y": 236,
+            "width": 348,
+            "height": 15,
+            "top": 236,
+            "right": 369,
+            "bottom": 251,
+            "left": 21
+          },
+          "display": "block"
+        }
+      ]
+    },
+    "action": {
+      "counts": "录痕 5 · 同类 4/3 · 凭证 0（最早—s）",
+      "prediction": "等待先知承诺 · 记录场 1 / 断链场 0",
+      "impact": "反证暂未成立：本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。"
+    },
+    "settings": {
+      "clockFrozen": true,
+      "rect": {
+        "x": 12,
+        "y": 59,
+        "width": 310,
+        "height": 362,
+        "top": 59,
+        "right": 322,
+        "bottom": 421,
+        "left": 12
+      },
+      "font": "13px",
+      "paused": true
+    },
+    "pause": "实验暂停\n\n先暂停一下。\n\n阶段、战斗与学习同时停止。你可以看看刚才的奖励与Q值变化，准备好后继续。\n\n返回入口或重新开始都会清空本轮策略与结果。\n\n继续体验 →\n重新开始\n返回入口",
+    "restart": "180.0"
+  },
+  "844": {
+    "layout": {
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 844,
+        "height": 390,
+        "top": 0,
+        "right": 844,
+        "bottom": 390,
+        "left": 0
+      },
+      "viewport": [
+        844,
+        390
+      ],
+      "scroll": [
+        844,
+        390
+      ],
+      "controls": [
+        {
+          "text": "J\n连击",
+          "font": "11px",
+          "rect": {
+            "x": 165,
+            "y": 288,
+            "width": 99.59375,
+            "height": 43,
+            "top": 288,
+            "right": 264.59375,
+            "bottom": 331,
+            "left": 165
+          },
+          "hit": true
+        },
+        {
+          "text": "H\n重击/蓄力",
+          "font": "11px",
+          "rect": {
+            "x": 268.59375,
+            "y": 288,
+            "width": 99.59375,
+            "height": 43,
+            "top": 288,
+            "right": 368.1875,
+            "bottom": 331,
+            "left": 268.59375
+          },
+          "hit": true
+        },
+        {
+          "text": "K\n闪避",
+          "font": "11px",
+          "rect": {
+            "x": 372.1875,
+            "y": 288,
+            "width": 99.609375,
+            "height": 43,
+            "top": 288,
+            "right": 471.796875,
+            "bottom": 331,
+            "left": 372.1875
+          },
+          "hit": true
+        },
+        {
+          "text": "F\n振刀",
+          "font": "11px",
+          "rect": {
+            "x": 475.796875,
+            "y": 288,
+            "width": 99.59375,
+            "height": 43,
+            "top": 288,
+            "right": 575.390625,
+            "bottom": 331,
+            "left": 475.796875
+          },
+          "hit": true
+        },
+        {
+          "text": "G\n按住防守",
+          "font": "11px",
+          "rect": {
+            "x": 579.390625,
+            "y": 288,
+            "width": 99.59375,
+            "height": 43,
+            "top": 288,
+            "right": 678.984375,
+            "bottom": 331,
+            "left": 579.390625
+          },
+          "hit": true
+        },
+        {
+          "text": "U\n录痕场",
+          "font": "11px",
+          "rect": {
+            "x": 165,
+            "y": 335,
+            "width": 99.59375,
+            "height": 43,
+            "top": 335,
+            "right": 264.59375,
+            "bottom": 378,
+            "left": 165
+          },
+          "hit": true
+        },
+        {
+          "text": "O\n断链场",
+          "font": "11px",
+          "rect": {
+            "x": 268.59375,
+            "y": 335,
+            "width": 99.59375,
+            "height": 43,
+            "top": 335,
+            "right": 368.1875,
+            "bottom": 378,
+            "left": 268.59375
+          },
+          "hit": true
+        },
+        {
+          "text": "P\n反证",
+          "font": "11px",
+          "rect": {
+            "x": 372.1875,
+            "y": 335,
+            "width": 99.609375,
+            "height": 43,
+            "top": 335,
+            "right": 471.796875,
+            "bottom": 378,
+            "left": 372.1875
+          },
+          "hit": true
+        },
+        {
+          "text": "I\n终式",
+          "font": "11px",
+          "rect": {
+            "x": 475.796875,
+            "y": 335,
+            "width": 99.59375,
+            "height": 43,
+            "top": 335,
+            "right": 575.390625,
+            "bottom": 378,
+            "left": 475.796875
+          },
+          "hit": true
+        },
+        {
+          "text": "L\n佯攻",
+          "font": "11px",
+          "rect": {
+            "x": 579.390625,
+            "y": 335,
+            "width": 99.59375,
+            "height": 43,
+            "top": 335,
+            "right": 678.984375,
+            "bottom": 378,
+            "left": 579.390625
+          },
+          "hit": true
+        },
+        {
+          "text": "↑",
+          "font": "14px",
+          "rect": {
+            "x": 8,
+            "y": 249,
+            "width": 42,
+            "height": 42,
+            "top": 249,
+            "right": 50,
+            "bottom": 291,
+            "left": 8
+          },
+          "hit": true
+        },
+        {
+          "text": "←",
+          "font": "14px",
+          "rect": {
+            "x": 53,
+            "y": 249,
+            "width": 42,
+            "height": 42,
+            "top": 249,
+            "right": 95,
+            "bottom": 291,
+            "left": 53
+          },
+          "hit": true
+        },
+        {
+          "text": "↓",
+          "font": "14px",
+          "rect": {
+            "x": 8,
+            "y": 294,
+            "width": 42,
+            "height": 42,
+            "top": 294,
+            "right": 50,
+            "bottom": 336,
+            "left": 8
+          },
+          "hit": true
+        },
+        {
+          "text": "→",
+          "font": "14px",
+          "rect": {
+            "x": 53,
+            "y": 294,
+            "width": 42,
+            "height": 42,
+            "top": 294,
+            "right": 95,
+            "bottom": 336,
+            "left": 53
+          },
+          "hit": true
+        },
+        {
+          "text": "设置",
+          "font": "12px",
+          "rect": {
+            "x": 723,
+            "y": 7,
+            "width": 48,
+            "height": 44,
+            "top": 7,
+            "right": 771,
+            "bottom": 51,
+            "left": 723
+          },
+          "hit": true
+        },
+        {
+          "text": "暂停",
+          "font": "12px",
+          "rect": {
+            "x": 776,
+            "y": 7,
+            "width": 60,
+            "height": 44,
+            "top": 7,
+            "right": 836,
+            "bottom": 51,
+            "left": 776
+          },
+          "hit": true
+        }
+      ],
+      "readout": [
+        {
+          "id": "stage-clock",
+          "text": "179.7",
+          "font": "18px",
+          "rect": {
+            "x": 398,
+            "y": 8,
+            "width": 48,
+            "height": 19.796875,
+            "top": 8,
+            "right": 446,
+            "bottom": 27.796875,
+            "left": 398
+          },
+          "display": "block"
+        },
+        {
+          "id": "freeze-chip",
+          "text": "逼近 / 观察你的习惯",
+          "font": "13px",
+          "rect": {
+            "x": 388.171875,
+            "y": 97.125,
+            "width": 140.1875,
+            "height": 37.5,
+            "top": 97.125,
+            "right": 528.359375,
+            "bottom": 134.625,
+            "left": 388.171875
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-target",
+          "text": "目标 · 录下同类行动",
+          "font": "12px",
+          "rect": {
+            "x": 19,
+            "y": 191,
+            "width": 154.796875,
+            "height": 14.390625,
+            "top": 191,
+            "right": 173.796875,
+            "bottom": 205.390625,
+            "left": 19
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-counts",
+          "text": "录痕 0 · 同类 0/3 · 凭证 0（最早—s）",
+          "font": "12px",
+          "rect": {
+            "x": 181.796875,
+            "y": 191,
+            "width": 154.796875,
+            "height": 28.78125,
+            "top": 191,
+            "right": 336.59375,
+            "bottom": 219.78125,
+            "left": 181.796875
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-prediction",
+          "text": "等待先知承诺 · 记录场 0 / 断链场 0",
+          "font": "12px",
+          "rect": {
+            "x": 344.59375,
+            "y": 191,
+            "width": 154.796875,
+            "height": 28.78125,
+            "top": 191,
+            "right": 499.390625,
+            "bottom": 219.78125,
+            "left": 344.59375
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-gate",
+          "text": "授权 0/3 · 下一锁芯 ≤ 4200护盾 · 证据 —s",
+          "font": "12px",
+          "rect": {
+            "x": 507.390625,
+            "y": 191,
+            "width": 154.796875,
+            "height": 28.78125,
+            "top": 191,
+            "right": 662.1875,
+            "bottom": 219.78125,
+            "left": 507.390625
+          },
+          "display": "block"
+        }
+      ]
+    },
+    "action": {
+      "counts": "录痕 5 · 同类 4/3 · 凭证 0（最早—s）",
+      "prediction": "等待先知承诺 · 记录场 1 / 断链场 0",
+      "impact": "反证暂未成立：本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。"
+    },
+    "settings": {
+      "clockFrozen": true,
+      "rect": {
+        "x": 461,
+        "y": 59,
+        "width": 310,
+        "height": 280.796875,
+        "top": 59,
+        "right": 771,
+        "bottom": 339.796875,
+        "left": 461
+      },
+      "font": "13px",
+      "paused": true
+    },
+    "pause": "实验暂停\n\n先暂停一下。\n\n阶段、战斗与学习同时停止。你可以看看刚才的奖励与Q值变化，准备好后继续。\n\n返回入口或重新开始都会清空本轮策略与结果。\n\n继续体验 →\n重新开始\n返回入口",
+    "restart": "179.9"
+  },
+  "1366": {
+    "layout": {
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 1366,
+        "height": 768,
+        "top": 0,
+        "right": 1366,
+        "bottom": 768,
+        "left": 0
+      },
+      "viewport": [
+        1366,
+        768
+      ],
+      "scroll": [
+        1366,
+        768
+      ],
+      "controls": [
+        {
+          "text": "J\n连击",
+          "font": "12px",
+          "rect": {
+            "x": 310,
+            "y": 703,
+            "width": 68,
+            "height": 48,
+            "top": 703,
+            "right": 378,
+            "bottom": 751,
+            "left": 310
+          },
+          "hit": true
+        },
+        {
+          "text": "H\n重击/蓄力",
+          "font": "12px",
+          "rect": {
+            "x": 384,
+            "y": 703,
+            "width": 68,
+            "height": 48,
+            "top": 703,
+            "right": 452,
+            "bottom": 751,
+            "left": 384
+          },
+          "hit": true
+        },
+        {
+          "text": "K\n闪避",
+          "font": "12px",
+          "rect": {
+            "x": 458,
+            "y": 703,
+            "width": 68,
+            "height": 48,
+            "top": 703,
+            "right": 526,
+            "bottom": 751,
+            "left": 458
+          },
+          "hit": true
+        },
+        {
+          "text": "F\n振刀",
+          "font": "12px",
+          "rect": {
+            "x": 532,
+            "y": 703,
+            "width": 68,
+            "height": 48,
+            "top": 703,
+            "right": 600,
+            "bottom": 751,
+            "left": 532
+          },
+          "hit": true
+        },
+        {
+          "text": "G\n按住防守",
+          "font": "12px",
+          "rect": {
+            "x": 606,
+            "y": 703,
+            "width": 68,
+            "height": 48,
+            "top": 703,
+            "right": 674,
+            "bottom": 751,
+            "left": 606
+          },
+          "hit": true
+        },
+        {
+          "text": "U\n录痕场",
+          "font": "12px",
+          "rect": {
+            "x": 680,
+            "y": 703,
+            "width": 68,
+            "height": 48,
+            "top": 703,
+            "right": 748,
+            "bottom": 751,
+            "left": 680
+          },
+          "hit": true
+        },
+        {
+          "text": "O\n断链场",
+          "font": "12px",
+          "rect": {
+            "x": 754,
+            "y": 703,
+            "width": 68,
+            "height": 48,
+            "top": 703,
+            "right": 822,
+            "bottom": 751,
+            "left": 754
+          },
+          "hit": true
+        },
+        {
+          "text": "P\n反证",
+          "font": "12px",
+          "rect": {
+            "x": 828,
+            "y": 703,
+            "width": 68,
+            "height": 48,
+            "top": 703,
+            "right": 896,
+            "bottom": 751,
+            "left": 828
+          },
+          "hit": true
+        },
+        {
+          "text": "I\n终式",
+          "font": "12px",
+          "rect": {
+            "x": 902,
+            "y": 703,
+            "width": 68,
+            "height": 48,
+            "top": 703,
+            "right": 970,
+            "bottom": 751,
+            "left": 902
+          },
+          "hit": true
+        },
+        {
+          "text": "L\n佯攻",
+          "font": "12px",
+          "rect": {
+            "x": 976,
+            "y": 703,
+            "width": 68,
+            "height": 48,
+            "top": 703,
+            "right": 1044,
+            "bottom": 751,
+            "left": 976
+          },
+          "hit": true
+        },
+        {
+          "text": "↑",
+          "font": "14px",
+          "rect": {
+            "x": 66,
+            "y": 306,
+            "width": 48,
+            "height": 48,
+            "top": 306,
+            "right": 114,
+            "bottom": 354,
+            "left": 66
+          },
+          "hit": true
+        },
+        {
+          "text": "←",
+          "font": "14px",
+          "rect": {
+            "x": 12,
+            "y": 360,
+            "width": 48,
+            "height": 48,
+            "top": 360,
+            "right": 60,
+            "bottom": 408,
+            "left": 12
+          },
+          "hit": true
+        },
+        {
+          "text": "↓",
+          "font": "14px",
+          "rect": {
+            "x": 66,
+            "y": 360,
+            "width": 48,
+            "height": 48,
+            "top": 360,
+            "right": 114,
+            "bottom": 408,
+            "left": 66
+          },
+          "hit": true
+        },
+        {
+          "text": "→",
+          "font": "14px",
+          "rect": {
+            "x": 12,
+            "y": 414,
+            "width": 48,
+            "height": 48,
+            "top": 414,
+            "right": 60,
+            "bottom": 462,
+            "left": 12
+          },
+          "hit": true
+        },
+        {
+          "text": "设置",
+          "font": "12px",
+          "rect": {
+            "x": 1245,
+            "y": 7,
+            "width": 48,
+            "height": 44,
+            "top": 7,
+            "right": 1293,
+            "bottom": 51,
+            "left": 1245
+          },
+          "hit": true
+        },
+        {
+          "text": "暂停",
+          "font": "12px",
+          "rect": {
+            "x": 1298,
+            "y": 7,
+            "width": 60,
+            "height": 44,
+            "top": 7,
+            "right": 1358,
+            "bottom": 51,
+            "left": 1298
+          },
+          "hit": true
+        }
+      ],
+      "readout": [
+        {
+          "id": "stage-clock",
+          "text": "179.7",
+          "font": "18px",
+          "rect": {
+            "x": 659,
+            "y": 8,
+            "width": 48,
+            "height": 19.796875,
+            "top": 8,
+            "right": 707,
+            "bottom": 27.796875,
+            "left": 659
+          },
+          "display": "block"
+        },
+        {
+          "id": "freeze-chip",
+          "text": "逼近 / 观察你的习惯",
+          "font": "13px",
+          "rect": {
+            "x": 722.84375,
+            "y": 100.125,
+            "width": 140.1875,
+            "height": 37.5,
+            "top": 100.125,
+            "right": 863.03125,
+            "bottom": 137.625,
+            "left": 722.84375
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-target",
+          "text": "目标 · 录下同类行动",
+          "font": "13px",
+          "rect": {
+            "x": 30,
+            "y": 268.984375,
+            "width": 113.953125,
+            "height": 17.546875,
+            "top": 268.984375,
+            "right": 143.953125,
+            "bottom": 286.53125,
+            "left": 30
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-counts",
+          "text": "录痕 0 · 同类 0/3 · 凭证 0（最早—s）",
+          "font": "13px",
+          "rect": {
+            "x": 248.5,
+            "y": 268.984375,
+            "width": 212.1875,
+            "height": 17.546875,
+            "top": 268.984375,
+            "right": 460.6875,
+            "bottom": 286.53125,
+            "left": 248.5
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-prediction",
+          "text": "等待先知承诺 · 记录场 0 / 断链场 0",
+          "font": "13px",
+          "rect": {
+            "x": 565.234375,
+            "y": 268.984375,
+            "width": 199.265625,
+            "height": 17.546875,
+            "top": 268.984375,
+            "right": 764.5,
+            "bottom": 286.53125,
+            "left": 565.234375
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-gate",
+          "text": "授权 0/3 · 下一锁芯 ≤ 4200护盾 · 证据 —s",
+          "font": "13px",
+          "rect": {
+            "x": 869.03125,
+            "y": 268.984375,
+            "width": 238.671875,
+            "height": 17.546875,
+            "top": 268.984375,
+            "right": 1107.703125,
+            "bottom": 286.53125,
+            "left": 869.03125
+          },
+          "display": "block"
+        }
+      ]
+    },
+    "action": {
+      "counts": "录痕 5 · 同类 4/3 · 凭证 0（最早—s）",
+      "prediction": "等待先知承诺 · 记录场 1 / 断链场 0",
+      "impact": "反证暂未成立：本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。"
+    },
+    "settings": {
+      "clockFrozen": true,
+      "rect": {
+        "x": 983,
+        "y": 59,
+        "width": 310,
+        "height": 362,
+        "top": 59,
+        "right": 1293,
+        "bottom": 421,
+        "left": 983
+      },
+      "font": "13px",
+      "paused": true
+    },
+    "pause": "实验暂停\n\n先暂停一下。\n\n阶段、战斗与学习同时停止。你可以看看刚才的奖励与Q值变化，准备好后继续。\n\n返回入口或重新开始都会清空本轮策略与结果。\n\n继续体验 →\n重新开始\n返回入口",
+    "restart": "179.9"
+  },
+  "1440": {
+    "layout": {
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1000,
+        "top": 0,
+        "right": 1440,
+        "bottom": 1000,
+        "left": 0
+      },
+      "viewport": [
+        1440,
+        1000
+      ],
+      "scroll": [
+        1440,
+        1000
+      ],
+      "controls": [
+        {
+          "text": "J\n连击",
+          "font": "12px",
+          "rect": {
+            "x": 347,
+            "y": 935,
+            "width": 68,
+            "height": 48,
+            "top": 935,
+            "right": 415,
+            "bottom": 983,
+            "left": 347
+          },
+          "hit": true
+        },
+        {
+          "text": "H\n重击/蓄力",
+          "font": "12px",
+          "rect": {
+            "x": 421,
+            "y": 935,
+            "width": 68,
+            "height": 48,
+            "top": 935,
+            "right": 489,
+            "bottom": 983,
+            "left": 421
+          },
+          "hit": true
+        },
+        {
+          "text": "K\n闪避",
+          "font": "12px",
+          "rect": {
+            "x": 495,
+            "y": 935,
+            "width": 68,
+            "height": 48,
+            "top": 935,
+            "right": 563,
+            "bottom": 983,
+            "left": 495
+          },
+          "hit": true
+        },
+        {
+          "text": "F\n振刀",
+          "font": "12px",
+          "rect": {
+            "x": 569,
+            "y": 935,
+            "width": 68,
+            "height": 48,
+            "top": 935,
+            "right": 637,
+            "bottom": 983,
+            "left": 569
+          },
+          "hit": true
+        },
+        {
+          "text": "G\n按住防守",
+          "font": "12px",
+          "rect": {
+            "x": 643,
+            "y": 935,
+            "width": 68,
+            "height": 48,
+            "top": 935,
+            "right": 711,
+            "bottom": 983,
+            "left": 643
+          },
+          "hit": true
+        },
+        {
+          "text": "U\n录痕场",
+          "font": "12px",
+          "rect": {
+            "x": 717,
+            "y": 935,
+            "width": 68,
+            "height": 48,
+            "top": 935,
+            "right": 785,
+            "bottom": 983,
+            "left": 717
+          },
+          "hit": true
+        },
+        {
+          "text": "O\n断链场",
+          "font": "12px",
+          "rect": {
+            "x": 791,
+            "y": 935,
+            "width": 68,
+            "height": 48,
+            "top": 935,
+            "right": 859,
+            "bottom": 983,
+            "left": 791
+          },
+          "hit": true
+        },
+        {
+          "text": "P\n反证",
+          "font": "12px",
+          "rect": {
+            "x": 865,
+            "y": 935,
+            "width": 68,
+            "height": 48,
+            "top": 935,
+            "right": 933,
+            "bottom": 983,
+            "left": 865
+          },
+          "hit": true
+        },
+        {
+          "text": "I\n终式",
+          "font": "12px",
+          "rect": {
+            "x": 939,
+            "y": 935,
+            "width": 68,
+            "height": 48,
+            "top": 935,
+            "right": 1007,
+            "bottom": 983,
+            "left": 939
+          },
+          "hit": true
+        },
+        {
+          "text": "L\n佯攻",
+          "font": "12px",
+          "rect": {
+            "x": 1013,
+            "y": 935,
+            "width": 68,
+            "height": 48,
+            "top": 935,
+            "right": 1081,
+            "bottom": 983,
+            "left": 1013
+          },
+          "hit": true
+        },
+        {
+          "text": "↑",
+          "font": "14px",
+          "rect": {
+            "x": 66,
+            "y": 422,
+            "width": 48,
+            "height": 48,
+            "top": 422,
+            "right": 114,
+            "bottom": 470,
+            "left": 66
+          },
+          "hit": true
+        },
+        {
+          "text": "←",
+          "font": "14px",
+          "rect": {
+            "x": 12,
+            "y": 476,
+            "width": 48,
+            "height": 48,
+            "top": 476,
+            "right": 60,
+            "bottom": 524,
+            "left": 12
+          },
+          "hit": true
+        },
+        {
+          "text": "↓",
+          "font": "14px",
+          "rect": {
+            "x": 66,
+            "y": 476,
+            "width": 48,
+            "height": 48,
+            "top": 476,
+            "right": 114,
+            "bottom": 524,
+            "left": 66
+          },
+          "hit": true
+        },
+        {
+          "text": "→",
+          "font": "14px",
+          "rect": {
+            "x": 12,
+            "y": 530,
+            "width": 48,
+            "height": 48,
+            "top": 530,
+            "right": 60,
+            "bottom": 578,
+            "left": 12
+          },
+          "hit": true
+        },
+        {
+          "text": "设置",
+          "font": "12px",
+          "rect": {
+            "x": 1319,
+            "y": 7,
+            "width": 48,
+            "height": 44,
+            "top": 7,
+            "right": 1367,
+            "bottom": 51,
+            "left": 1319
+          },
+          "hit": true
+        },
+        {
+          "text": "暂停",
+          "font": "12px",
+          "rect": {
+            "x": 1372,
+            "y": 7,
+            "width": 60,
+            "height": 44,
+            "top": 7,
+            "right": 1432,
+            "bottom": 51,
+            "left": 1372
+          },
+          "hit": true
+        }
+      ],
+      "readout": [
+        {
+          "id": "stage-clock",
+          "text": "179.7",
+          "font": "18px",
+          "rect": {
+            "x": 696,
+            "y": 8,
+            "width": 48,
+            "height": 19.796875,
+            "top": 8,
+            "right": 744,
+            "bottom": 27.796875,
+            "left": 696
+          },
+          "display": "block"
+        },
+        {
+          "id": "freeze-chip",
+          "text": "逼近 / 观察你的习惯",
+          "font": "13px",
+          "rect": {
+            "x": 770.5625,
+            "y": 100.125,
+            "width": 140.1875,
+            "height": 37.5,
+            "top": 100.125,
+            "right": 910.75,
+            "bottom": 137.625,
+            "left": 770.5625
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-target",
+          "text": "目标 · 录下同类行动",
+          "font": "13px",
+          "rect": {
+            "x": 30,
+            "y": 268.984375,
+            "width": 113.953125,
+            "height": 17.546875,
+            "top": 268.984375,
+            "right": 143.953125,
+            "bottom": 286.53125,
+            "left": 30
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-counts",
+          "text": "录痕 0 · 同类 0/3 · 凭证 0（最早—s）",
+          "font": "13px",
+          "rect": {
+            "x": 267,
+            "y": 268.984375,
+            "width": 212.1875,
+            "height": 17.546875,
+            "top": 268.984375,
+            "right": 479.1875,
+            "bottom": 286.53125,
+            "left": 267
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-prediction",
+          "text": "等待先知承诺 · 记录场 0 / 断链场 0",
+          "font": "13px",
+          "rect": {
+            "x": 602.234375,
+            "y": 268.984375,
+            "width": 199.265625,
+            "height": 17.546875,
+            "top": 268.984375,
+            "right": 801.5,
+            "bottom": 286.53125,
+            "left": 602.234375
+          },
+          "display": "block"
+        },
+        {
+          "id": "protocol-gate",
+          "text": "授权 0/3 · 下一锁芯 ≤ 4200护盾 · 证据 —s",
+          "font": "13px",
+          "rect": {
+            "x": 924.53125,
+            "y": 268.984375,
+            "width": 238.671875,
+            "height": 17.546875,
+            "top": 268.984375,
+            "right": 1163.203125,
+            "bottom": 286.53125,
+            "left": 924.53125
+          },
+          "display": "block"
+        }
+      ]
+    },
+    "action": {
+      "counts": "录痕 5 · 同类 4/3 · 凭证 0（最早—s）",
+      "prediction": "等待先知承诺 · 记录场 1 / 断链场 0",
+      "impact": "反证暂未成立：本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。"
+    },
+    "settings": {
+      "clockFrozen": true,
+      "rect": {
+        "x": 1057,
+        "y": 59,
+        "width": 310,
+        "height": 362,
+        "top": 59,
+        "right": 1367,
+        "bottom": 421,
+        "left": 1057
+      },
+      "font": "13px",
+      "paused": true
+    },
+    "pause": "实验暂停\n\n先暂停一下。\n\n阶段、战斗与学习同时停止。你可以看看刚才的奖励与Q值变化，准备好后继续。\n\n返回入口或重新开始都会清空本轮策略与结果。\n\n继续体验 →\n重新开始\n返回入口",
+    "restart": "179.9"
+  },
+  "errors": []
+}

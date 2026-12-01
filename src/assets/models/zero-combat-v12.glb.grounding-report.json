@@ -1,0 +1,21 @@
+{
+  "input": "work/animation-v12/zero-ungrounded.glb",
+  "output": "src/assets/models/zero-combat-v12.glb",
+  "sha256": "f31c9ff1845b9de11add663fe56a61433a75fbff28cae661e033f09b4c8500cb",
+  "bytes": 7223652,
+  "touched": [
+    {
+      "clip": "Attack1",
+      "maximumCorrectionMeters": 0.02256947561737471
+    },
+    {
+      "clip": "Attack2",
+      "maximumCorrectionMeters": 0.0394466028667196
+    },
+    {
+      "clip": "Attack3",
+      "maximumCorrectionMeters": 0.031199063747431848
+    }
+  ],
+  "method": "append Root Y only; source mesh/UV/skin/image untouched; no XZ root motion"
+}

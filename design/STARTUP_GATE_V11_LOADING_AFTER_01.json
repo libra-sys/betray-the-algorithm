@@ -1,0 +1,93 @@
+{
+  "url": "http://127.0.0.1:8883/",
+  "label": "loading-after-01",
+  "mode": "delay",
+  "requests": [
+    {
+      "url": "http://127.0.0.1:8883/src/assets/models/zero-rigged.glb",
+      "type": "XHR"
+    },
+    {
+      "url": "http://127.0.0.1:8883/src/assets/models/oracle-rigged.glb",
+      "type": "XHR"
+    }
+  ],
+  "before": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "loading",
+      "oracle": "loading"
+    },
+    "startDisabled": true,
+    "startLabel": "开始180秒复核 →",
+    "lessonDisabled": true,
+    "description": "零被判定为不可泛化，180秒后即将归档。先知从真实行为学习反制；零要训练它的判断，再亲手推翻裁决。",
+    "note": "取证 · 诱导 · 推翻 · 离场。每一步都由你亲自完成。",
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retryVisible": false
+  },
+  "blockedStart": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "loading",
+      "oracle": "loading"
+    },
+    "startDisabled": true,
+    "startLabel": "开始180秒复核 →",
+    "lessonDisabled": true,
+    "description": "零被判定为不可泛化，180秒后即将归档。先知从真实行为学习反制；零要训练它的判断，再亲手推翻裁决。",
+    "note": "取证 · 诱导 · 推翻 · 离场。每一步都由你亲自完成。",
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retryVisible": false
+  },
+  "blockedLesson": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "loading",
+      "oracle": "loading"
+    },
+    "startDisabled": true,
+    "startLabel": "开始180秒复核 →",
+    "lessonDisabled": true,
+    "description": "零被判定为不可泛化，180秒后即将归档。先知从真实行为学习反制；零要训练它的判断，再亲手推翻裁决。",
+    "note": "取证 · 诱导 · 推翻 · 离场。每一步都由你亲自完成。",
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retryVisible": false
+  },
+  "ready": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "model",
+      "oracle": "model"
+    },
+    "startDisabled": false,
+    "startLabel": "开始180秒复核 →",
+    "lessonDisabled": false,
+    "description": "零被判定为不可泛化，180秒后即将归档。先知从真实行为学习反制；零要训练它的判断，再亲手推翻裁决。",
+    "note": "取证 · 诱导 · 推翻 · 离场。每一步都由你亲自完成。",
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retryVisible": false
+  },
+  "playing": {
+    "screen": "play",
+    "tick": 25,
+    "models": {
+      "zero": "model",
+      "oracle": "model"
+    },
+    "startDisabled": false,
+    "startLabel": "开始180秒复核 →",
+    "lessonDisabled": false,
+    "description": "零被判定为不可泛化，180秒后即将归档。先知从真实行为学习反制；零要训练它的判断，再亲手推翻裁决。",
+    "note": "取证 · 诱导 · 推翻 · 离场。每一步都由你亲自完成。",
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retryVisible": false
+  },
+  "errors": [],
+  "passed": true,
+  "boundary": "Native browser interception of GLB requests only; real trusted mouse coordinates activate public menu controls. Delay/error injection is an asset-loading diagnostic, not normal offline startup speed or physical internet behavior."
+}

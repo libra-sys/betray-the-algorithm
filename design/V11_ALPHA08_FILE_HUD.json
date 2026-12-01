@@ -1,0 +1,591 @@
+{
+  "390": {
+    "layout": {
+      "summary": {
+        "x": 10,
+        "y": 200,
+        "width": 240,
+        "height": 73.5,
+        "top": 200,
+        "right": 250,
+        "bottom": 273.5,
+        "left": 10
+      },
+      "timer": {
+        "x": 16,
+        "y": 61,
+        "width": 48,
+        "height": 32.796875,
+        "top": 61,
+        "right": 64,
+        "bottom": 93.796875,
+        "left": 16
+      },
+      "deck": {
+        "x": 8,
+        "y": 734,
+        "width": 374,
+        "height": 104,
+        "top": 734,
+        "right": 382,
+        "bottom": 838,
+        "left": 8
+      },
+      "threat": {
+        "x": 133.84375,
+        "y": 58,
+        "width": 122.3125,
+        "height": 34.5,
+        "top": 58,
+        "right": 256.15625,
+        "bottom": 92.5,
+        "left": 133.84375
+      },
+      "controls": [
+        {
+          "text": "J\n连击",
+          "rect": {
+            "x": 14,
+            "y": 740,
+            "width": 69.1875,
+            "height": 44,
+            "top": 740,
+            "right": 83.1875,
+            "bottom": 784,
+            "left": 14
+          },
+          "hit": true
+        },
+        {
+          "text": "H\n重击/蓄力\n长按",
+          "rect": {
+            "x": 87.1875,
+            "y": 740,
+            "width": 69.203125,
+            "height": 44,
+            "top": 740,
+            "right": 156.390625,
+            "bottom": 784,
+            "left": 87.1875
+          },
+          "hit": true
+        },
+        {
+          "text": "K\n闪避",
+          "rect": {
+            "x": 160.390625,
+            "y": 740,
+            "width": 69.203125,
+            "height": 44,
+            "top": 740,
+            "right": 229.59375,
+            "bottom": 784,
+            "left": 160.390625
+          },
+          "hit": true
+        },
+        {
+          "text": "F\n振刀",
+          "rect": {
+            "x": 233.59375,
+            "y": 740,
+            "width": 69.203125,
+            "height": 44,
+            "top": 740,
+            "right": 302.796875,
+            "bottom": 784,
+            "left": 233.59375
+          },
+          "hit": true
+        },
+        {
+          "text": "G\n按住防守",
+          "rect": {
+            "x": 306.796875,
+            "y": 740,
+            "width": 69.1875,
+            "height": 44,
+            "top": 740,
+            "right": 375.984375,
+            "bottom": 784,
+            "left": 306.796875
+          },
+          "hit": true
+        },
+        {
+          "text": "U\n录痕场\n就绪",
+          "rect": {
+            "x": 14,
+            "y": 788,
+            "width": 69.1875,
+            "height": 44,
+            "top": 788,
+            "right": 83.1875,
+            "bottom": 832,
+            "left": 14
+          },
+          "hit": true
+        },
+        {
+          "text": "O\n断链场\n就绪",
+          "rect": {
+            "x": 87.1875,
+            "y": 788,
+            "width": 69.203125,
+            "height": 44,
+            "top": 788,
+            "right": 156.390625,
+            "bottom": 832,
+            "left": 87.1875
+          },
+          "hit": true
+        },
+        {
+          "text": "P\n反证\n缺证",
+          "rect": {
+            "x": 160.390625,
+            "y": 788,
+            "width": 69.203125,
+            "height": 44,
+            "top": 788,
+            "right": 229.59375,
+            "bottom": 832,
+            "left": 160.390625
+          },
+          "hit": true
+        },
+        {
+          "text": "I\n终式\n能30%",
+          "rect": {
+            "x": 233.59375,
+            "y": 788,
+            "width": 69.203125,
+            "height": 44,
+            "top": 788,
+            "right": 302.796875,
+            "bottom": 832,
+            "left": 233.59375
+          },
+          "hit": true
+        },
+        {
+          "text": "L\n佯攻",
+          "rect": {
+            "x": 306.796875,
+            "y": 788,
+            "width": 69.1875,
+            "height": 44,
+            "top": 788,
+            "right": 375.984375,
+            "bottom": 832,
+            "left": 306.796875
+          },
+          "hit": true
+        },
+        {
+          "text": "↑",
+          "rect": {
+            "x": 56,
+            "y": 568,
+            "width": 44,
+            "height": 44,
+            "top": 568,
+            "right": 100,
+            "bottom": 612,
+            "left": 56
+          },
+          "hit": true
+        },
+        {
+          "text": "←",
+          "rect": {
+            "x": 7,
+            "y": 617,
+            "width": 44,
+            "height": 44,
+            "top": 617,
+            "right": 51,
+            "bottom": 661,
+            "left": 7
+          },
+          "hit": true
+        },
+        {
+          "text": "↓",
+          "rect": {
+            "x": 56,
+            "y": 617,
+            "width": 44,
+            "height": 44,
+            "top": 617,
+            "right": 100,
+            "bottom": 661,
+            "left": 56
+          },
+          "hit": true
+        },
+        {
+          "text": "→",
+          "rect": {
+            "x": 7,
+            "y": 666,
+            "width": 44,
+            "height": 44,
+            "top": 666,
+            "right": 51,
+            "bottom": 710,
+            "left": 7
+          },
+          "hit": true
+        },
+        {
+          "text": "设置",
+          "rect": {
+            "x": 289,
+            "y": 7,
+            "width": 44,
+            "height": 44,
+            "top": 7,
+            "right": 333,
+            "bottom": 51,
+            "left": 289
+          },
+          "hit": true
+        },
+        {
+          "text": "暂停",
+          "rect": {
+            "x": 336,
+            "y": 7,
+            "width": 48,
+            "height": 44,
+            "top": 7,
+            "right": 384,
+            "bottom": 51,
+            "left": 336
+          },
+          "hit": true
+        }
+      ]
+    },
+    "pRejected": {
+      "text": "没有反证凭证：先录下习惯，再在冻结预测后改变行动，让整套反制落空。",
+      "visible": true,
+      "rect": {
+        "x": 12,
+        "y": 673.40625,
+        "width": 366,
+        "height": 49.59375,
+        "top": 673.40625,
+        "right": 378,
+        "bottom": 723,
+        "left": 12
+      },
+      "scroll": 48,
+      "client": 48,
+      "font": "12px"
+    },
+    "naturalReject": {
+      "text": "反证暂未成立：预测不足：U场内同类行动至少3次、占比60%，等锁定再变招。",
+      "title": "本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。",
+      "visible": true,
+      "rect": {
+        "x": 12,
+        "y": 673.40625,
+        "width": 366,
+        "height": 49.59375,
+        "top": 673.40625,
+        "right": 378,
+        "bottom": 723,
+        "left": 12
+      },
+      "scroll": 48,
+      "client": 48,
+      "font": "12px"
+    },
+    "details": {
+      "class": "learning-shell reduced-effects learning-review",
+      "frozen": true,
+      "text": "ORACLE 如何作出反制\n\n真实行为记录\n等待U场内的真实佯攻、攻击或移动记录\n→\n频率预测\n至少3条可观测样本，主类占比达到60%\nQ-learning 选反制\n范围压制倾向 · 利用估值 · 近距离 · 持续攻击\n→\n实际结果与Q更新\n1次更新 · 实际奖励 +1.00 · Q 0.00 → +0.35\n预测百分比是记录中的行为占比，不是准确率；Q值是长期回报估计，不是概率。",
+      "button": "专注战斗视野"
+    },
+    "closed": {
+      "class": "learning-shell reduced-effects combat-focus",
+      "resumed": true
+    }
+  },
+  "844": {
+    "layout": {
+      "summary": {
+        "x": 9,
+        "y": 184,
+        "width": 220,
+        "height": 73.5,
+        "top": 184,
+        "right": 229,
+        "bottom": 257.5,
+        "left": 9
+      },
+      "timer": {
+        "x": 398,
+        "y": 8,
+        "width": 48,
+        "height": 32.796875,
+        "top": 8,
+        "right": 446,
+        "bottom": 40.796875,
+        "left": 398
+      },
+      "deck": {
+        "x": 160,
+        "y": 330,
+        "width": 524,
+        "height": 53,
+        "top": 330,
+        "right": 684,
+        "bottom": 383,
+        "left": 160
+      },
+      "threat": {
+        "x": 351.90625,
+        "y": 54,
+        "width": 140.1875,
+        "height": 37.5,
+        "top": 54,
+        "right": 492.09375,
+        "bottom": 91.5,
+        "left": 351.90625
+      },
+      "controls": [
+        {
+          "text": "H\n重击/蓄力\n长按",
+          "rect": {
+            "x": 165,
+            "y": 335,
+            "width": 70,
+            "height": 43,
+            "top": 335,
+            "right": 235,
+            "bottom": 378,
+            "left": 165
+          },
+          "hit": true
+        },
+        {
+          "text": "F\n振刀",
+          "rect": {
+            "x": 239,
+            "y": 335,
+            "width": 70,
+            "height": 43,
+            "top": 335,
+            "right": 309,
+            "bottom": 378,
+            "left": 239
+          },
+          "hit": true
+        },
+        {
+          "text": "G\n按住防守",
+          "rect": {
+            "x": 313,
+            "y": 335,
+            "width": 70,
+            "height": 43,
+            "top": 335,
+            "right": 383,
+            "bottom": 378,
+            "left": 313
+          },
+          "hit": true
+        },
+        {
+          "text": "U\n录痕场\n就绪",
+          "rect": {
+            "x": 387,
+            "y": 335,
+            "width": 70,
+            "height": 43,
+            "top": 335,
+            "right": 457,
+            "bottom": 378,
+            "left": 387
+          },
+          "hit": true
+        },
+        {
+          "text": "O\n断链场\n就绪",
+          "rect": {
+            "x": 461,
+            "y": 335,
+            "width": 70,
+            "height": 43,
+            "top": 335,
+            "right": 531,
+            "bottom": 378,
+            "left": 461
+          },
+          "hit": true
+        },
+        {
+          "text": "P\n反证\n缺证",
+          "rect": {
+            "x": 535,
+            "y": 335,
+            "width": 70,
+            "height": 43,
+            "top": 335,
+            "right": 605,
+            "bottom": 378,
+            "left": 535
+          },
+          "hit": true
+        },
+        {
+          "text": "I\n终式\n能30%",
+          "rect": {
+            "x": 609,
+            "y": 335,
+            "width": 70,
+            "height": 43,
+            "top": 335,
+            "right": 679,
+            "bottom": 378,
+            "left": 609
+          },
+          "hit": true
+        },
+        {
+          "text": "↑",
+          "rect": {
+            "x": 8,
+            "y": 271,
+            "width": 42,
+            "height": 42,
+            "top": 271,
+            "right": 50,
+            "bottom": 313,
+            "left": 8
+          },
+          "hit": true
+        },
+        {
+          "text": "←",
+          "rect": {
+            "x": 53,
+            "y": 271,
+            "width": 42,
+            "height": 42,
+            "top": 271,
+            "right": 95,
+            "bottom": 313,
+            "left": 53
+          },
+          "hit": true
+        },
+        {
+          "text": "↓",
+          "rect": {
+            "x": 8,
+            "y": 316,
+            "width": 42,
+            "height": 42,
+            "top": 316,
+            "right": 50,
+            "bottom": 358,
+            "left": 8
+          },
+          "hit": true
+        },
+        {
+          "text": "→",
+          "rect": {
+            "x": 53,
+            "y": 316,
+            "width": 42,
+            "height": 42,
+            "top": 316,
+            "right": 95,
+            "bottom": 358,
+            "left": 53
+          },
+          "hit": true
+        },
+        {
+          "text": "设置",
+          "rect": {
+            "x": 723,
+            "y": 7,
+            "width": 48,
+            "height": 44,
+            "top": 7,
+            "right": 771,
+            "bottom": 51,
+            "left": 723
+          },
+          "hit": true
+        },
+        {
+          "text": "暂停",
+          "rect": {
+            "x": 776,
+            "y": 7,
+            "width": 60,
+            "height": 44,
+            "top": 7,
+            "right": 836,
+            "bottom": 51,
+            "left": 776
+          },
+          "hit": true
+        }
+      ]
+    },
+    "pRejected": {
+      "text": "没有反证凭证：先录下习惯，再在冻结预测后改变行动，让整套反制落空。",
+      "visible": true,
+      "rect": {
+        "x": 82,
+        "y": 274.40625,
+        "width": 680,
+        "height": 35.59375,
+        "top": 274.40625,
+        "right": 762,
+        "bottom": 310,
+        "left": 82
+      },
+      "scroll": 34,
+      "client": 34,
+      "font": "14px"
+    },
+    "naturalReject": {
+      "text": "反证暂未成立：预测不足：U场内同类行动至少3次、占比60%，等锁定再变招。",
+      "title": "本轮没有形成行为预测。在U录痕区重复真实行动：至少3条记录，主类占比达到60%，再等待锁定。",
+      "visible": true,
+      "rect": {
+        "x": 82,
+        "y": 274.40625,
+        "width": 680,
+        "height": 35.59375,
+        "top": 274.40625,
+        "right": 762,
+        "bottom": 310,
+        "left": 82
+      },
+      "scroll": 34,
+      "client": 34,
+      "font": "14px"
+    },
+    "details": {
+      "class": "learning-shell reduced-effects learning-review",
+      "frozen": true,
+      "text": "ORACLE 如何作出反制\n\n真实行为记录\n等待U场内的真实佯攻、攻击或移动记录\n→\n频率预测\n至少3条可观测样本，主类占比达到60%\n→\nQ-learning 选反制\n范围压制倾向 · 利用估值 · 近距离 · 持续攻击\n→\n实际结果与Q更新\n1次更新 · 实际奖励 +1.00 · Q 0.00 → +0.35\n预测百分比是记录中的行为占比，不是准确率；Q值是长期回报估计，不是概率。",
+      "button": "专注战斗视野"
+    },
+    "closed": {
+      "class": "learning-shell reduced-effects combat-focus",
+      "resumed": true
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,211 @@
+{
+  "candidate": "alpha09",
+  "scope": "Actual successful J contact and actual naturally guarded enemy hit; wait for painted visible cue, no fixture or message injection.",
+  "cases": [
+    {
+      "width": 390,
+      "height": 844,
+      "jVisible": true,
+      "j": {
+        "tick": 27,
+        "hp": 120,
+        "kind": "attack",
+        "text": "J连段第1击 · 4",
+        "hidden": false,
+        "rect": {
+          "x": 108,
+          "y": 681.703125,
+          "width": 218,
+          "height": 28.296875,
+          "top": 681.703125,
+          "right": 326,
+          "bottom": 710,
+          "left": 108
+        },
+        "client": 26,
+        "scroll": 26,
+        "combat": [
+          {
+            "tick": 18,
+            "kind": "move-start",
+            "moveId": "light1"
+          },
+          {
+            "tick": 25,
+            "kind": "impact",
+            "moveId": "light1",
+            "hit": true,
+            "damage": 4
+          }
+        ],
+        "overlaps": []
+      },
+      "gVisible": true,
+      "g": {
+        "tick": 297,
+        "hp": 115,
+        "kind": "guard",
+        "text": "格挡 −2 · J/H反击",
+        "hidden": false,
+        "rect": {
+          "x": 108,
+          "y": 681.703125,
+          "width": 218,
+          "height": 28.296875,
+          "top": 681.703125,
+          "right": 326,
+          "bottom": 710,
+          "left": 108
+        },
+        "client": 26,
+        "scroll": 26,
+        "combat": [
+          {
+            "tick": 147,
+            "kind": "guard",
+            "enemyHitId": "1:0",
+            "damage": 3,
+            "hit": true
+          },
+          {
+            "tick": 147,
+            "kind": "hit",
+            "enemyHitId": "1:0",
+            "damage": 3
+          },
+          {
+            "tick": 147,
+            "kind": "enemy-strike",
+            "enemyHitId": "1:0",
+            "hit": true,
+            "damage": 3
+          },
+          {
+            "tick": 297,
+            "kind": "guard",
+            "enemyHitId": "2:0",
+            "damage": 2,
+            "hit": true
+          },
+          {
+            "tick": 297,
+            "kind": "hit",
+            "enemyHitId": "2:0",
+            "damage": 2
+          },
+          {
+            "tick": 297,
+            "kind": "enemy-strike",
+            "enemyHitId": "2:0",
+            "hit": true,
+            "damage": 2
+          }
+        ],
+        "overlaps": []
+      }
+    },
+    {
+      "width": 390,
+      "height": 667,
+      "jVisible": true,
+      "j": {
+        "tick": 15,
+        "hp": 120,
+        "kind": "attack",
+        "text": "J连段第1击 · 4",
+        "hidden": false,
+        "rect": {
+          "x": 105,
+          "y": 515.703125,
+          "width": 120,
+          "height": 28.296875,
+          "top": 515.703125,
+          "right": 225,
+          "bottom": 544,
+          "left": 105
+        },
+        "client": 26,
+        "scroll": 26,
+        "combat": [
+          {
+            "tick": 7,
+            "kind": "move-start",
+            "moveId": "light1"
+          },
+          {
+            "tick": 14,
+            "kind": "impact",
+            "moveId": "light1",
+            "hit": true,
+            "damage": 4
+          }
+        ],
+        "overlaps": []
+      },
+      "gVisible": true,
+      "g": {
+        "tick": 302,
+        "hp": 115,
+        "kind": "guard",
+        "text": "格挡 −2 · J/H反击",
+        "hidden": false,
+        "rect": {
+          "x": 105,
+          "y": 515.703125,
+          "width": 120,
+          "height": 28.296875,
+          "top": 515.703125,
+          "right": 225,
+          "bottom": 544,
+          "left": 105
+        },
+        "client": 26,
+        "scroll": 26,
+        "combat": [
+          {
+            "tick": 147,
+            "kind": "guard",
+            "enemyHitId": "1:0",
+            "damage": 3,
+            "hit": true
+          },
+          {
+            "tick": 147,
+            "kind": "hit",
+            "enemyHitId": "1:0",
+            "damage": 3
+          },
+          {
+            "tick": 147,
+            "kind": "enemy-strike",
+            "enemyHitId": "1:0",
+            "hit": true,
+            "damage": 3
+          },
+          {
+            "tick": 297,
+            "kind": "guard",
+            "enemyHitId": "2:0",
+            "damage": 2,
+            "hit": true
+          },
+          {
+            "tick": 297,
+            "kind": "hit",
+            "enemyHitId": "2:0",
+            "damage": 2
+          },
+          {
+            "tick": 297,
+            "kind": "enemy-strike",
+            "enemyHitId": "2:0",
+            "hit": true,
+            "damage": 2
+          }
+        ],
+        "overlaps": []
+      }
+    }
+  ],
+  "errors": []
+}

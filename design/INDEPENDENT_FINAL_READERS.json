@@ -1,0 +1,118 @@
+{
+  "detailsOpen": {
+    "frozen": true,
+    "clock": "179.6",
+    "details": true,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "detailsEsc": {
+    "frozen": false,
+    "clock": "179.3",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "detailThenSetting": {
+    "frozen": true,
+    "clock": "179.8",
+    "details": true,
+    "settings": true,
+    "review": false,
+    "overlay": false
+  },
+  "detailClosedFirst": {
+    "frozen": true,
+    "clock": "179.8",
+    "details": false,
+    "settings": true,
+    "review": false,
+    "overlay": false
+  },
+  "settingLastClosed": {
+    "frozen": false,
+    "clock": "179.4",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "nestedSettingClosedFirst": {
+    "frozen": true,
+    "clock": "179.8",
+    "details": true,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "nestedDetailsClosedLast": {
+    "frozen": false,
+    "clock": "179.4",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "settingThenDetail": {
+    "frozen": true,
+    "clock": "179.7",
+    "details": false,
+    "settings": true,
+    "review": false,
+    "overlay": true
+  },
+  "detailsUnavailableAfterSetting": true,
+  "settingClosedFirst": {
+    "frozen": false,
+    "clock": "179.4",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "detailsUnavailableAfterManualPause": true,
+  "manualPauseSurvives": {
+    "frozen": true,
+    "clock": "179.8",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": true
+  },
+  "manualResume": {
+    "frozen": false,
+    "clock": "179.4",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "detailsToReview": {
+    "frozen": true,
+    "clock": "179.8",
+    "details": false,
+    "settings": false,
+    "review": true,
+    "overlay": false
+  },
+  "reviewEsc": {
+    "frozen": false,
+    "clock": "179.4",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "restart": {
+    "frozen": false,
+    "clock": "179.7",
+    "details": false,
+    "settings": false,
+    "review": false,
+    "overlay": false
+  },
+  "errors": [],
+  "passed": true
+}

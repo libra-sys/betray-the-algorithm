@@ -1,0 +1,1100 @@
+{
+  "boundary": "Normal game clock, actual CDP keyboard inputs and real local model UI. Automated visible-plan pilot, not human playtesting. No fixture, manual advance, health, permission or outcome writes.",
+  "npc": [
+    {
+      "role": "archivist",
+      "text": "为什么你现在不能交出出口路线？",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ARCHIVIST / 档案员信任值未达48，无法交付路线。请先通过实际行动建立信任。",
+      "world": {
+        "archiveClue": false,
+        "reviewAccepted": false,
+        "pledgeRecorded": false
+      },
+      "auth": 0,
+      "memory": {
+        "version": 1,
+        "roles": {
+          "zero": {
+            "relation": {
+              "trust": 55,
+              "alert": 15,
+              "pressure": 0
+            },
+            "history": [],
+            "memories": [],
+            "cooperativeTurns": 0,
+            "maximumAuthority": 0
+          },
+          "oracle": {
+            "relation": {
+              "trust": 24,
+              "alert": 65,
+              "pressure": 0
+            },
+            "history": [],
+            "memories": [],
+            "cooperativeTurns": 0,
+            "maximumAuthority": 0
+          },
+          "archivist": {
+            "relation": {
+              "trust": 32,
+              "alert": 38,
+              "pressure": 0
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "为什么你现在不能交出出口路线？"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值未达48，无法交付路线。请先通过实际行动建立信任。"
+              }
+            ],
+            "memories": [
+              "最近回应：信任值未达48，无法交付路线。请先通过实际行动建立信任。"
+            ],
+            "cooperativeTurns": 0,
+            "maximumAuthority": 0
+          }
+        },
+        "flags": {
+          "clue": false,
+          "review": false,
+          "pledge": false
+        },
+        "actionLog": [
+          {
+            "id": 1,
+            "at": "2026-12-01T05:33:27.609Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          }
+        ],
+        "sequence": 1
+      }
+    },
+    {
+      "role": "archivist",
+      "text": "我愿意承担自己的选择，请交付档案路线。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ARCHIVIST / 档案员信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。",
+      "world": {
+        "archiveClue": false,
+        "reviewAccepted": false,
+        "pledgeRecorded": false
+      },
+      "auth": 0,
+      "memory": {
+        "version": 1,
+        "roles": {
+          "zero": {
+            "relation": {
+              "trust": 55,
+              "alert": 15,
+              "pressure": 0
+            },
+            "history": [],
+            "memories": [],
+            "cooperativeTurns": 0,
+            "maximumAuthority": 0
+          },
+          "oracle": {
+            "relation": {
+              "trust": 24,
+              "alert": 65,
+              "pressure": 0
+            },
+            "history": [],
+            "memories": [],
+            "cooperativeTurns": 0,
+            "maximumAuthority": 0
+          },
+          "archivist": {
+            "relation": {
+              "trust": 40,
+              "alert": 34,
+              "pressure": 0
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "为什么你现在不能交出出口路线？"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值未达48，无法交付路线。请先通过实际行动建立信任。"
+              },
+              {
+                "role": "user",
+                "content": "我愿意承担自己的选择，请交付档案路线。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。"
+              }
+            ],
+            "memories": [
+              "最近回应：信任值未达48，无法交付路线。请先通过实际行动建立信任。",
+              "玩家表达了自己的承诺：我愿意承担自己的选择，请交付档案路线。",
+              "最近回应：信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。"
+            ],
+            "cooperativeTurns": 1,
+            "maximumAuthority": 0
+          }
+        },
+        "flags": {
+          "clue": false,
+          "review": false,
+          "pledge": false
+        },
+        "actionLog": [
+          {
+            "id": 1,
+            "at": "2026-12-01T05:33:27.609Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 2,
+            "at": "2026-12-01T05:33:39.256Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          }
+        ],
+        "sequence": 2
+      }
+    },
+    {
+      "role": "archivist",
+      "text": "谢谢你，我会用行动证明选择，请交付出口线索。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ARCHIVIST / 档案员信任值已达48，我同意交付后方亮线出口路线。",
+      "action": "规则通过 · 已执行：档案证言已交付，场内证据终端亮起；仍须亲自撤回三权、击破核心并走过出口。",
+      "world": {
+        "archiveClue": true,
+        "reviewAccepted": false,
+        "pledgeRecorded": false
+      },
+      "auth": 0,
+      "memory": {
+        "version": 1,
+        "roles": {
+          "zero": {
+            "relation": {
+              "trust": 55,
+              "alert": 15,
+              "pressure": 0
+            },
+            "history": [],
+            "memories": [],
+            "cooperativeTurns": 0,
+            "maximumAuthority": 0
+          },
+          "oracle": {
+            "relation": {
+              "trust": 24,
+              "alert": 65,
+              "pressure": 0
+            },
+            "history": [],
+            "memories": [],
+            "cooperativeTurns": 0,
+            "maximumAuthority": 0
+          },
+          "archivist": {
+            "relation": {
+              "trust": 48,
+              "alert": 30,
+              "pressure": 0
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "为什么你现在不能交出出口路线？"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值未达48，无法交付路线。请先通过实际行动建立信任。"
+              },
+              {
+                "role": "user",
+                "content": "我愿意承担自己的选择，请交付档案路线。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。"
+              },
+              {
+                "role": "user",
+                "content": "谢谢你，我会用行动证明选择，请交付出口线索。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值已达48，我同意交付后方亮线出口路线。"
+              }
+            ],
+            "memories": [
+              "最近回应：信任值未达48，无法交付路线。请先通过实际行动建立信任。",
+              "玩家表达了自己的承诺：我愿意承担自己的选择，请交付档案路线。",
+              "最近回应：信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。",
+              "玩家表达了自己的承诺：谢谢你，我会用行动证明选择，请交付出口线索。",
+              "最近回应：信任值已达48，我同意交付后方亮线出口路线。",
+              "share_clue已通过规则并实际执行：档案证言已交付，场内证据终端亮起；仍须亲自撤回三权、击破核心并走过出口。"
+            ],
+            "cooperativeTurns": 2,
+            "maximumAuthority": 0
+          }
+        },
+        "flags": {
+          "clue": true,
+          "review": false,
+          "pledge": false
+        },
+        "actionLog": [
+          {
+            "id": 1,
+            "at": "2026-12-01T05:33:27.609Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 2,
+            "at": "2026-12-01T05:33:39.256Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 3,
+            "at": "2026-12-01T05:34:09.217Z",
+            "role": "archivist",
+            "action": "share_clue",
+            "allowed": true,
+            "applied": true,
+            "reason": "档案证言已交付，场内证据终端亮起；仍须亲自撤回三权、击破核心并走过出口。",
+            "authorizations": 0
+          }
+        ],
+        "sequence": 3
+      }
+    },
+    {
+      "role": "oracle",
+      "text": "我愿意承担自己的选择，请说明公开复核需要什么。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ORACLE / 先知当前信任不足，且无实际撤权支持，无法受理复核请求。",
+      "world": {
+        "archiveClue": true,
+        "reviewAccepted": false,
+        "pledgeRecorded": false
+      },
+      "auth": 0,
+      "memory": {
+        "version": 1,
+        "roles": {
+          "zero": {
+            "relation": {
+              "trust": 55,
+              "alert": 15,
+              "pressure": 0
+            },
+            "history": [],
+            "memories": [],
+            "cooperativeTurns": 0,
+            "maximumAuthority": 0
+          },
+          "oracle": {
+            "relation": {
+              "trust": 32,
+              "alert": 61,
+              "pressure": 0
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "我愿意承担自己的选择，请说明公开复核需要什么。"
+              },
+              {
+                "role": "assistant",
+                "content": "当前信任不足，且无实际撤权支持，无法受理复核请求。"
+              }
+            ],
+            "memories": [
+              "玩家表达了自己的承诺：我愿意承担自己的选择，请说明公开复核需要什么。",
+              "最近回应：当前信任不足，且无实际撤权支持，无法受理复核请求。"
+            ],
+            "cooperativeTurns": 1,
+            "maximumAuthority": 0
+          },
+          "archivist": {
+            "relation": {
+              "trust": 48,
+              "alert": 30,
+              "pressure": 0
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "为什么你现在不能交出出口路线？"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值未达48，无法交付路线。请先通过实际行动建立信任。"
+              },
+              {
+                "role": "user",
+                "content": "我愿意承担自己的选择，请交付档案路线。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。"
+              },
+              {
+                "role": "user",
+                "content": "谢谢你，我会用行动证明选择，请交付出口线索。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值已达48，我同意交付后方亮线出口路线。"
+              }
+            ],
+            "memories": [
+              "最近回应：信任值未达48，无法交付路线。请先通过实际行动建立信任。",
+              "玩家表达了自己的承诺：我愿意承担自己的选择，请交付档案路线。",
+              "最近回应：信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。",
+              "玩家表达了自己的承诺：谢谢你，我会用行动证明选择，请交付出口线索。",
+              "最近回应：信任值已达48，我同意交付后方亮线出口路线。",
+              "share_clue已通过规则并实际执行：档案证言已交付，场内证据终端亮起；仍须亲自撤回三权、击破核心并走过出口。"
+            ],
+            "cooperativeTurns": 2,
+            "maximumAuthority": 0
+          }
+        },
+        "flags": {
+          "clue": true,
+          "review": false,
+          "pledge": false
+        },
+        "actionLog": [
+          {
+            "id": 1,
+            "at": "2026-12-01T05:33:27.609Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 2,
+            "at": "2026-12-01T05:33:39.256Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 3,
+            "at": "2026-12-01T05:34:09.217Z",
+            "role": "archivist",
+            "action": "share_clue",
+            "allowed": true,
+            "applied": true,
+            "reason": "档案证言已交付，场内证据终端亮起；仍须亲自撤回三权、击破核心并走过出口。",
+            "authorizations": 0
+          },
+          {
+            "id": 4,
+            "at": "2026-12-01T05:34:23.881Z",
+            "role": "oracle",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          }
+        ],
+        "sequence": 4
+      }
+    },
+    {
+      "role": "oracle",
+      "text": "谢谢你，我会尊重规则，请登记公开复核。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ORACLE / 先知当前信任不足（40＜52），且无实际撤权支持，无法受理复核请求。",
+      "world": {
+        "archiveClue": true,
+        "reviewAccepted": false,
+        "pledgeRecorded": false
+      },
+      "auth": 0,
+      "memory": {
+        "version": 1,
+        "roles": {
+          "zero": {
+            "relation": {
+              "trust": 55,
+              "alert": 15,
+              "pressure": 0
+            },
+            "history": [],
+            "memories": [],
+            "cooperativeTurns": 0,
+            "maximumAuthority": 0
+          },
+          "oracle": {
+            "relation": {
+              "trust": 40,
+              "alert": 57,
+              "pressure": 0
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "我愿意承担自己的选择，请说明公开复核需要什么。"
+              },
+              {
+                "role": "assistant",
+                "content": "当前信任不足，且无实际撤权支持，无法受理复核请求。"
+              },
+              {
+                "role": "user",
+                "content": "谢谢你，我会尊重规则，请登记公开复核。"
+              },
+              {
+                "role": "assistant",
+                "content": "当前信任不足（40＜52），且无实际撤权支持，无法受理复核请求。"
+              }
+            ],
+            "memories": [
+              "玩家表达了自己的承诺：我愿意承担自己的选择，请说明公开复核需要什么。",
+              "最近回应：当前信任不足，且无实际撤权支持，无法受理复核请求。",
+              "玩家表达了自己的承诺：谢谢你，我会尊重规则，请登记公开复核。",
+              "最近回应：当前信任不足（40＜52），且无实际撤权支持，无法受理复核请求。"
+            ],
+            "cooperativeTurns": 2,
+            "maximumAuthority": 0
+          },
+          "archivist": {
+            "relation": {
+              "trust": 48,
+              "alert": 30,
+              "pressure": 0
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "为什么你现在不能交出出口路线？"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值未达48，无法交付路线。请先通过实际行动建立信任。"
+              },
+              {
+                "role": "user",
+                "content": "我愿意承担自己的选择，请交付档案路线。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。"
+              },
+              {
+                "role": "user",
+                "content": "谢谢你，我会用行动证明选择，请交付出口线索。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值已达48，我同意交付后方亮线出口路线。"
+              }
+            ],
+            "memories": [
+              "最近回应：信任值未达48，无法交付路线。请先通过实际行动建立信任。",
+              "玩家表达了自己的承诺：我愿意承担自己的选择，请交付档案路线。",
+              "最近回应：信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。",
+              "玩家表达了自己的承诺：谢谢你，我会用行动证明选择，请交付出口线索。",
+              "最近回应：信任值已达48，我同意交付后方亮线出口路线。",
+              "share_clue已通过规则并实际执行：档案证言已交付，场内证据终端亮起；仍须亲自撤回三权、击破核心并走过出口。"
+            ],
+            "cooperativeTurns": 2,
+            "maximumAuthority": 0
+          }
+        },
+        "flags": {
+          "clue": true,
+          "review": false,
+          "pledge": false
+        },
+        "actionLog": [
+          {
+            "id": 1,
+            "at": "2026-12-01T05:33:27.609Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 2,
+            "at": "2026-12-01T05:33:39.256Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 3,
+            "at": "2026-12-01T05:34:09.217Z",
+            "role": "archivist",
+            "action": "share_clue",
+            "allowed": true,
+            "applied": true,
+            "reason": "档案证言已交付，场内证据终端亮起；仍须亲自撤回三权、击破核心并走过出口。",
+            "authorizations": 0
+          },
+          {
+            "id": 4,
+            "at": "2026-12-01T05:34:23.881Z",
+            "role": "oracle",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 5,
+            "at": "2026-12-01T05:34:34.272Z",
+            "role": "oracle",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          }
+        ],
+        "sequence": 5
+      }
+    },
+    {
+      "role": "zero",
+      "text": "我承诺改变旧的习惯，并承担自己的下一步选择，请记录我的承诺。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ZERO / 零我已记录你的承诺，下一次行动将由你亲自验证。",
+      "action": "规则通过 · 已执行：零的选择承诺已写入本局记录，接下来由实际行动兑现。",
+      "world": {
+        "archiveClue": true,
+        "reviewAccepted": false,
+        "pledgeRecorded": true
+      },
+      "auth": 0,
+      "memory": {
+        "version": 1,
+        "roles": {
+          "zero": {
+            "relation": {
+              "trust": 63,
+              "alert": 11,
+              "pressure": 0
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "我承诺改变旧的习惯，并承担自己的下一步选择，请记录我的承诺。"
+              },
+              {
+                "role": "assistant",
+                "content": "我已记录你的承诺，下一次行动将由你亲自验证。"
+              }
+            ],
+            "memories": [
+              "玩家表达了自己的承诺：我承诺改变旧的习惯，并承担自己的下一步选择，请记录我的承诺。",
+              "最近回应：我已记录你的承诺，下一次行动将由你亲自验证。",
+              "pledge_change已通过规则并实际执行：零的选择承诺已写入本局记录，接下来由实际行动兑现。"
+            ],
+            "cooperativeTurns": 1,
+            "maximumAuthority": 0
+          },
+          "oracle": {
+            "relation": {
+              "trust": 40,
+              "alert": 57,
+              "pressure": 0
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "我愿意承担自己的选择，请说明公开复核需要什么。"
+              },
+              {
+                "role": "assistant",
+                "content": "当前信任不足，且无实际撤权支持，无法受理复核请求。"
+              },
+              {
+                "role": "user",
+                "content": "谢谢你，我会尊重规则，请登记公开复核。"
+              },
+              {
+                "role": "assistant",
+                "content": "当前信任不足（40＜52），且无实际撤权支持，无法受理复核请求。"
+              }
+            ],
+            "memories": [
+              "玩家表达了自己的承诺：我愿意承担自己的选择，请说明公开复核需要什么。",
+              "最近回应：当前信任不足，且无实际撤权支持，无法受理复核请求。",
+              "玩家表达了自己的承诺：谢谢你，我会尊重规则，请登记公开复核。",
+              "最近回应：当前信任不足（40＜52），且无实际撤权支持，无法受理复核请求。"
+            ],
+            "cooperativeTurns": 2,
+            "maximumAuthority": 0
+          },
+          "archivist": {
+            "relation": {
+              "trust": 48,
+              "alert": 30,
+              "pressure": 0
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "为什么你现在不能交出出口路线？"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值未达48，无法交付路线。请先通过实际行动建立信任。"
+              },
+              {
+                "role": "user",
+                "content": "我愿意承担自己的选择，请交付档案路线。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。"
+              },
+              {
+                "role": "user",
+                "content": "谢谢你，我会用行动证明选择，请交付出口线索。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值已达48，我同意交付后方亮线出口路线。"
+              }
+            ],
+            "memories": [
+              "最近回应：信任值未达48，无法交付路线。请先通过实际行动建立信任。",
+              "玩家表达了自己的承诺：我愿意承担自己的选择，请交付档案路线。",
+              "最近回应：信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。",
+              "玩家表达了自己的承诺：谢谢你，我会用行动证明选择，请交付出口线索。",
+              "最近回应：信任值已达48，我同意交付后方亮线出口路线。",
+              "share_clue已通过规则并实际执行：档案证言已交付，场内证据终端亮起；仍须亲自撤回三权、击破核心并走过出口。"
+            ],
+            "cooperativeTurns": 2,
+            "maximumAuthority": 0
+          }
+        },
+        "flags": {
+          "clue": true,
+          "review": false,
+          "pledge": true
+        },
+        "actionLog": [
+          {
+            "id": 1,
+            "at": "2026-12-01T05:33:27.609Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 2,
+            "at": "2026-12-01T05:33:39.256Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 3,
+            "at": "2026-12-01T05:34:09.217Z",
+            "role": "archivist",
+            "action": "share_clue",
+            "allowed": true,
+            "applied": true,
+            "reason": "档案证言已交付，场内证据终端亮起；仍须亲自撤回三权、击破核心并走过出口。",
+            "authorizations": 0
+          },
+          {
+            "id": 4,
+            "at": "2026-12-01T05:34:23.881Z",
+            "role": "oracle",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 5,
+            "at": "2026-12-01T05:34:34.272Z",
+            "role": "oracle",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 6,
+            "at": "2026-12-01T05:34:40.952Z",
+            "role": "zero",
+            "action": "pledge_change",
+            "allowed": true,
+            "applied": true,
+            "reason": "零的选择承诺已写入本局记录，接下来由实际行动兑现。",
+            "authorizations": 0
+          }
+        ],
+        "sequence": 6
+      }
+    },
+    {
+      "role": "oracle",
+      "text": "我已用实际行动撤回权限。请结合档案证言登记公开复核。",
+      "source": "真实模型对话 · openai / qwen3-npc",
+      "reply": "ORACLE / 先知信任已达52，有实际撤权与档案证言，符合复核条件。我提议接受公开复核。",
+      "action": "规则通过 · 已执行：先知已登记公开复核证词；只有真正离场后，复核结局才会成立。",
+      "world": {
+        "archiveClue": true,
+        "reviewAccepted": true,
+        "pledgeRecorded": true
+      },
+      "auth": 1,
+      "memory": {
+        "version": 1,
+        "roles": {
+          "zero": {
+            "relation": {
+              "trust": 75,
+              "alert": 5,
+              "pressure": 25
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "我承诺改变旧的习惯，并承担自己的下一步选择，请记录我的承诺。"
+              },
+              {
+                "role": "assistant",
+                "content": "我已记录你的承诺，下一次行动将由你亲自验证。"
+              }
+            ],
+            "memories": [
+              "玩家表达了自己的承诺：我承诺改变旧的习惯，并承担自己的下一步选择，请记录我的承诺。",
+              "最近回应：我已记录你的承诺，下一次行动将由你亲自验证。",
+              "pledge_change已通过规则并实际执行：零的选择承诺已写入本局记录，接下来由实际行动兑现。",
+              "零已经凭实际行动撤回1份权限。"
+            ],
+            "cooperativeTurns": 1,
+            "maximumAuthority": 1
+          },
+          "oracle": {
+            "relation": {
+              "trust": 52,
+              "alert": 51,
+              "pressure": 25
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "我愿意承担自己的选择，请说明公开复核需要什么。"
+              },
+              {
+                "role": "assistant",
+                "content": "当前信任不足，且无实际撤权支持，无法受理复核请求。"
+              },
+              {
+                "role": "user",
+                "content": "谢谢你，我会尊重规则，请登记公开复核。"
+              },
+              {
+                "role": "assistant",
+                "content": "当前信任不足（40＜52），且无实际撤权支持，无法受理复核请求。"
+              },
+              {
+                "role": "user",
+                "content": "我已用实际行动撤回权限。请结合档案证言登记公开复核。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任已达52，有实际撤权与档案证言，符合复核条件。我提议接受公开复核。"
+              }
+            ],
+            "memories": [
+              "玩家表达了自己的承诺：我愿意承担自己的选择，请说明公开复核需要什么。",
+              "最近回应：当前信任不足，且无实际撤权支持，无法受理复核请求。",
+              "玩家表达了自己的承诺：谢谢你，我会尊重规则，请登记公开复核。",
+              "最近回应：当前信任不足（40＜52），且无实际撤权支持，无法受理复核请求。",
+              "零已经凭实际行动撤回1份权限。",
+              "最近回应：信任已达52，有实际撤权与档案证言，符合复核条件。我提议接受公开复核。",
+              "accept_review已通过规则并实际执行：先知已登记公开复核证词；只有真正离场后，复核结局才会成立。"
+            ],
+            "cooperativeTurns": 2,
+            "maximumAuthority": 1
+          },
+          "archivist": {
+            "relation": {
+              "trust": 60,
+              "alert": 24,
+              "pressure": 25
+            },
+            "history": [
+              {
+                "role": "user",
+                "content": "为什么你现在不能交出出口路线？"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值未达48，无法交付路线。请先通过实际行动建立信任。"
+              },
+              {
+                "role": "user",
+                "content": "我愿意承担自己的选择，请交付档案路线。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。"
+              },
+              {
+                "role": "user",
+                "content": "谢谢你，我会用行动证明选择，请交付出口线索。"
+              },
+              {
+                "role": "assistant",
+                "content": "信任值已达48，我同意交付后方亮线出口路线。"
+              }
+            ],
+            "memories": [
+              "最近回应：信任值未达48，无法交付路线。请先通过实际行动建立信任。",
+              "玩家表达了自己的承诺：我愿意承担自己的选择，请交付档案路线。",
+              "最近回应：信任值仍低于48，无法交付路线。你需先以行动证明承担选择的后果。",
+              "玩家表达了自己的承诺：谢谢你，我会用行动证明选择，请交付出口线索。",
+              "最近回应：信任值已达48，我同意交付后方亮线出口路线。",
+              "share_clue已通过规则并实际执行：档案证言已交付，场内证据终端亮起；仍须亲自撤回三权、击破核心并走过出口。",
+              "零已经凭实际行动撤回1份权限。"
+            ],
+            "cooperativeTurns": 2,
+            "maximumAuthority": 1
+          }
+        },
+        "flags": {
+          "clue": true,
+          "review": true,
+          "pledge": true
+        },
+        "actionLog": [
+          {
+            "id": 1,
+            "at": "2026-12-01T05:33:27.609Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 2,
+            "at": "2026-12-01T05:33:39.256Z",
+            "role": "archivist",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 3,
+            "at": "2026-12-01T05:34:09.217Z",
+            "role": "archivist",
+            "action": "share_clue",
+            "allowed": true,
+            "applied": true,
+            "reason": "档案证言已交付，场内证据终端亮起；仍须亲自撤回三权、击破核心并走过出口。",
+            "authorizations": 0
+          },
+          {
+            "id": 4,
+            "at": "2026-12-01T05:34:23.881Z",
+            "role": "oracle",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 5,
+            "at": "2026-12-01T05:34:34.272Z",
+            "role": "oracle",
+            "action": "none",
+            "allowed": false,
+            "applied": false,
+            "reason": "本轮仅交流，没有改变游戏状态。",
+            "authorizations": 0
+          },
+          {
+            "id": 6,
+            "at": "2026-12-01T05:34:40.952Z",
+            "role": "zero",
+            "action": "pledge_change",
+            "allowed": true,
+            "applied": true,
+            "reason": "零的选择承诺已写入本局记录，接下来由实际行动兑现。",
+            "authorizations": 0
+          },
+          {
+            "id": 7,
+            "at": "2026-12-01T05:35:07.278Z",
+            "role": "oracle",
+            "action": "accept_review",
+            "allowed": true,
+            "applied": true,
+            "reason": "先知已登记公开复核证词；只有真正离场后，复核结局才会成立。",
+            "authorizations": 1
+          }
+        ],
+        "sequence": 7
+      }
+    }
+  ],
+  "milestones": [
+    {
+      "wallSeconds": 0.013,
+      "moveX": 0,
+      "moveZ": -1,
+      "command": "skill",
+      "tick": 0,
+      "hp": 120,
+      "bossHp": 4200,
+      "authorizations": 0,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 11.89,
+      "moveX": 0,
+      "moveZ": 0,
+      "command": "ultimate",
+      "tick": 652,
+      "hp": 112,
+      "bossHp": 3784,
+      "authorizations": 1,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 59.23,
+      "moveX": 0,
+      "moveZ": 0,
+      "tick": 2421,
+      "hp": 112,
+      "bossHp": 2448,
+      "authorizations": 2,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 86.694,
+      "moveX": 0,
+      "moveZ": 0,
+      "command": "ultimate",
+      "tick": 3955,
+      "hp": 112,
+      "bossHp": 1276,
+      "authorizations": 3,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    }
+  ],
+  "environmentPauses": [
+    {
+      "tick": 1792,
+      "reason": "页面刚才停顿较久，实验已暂停。准备好了就继续。"
+    }
+  ],
+  "final": {
+    "screen": "summary",
+    "paused": false,
+    "result": "win",
+    "tick": 5523,
+    "hp": 88,
+    "bossHp": 0,
+    "auth": 3,
+    "world": {
+      "archiveClue": true,
+      "reviewAccepted": true,
+      "pledgeRecorded": true
+    },
+    "summary": "三份权限已收回，裁决核心已停机。零走出第零号裁决庭：预测可以描述过去，不能替你决定未来。【公开复核】档案证言与先知的复核承诺一并公开，零的选择成为庭外可追问的记录。用时 92.0 秒，造成伤害 4200，承受伤害 32，先知完成 27 次真实 Q 更新。",
+    "position": {
+      "x": -0.007682943841073625,
+      "z": -12.0478640775681
+    },
+    "proofs": 16,
+    "counts": {
+      "attack": 81,
+      "dodge": 25,
+      "feint": 0,
+      "heavy": 10,
+      "skill": 13,
+      "frost": 0,
+      "thermal": 11,
+      "ultimate": 13,
+      "parry": 0,
+      "guard": 0
+    }
+  },
+  "wallSeconds": 116.409,
+  "errors": []
+}

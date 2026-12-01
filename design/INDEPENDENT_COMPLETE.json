@@ -1,0 +1,694 @@
+{
+  "result": {
+    "result": "win",
+    "tick": 6198,
+    "hp": 108,
+    "boss": 0,
+    "auth": 3,
+    "position": {
+      "x": -0.3048428851526198,
+      "z": -8.043664979393322
+    },
+    "audio": {
+      "state": "suspended",
+      "scene": "core-break",
+      "paused": false,
+      "activeVoices": 0,
+      "musicVoices": 0,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "history": [
+      {
+        "tick": 227,
+        "auth": 1,
+        "hp": 120,
+        "boss": 3959
+      },
+      {
+        "tick": 2486,
+        "auth": 2,
+        "hp": 120,
+        "boss": 2362
+      },
+      {
+        "tick": 4184,
+        "auth": 3,
+        "hp": 108,
+        "boss": 963
+      }
+    ]
+  },
+  "final": "不可泛化 · 主线结算\n\n判决已撤销。\n\n三份权限已收回，裁决核心已停机。零走出第零号裁决庭：预测可以描述过去，不能替你决定未来。用时 103.3 秒，造成伤害 4200，承受伤害 12，先知完成 31 次真实 Q 更新。\n\n零的选择由真实行动、锁定预测和成功反证共同决定；本次只证明模型有明确的情境边界。\n\n录痕证据 0 条 · 反证凭证 0 张 · 授权 3/3\n用时 103.3秒 · 造成伤害 4200 · 承受伤害 12\n重新挑战主线 ↻\n返回入口",
+  "trace": [
+    {
+      "name": "resolve",
+      "tick": 147,
+      "before": 0,
+      "after": 0,
+      "result": {
+        "id": "proof-1",
+        "planId": 1,
+        "issuedAt": 147,
+        "expiresAt": 1047,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": 1
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 227,
+      "before": 0,
+      "after": 1,
+      "result": [
+        {
+          "id": "proof-1",
+          "planId": 1,
+          "issuedAt": 147,
+          "expiresAt": 1047,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": 1
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 485,
+      "before": 1,
+      "after": 1,
+      "result": {
+        "id": "proof-2",
+        "planId": 2,
+        "issuedAt": 485,
+        "expiresAt": 1385,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 552,
+      "before": 1,
+      "after": 1,
+      "result": [
+        {
+          "id": "proof-2",
+          "planId": 2,
+          "issuedAt": 485,
+          "expiresAt": 1385,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 629,
+      "before": 1,
+      "after": 1,
+      "result": {
+        "id": "proof-3",
+        "planId": 3,
+        "issuedAt": 629,
+        "expiresAt": 1529,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "resolve",
+      "tick": 807,
+      "before": 1,
+      "after": 1,
+      "result": {
+        "id": "proof-4",
+        "planId": 4,
+        "issuedAt": 807,
+        "expiresAt": 1707,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 874,
+      "before": 1,
+      "after": 1,
+      "result": [
+        {
+          "id": "proof-3",
+          "planId": 3,
+          "issuedAt": 629,
+          "expiresAt": 1529,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 931,
+      "before": 1,
+      "after": 1,
+      "result": [
+        {
+          "id": "proof-4",
+          "planId": 4,
+          "issuedAt": 807,
+          "expiresAt": 1707,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 1132,
+      "before": 1,
+      "after": 1,
+      "result": {
+        "id": "proof-5",
+        "planId": 5,
+        "issuedAt": 1132,
+        "expiresAt": 2032,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 1200,
+      "before": 1,
+      "after": 1,
+      "result": [
+        {
+          "id": "proof-5",
+          "planId": 5,
+          "issuedAt": 1132,
+          "expiresAt": 2032,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 1312,
+      "before": 1,
+      "after": 1,
+      "result": {
+        "id": "proof-6",
+        "planId": 6,
+        "issuedAt": 1312,
+        "expiresAt": 2212,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "resolve",
+      "tick": 1455,
+      "before": 1,
+      "after": 1,
+      "result": {
+        "id": "proof-7",
+        "planId": 7,
+        "issuedAt": 1455,
+        "expiresAt": 2355,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 1502,
+      "before": 1,
+      "after": 1,
+      "result": [
+        {
+          "id": "proof-6",
+          "planId": 6,
+          "issuedAt": 1312,
+          "expiresAt": 2212,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 1694,
+      "before": 1,
+      "after": 1,
+      "result": [
+        {
+          "id": "proof-7",
+          "planId": 7,
+          "issuedAt": 1455,
+          "expiresAt": 2355,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 1724,
+      "before": 1,
+      "after": 1,
+      "result": {
+        "id": "proof-8",
+        "planId": 8,
+        "issuedAt": 1724,
+        "expiresAt": 2624,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 1800,
+      "before": 1,
+      "after": 1,
+      "result": [
+        {
+          "id": "proof-8",
+          "planId": 8,
+          "issuedAt": 1724,
+          "expiresAt": 2624,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 1904,
+      "before": 1,
+      "after": 1,
+      "result": {
+        "id": "proof-9",
+        "planId": 9,
+        "issuedAt": 1904,
+        "expiresAt": 2804,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 2004,
+      "before": 1,
+      "after": 1,
+      "result": [
+        {
+          "id": "proof-9",
+          "planId": 9,
+          "issuedAt": 1904,
+          "expiresAt": 2804,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 2181,
+      "before": 1,
+      "after": 1,
+      "result": {
+        "id": "proof-10",
+        "planId": 10,
+        "issuedAt": 2181,
+        "expiresAt": 3081,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": 2
+      }
+    },
+    {
+      "name": "resolve",
+      "tick": 2378,
+      "before": 1,
+      "after": 1,
+      "result": {
+        "id": "proof-11",
+        "planId": 11,
+        "issuedAt": 2378,
+        "expiresAt": 3278,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": 2
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 2486,
+      "before": 1,
+      "after": 2,
+      "result": [
+        {
+          "id": "proof-10",
+          "planId": 10,
+          "issuedAt": 2181,
+          "expiresAt": 3081,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": 2
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 2699,
+      "before": 2,
+      "after": 2,
+      "result": {
+        "id": "proof-12",
+        "planId": 12,
+        "issuedAt": 2699,
+        "expiresAt": 3599,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 2727,
+      "before": 2,
+      "after": 2,
+      "result": [
+        {
+          "id": "proof-11",
+          "planId": 11,
+          "issuedAt": 2378,
+          "expiresAt": 3278,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": 2
+        }
+      ]
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 2784,
+      "before": 2,
+      "after": 2,
+      "result": [
+        {
+          "id": "proof-12",
+          "planId": 12,
+          "issuedAt": 2699,
+          "expiresAt": 3599,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 2879,
+      "before": 2,
+      "after": 2,
+      "result": {
+        "id": "proof-13",
+        "planId": 13,
+        "issuedAt": 2879,
+        "expiresAt": 3779,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 2959,
+      "before": 2,
+      "after": 2,
+      "result": [
+        {
+          "id": "proof-13",
+          "planId": 13,
+          "issuedAt": 2879,
+          "expiresAt": 3779,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 3043,
+      "before": 2,
+      "after": 2,
+      "result": {
+        "id": "proof-14",
+        "planId": 14,
+        "issuedAt": 3043,
+        "expiresAt": 3943,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "resolve",
+      "tick": 3183,
+      "before": 2,
+      "after": 2,
+      "result": {
+        "id": "proof-15",
+        "planId": 15,
+        "issuedAt": 3183,
+        "expiresAt": 4083,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 3259,
+      "before": 2,
+      "after": 2,
+      "result": [
+        {
+          "id": "proof-14",
+          "planId": 14,
+          "issuedAt": 3043,
+          "expiresAt": 3943,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 3460,
+      "before": 2,
+      "after": 2,
+      "result": [
+        {
+          "id": "proof-15",
+          "planId": 15,
+          "issuedAt": 3183,
+          "expiresAt": 4083,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 3682,
+      "before": 2,
+      "after": 2,
+      "result": {
+        "id": "proof-16",
+        "planId": 18,
+        "issuedAt": 3682,
+        "expiresAt": 4582,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 3811,
+      "before": 2,
+      "after": 2,
+      "result": [
+        {
+          "id": "proof-16",
+          "planId": 18,
+          "issuedAt": 3682,
+          "expiresAt": 4582,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 4057,
+      "before": 2,
+      "after": 2,
+      "result": {
+        "id": "proof-17",
+        "planId": 20,
+        "issuedAt": 4057,
+        "expiresAt": 4957,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": 3
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 4184,
+      "before": 2,
+      "after": 3,
+      "result": [
+        {
+          "id": "proof-17",
+          "planId": 20,
+          "issuedAt": 4057,
+          "expiresAt": 4957,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": 3
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 4406,
+      "before": 3,
+      "after": 3,
+      "result": {
+        "id": "proof-18",
+        "planId": 22,
+        "issuedAt": 4406,
+        "expiresAt": 5306,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 4537,
+      "before": 3,
+      "after": 3,
+      "result": [
+        {
+          "id": "proof-18",
+          "planId": 22,
+          "issuedAt": 4406,
+          "expiresAt": 5306,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "resolve",
+      "tick": 4759,
+      "before": 3,
+      "after": 3,
+      "result": {
+        "id": "proof-19",
+        "planId": 24,
+        "issuedAt": 4759,
+        "expiresAt": 5659,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "resolve",
+      "tick": 4900,
+      "before": 3,
+      "after": 3,
+      "result": {
+        "id": "proof-20",
+        "planId": 25,
+        "issuedAt": 4900,
+        "expiresAt": 5800,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": null
+      }
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 5004,
+      "before": 3,
+      "after": 3,
+      "result": [
+        {
+          "id": "proof-19",
+          "planId": 24,
+          "issuedAt": 4759,
+          "expiresAt": 5659,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    },
+    {
+      "name": "consumeProofs",
+      "tick": 5193,
+      "before": 3,
+      "after": 3,
+      "result": [
+        {
+          "id": "proof-20",
+          "planId": 25,
+          "issuedAt": 4900,
+          "expiresAt": 5800,
+          "predictedAction": "attack",
+          "actualAction": "dodge",
+          "authorizationTarget": null
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

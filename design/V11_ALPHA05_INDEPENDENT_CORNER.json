@@ -1,0 +1,504 @@
+{
+  "candidate": "alpha05",
+  "scope": "Independent actual WASD from fresh launch, no orbit/zoom/state injection; default yaw persisted in this fresh browser profile is measured.",
+  "cases": [
+    {
+      "delay": 0,
+      "tick": 309,
+      "hp": 120,
+      "player": {
+        "x": 9.7,
+        "z": 7.036669786783582
+      },
+      "boss": {
+        "x": 1.8329741212348223,
+        "z": 2.812934259763761
+      },
+      "camera": [
+        9.45,
+        3.2368140919568624,
+        9.45
+      ],
+      "yaw": 0.32,
+      "pitch": 0.24,
+      "target": [
+        8.466860545091839,
+        1.05,
+        6.380492383991924
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "phase": "warning",
+      "plan": {
+        "phase": "windup",
+        "phaseTime": 0.85,
+        "position": {
+          "x": 1.8329741212348223,
+          "z": 2.812934259763761
+        },
+        "plan": {
+          "id": 2,
+          "kind": "lane-dash",
+          "label": "锁向裁断·直线执行",
+          "policyAction": "dodge",
+          "startedAt": 258,
+          "firstTime": 315,
+          "hits": [
+            {
+              "id": "2:0",
+              "index": 0,
+              "time": 315,
+              "area": {
+                "type": "lane",
+                "x": 1.8329741212348223,
+                "z": 2.812934259763761,
+                "direction": {
+                  "x": 0.8153570068901872,
+                  "z": 0.578958505693694
+                },
+                "length": 10,
+                "width": 1.4
+              },
+              "parryable": true,
+              "damage": 12,
+              "element": "shock"
+            }
+          ],
+          "recoverUntil": 381
+        },
+        "nextHit": {
+          "id": "2:0",
+          "index": 0,
+          "time": 315,
+          "area": {
+            "type": "lane",
+            "x": 1.8329741212348223,
+            "z": 2.812934259763761,
+            "direction": {
+              "x": 0.8153570068901872,
+              "z": 0.578958505693694
+            },
+            "length": 10,
+            "width": 1.4
+          },
+          "parryable": true,
+          "damage": 12,
+          "element": "shock"
+        },
+        "events": []
+      },
+      "combat": [
+        {
+          "tick": 156,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "delay": 400,
+      "tick": 351,
+      "hp": 120,
+      "player": {
+        "x": 9.7,
+        "z": 7.036669786783582
+      },
+      "boss": {
+        "x": 7.540473169466133,
+        "z": 6.865643799619619
+      },
+      "camera": [
+        9.45,
+        3.2368140919568624,
+        9.45
+      ],
+      "yaw": 0.32,
+      "pitch": 0.24,
+      "target": [
+        8.799345288915449,
+        1.05,
+        7.0028431311796675
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "phase": "recover",
+      "plan": {
+        "phase": "recover",
+        "phaseTime": 0.4,
+        "position": {
+          "x": 7.540473169466133,
+          "z": 6.865643799619619
+        },
+        "plan": {
+          "id": 2,
+          "kind": "lane-dash",
+          "label": "锁向裁断·直线执行",
+          "policyAction": "dodge",
+          "startedAt": 258,
+          "firstTime": 315,
+          "hits": [
+            {
+              "id": "2:0",
+              "index": 0,
+              "time": 315,
+              "area": {
+                "type": "lane",
+                "x": 1.8329741212348223,
+                "z": 2.812934259763761,
+                "direction": {
+                  "x": 0.8153570068901872,
+                  "z": 0.578958505693694
+                },
+                "length": 10,
+                "width": 1.4
+              },
+              "parryable": true,
+              "damage": 12,
+              "element": "shock"
+            }
+          ],
+          "recoverUntil": 381
+        },
+        "nextHit": null,
+        "events": []
+      },
+      "combat": [
+        {
+          "tick": 156,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 315,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:0",
+          "hit": false,
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "delay": 500,
+      "tick": 398,
+      "hp": 120,
+      "player": {
+        "x": 9.7,
+        "z": 7.036669786783582
+      },
+      "boss": {
+        "x": 7.5666038929115045,
+        "z": 6.657358476194623
+      },
+      "camera": [
+        9.45,
+        3.2368140919568624,
+        9.45
+      ],
+      "yaw": 0.32,
+      "pitch": 0.24,
+      "target": [
+        8.799999945839637,
+        1.05,
+        6.977038912720819
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "phase": "observe",
+      "plan": {
+        "phase": "observe",
+        "phaseTime": 0.2833333333333333,
+        "position": {
+          "x": 7.5666038929115045,
+          "z": 6.657358476194623
+        },
+        "plan": null,
+        "nextHit": null,
+        "events": []
+      },
+      "combat": [
+        {
+          "tick": 156,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 315,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:0",
+          "hit": false,
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "delay": 700,
+      "tick": 458,
+      "hp": 120,
+      "player": {
+        "x": 9.7,
+        "z": 7.036669786783582
+      },
+      "boss": {
+        "x": 7.612766427370173,
+        "z": 6.452579011845313
+      },
+      "camera": [
+        9.45,
+        3.2368140919568624,
+        9.45
+      ],
+      "yaw": 0.32,
+      "pitch": 0.24,
+      "target": [
+        8.799999999999669,
+        1.05,
+        6.9315355121424815
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "phase": "warning",
+      "plan": {
+        "phase": "windup",
+        "phaseTime": 0.6833333333333333,
+        "position": {
+          "x": 7.612766427370173,
+          "z": 6.452579011845313
+        },
+        "plan": {
+          "id": 3,
+          "kind": "double-slash",
+          "label": "复审二连·追问闪避",
+          "policyAction": "attack",
+          "startedAt": 417,
+          "firstTime": 465,
+          "hits": [
+            {
+              "id": "3:0",
+              "index": 0,
+              "time": 465,
+              "area": {
+                "type": "cone",
+                "x": 7.612766427370173,
+                "z": 6.452579011845313,
+                "direction": {
+                  "x": 0.9216371741775566,
+                  "z": 0.3880527273116478
+                },
+                "range": 3.2,
+                "halfAngle": 1.121997376282069
+              },
+              "parryable": true,
+              "damage": 8,
+              "element": "physical"
+            },
+            {
+              "id": "3:1",
+              "index": 1,
+              "time": 495,
+              "area": {
+                "type": "cone",
+                "x": 7.612766427370173,
+                "z": 6.452579011845313,
+                "direction": {
+                  "x": 0.9216371741775566,
+                  "z": 0.3880527273116478
+                },
+                "range": 3.2,
+                "halfAngle": 1.121997376282069
+              },
+              "parryable": true,
+              "damage": 8,
+              "element": "physical"
+            }
+          ],
+          "recoverUntil": 561
+        },
+        "nextHit": {
+          "id": "3:0",
+          "index": 0,
+          "time": 465,
+          "area": {
+            "type": "cone",
+            "x": 7.612766427370173,
+            "z": 6.452579011845313,
+            "direction": {
+              "x": 0.9216371741775566,
+              "z": 0.3880527273116478
+            },
+            "range": 3.2,
+            "halfAngle": 1.121997376282069
+          },
+          "parryable": true,
+          "damage": 8,
+          "element": "physical"
+        },
+        "events": []
+      },
+      "combat": [
+        {
+          "tick": 156,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 315,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:0",
+          "hit": false,
+          "damage": 0
+        }
+      ]
+    },
+    {
+      "delay": 1000,
+      "tick": 535,
+      "hp": 104,
+      "player": {
+        "x": 9.7,
+        "z": 7.036669786783582
+      },
+      "boss": {
+        "x": 7.612766427370173,
+        "z": 6.452579011845313
+      },
+      "camera": [
+        9.45,
+        3.2368140919568624,
+        9.45
+      ],
+      "yaw": 0.32,
+      "pitch": 0.24,
+      "target": [
+        8.799999999999999,
+        1.05,
+        6.931533447295117
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "phase": "recover",
+      "plan": {
+        "phase": "recover",
+        "phaseTime": 0.4666666666666667,
+        "position": {
+          "x": 7.612766427370173,
+          "z": 6.452579011845313
+        },
+        "plan": {
+          "id": 3,
+          "kind": "double-slash",
+          "label": "复审二连·追问闪避",
+          "policyAction": "attack",
+          "startedAt": 417,
+          "firstTime": 465,
+          "hits": [
+            {
+              "id": "3:0",
+              "index": 0,
+              "time": 465,
+              "area": {
+                "type": "cone",
+                "x": 7.612766427370173,
+                "z": 6.452579011845313,
+                "direction": {
+                  "x": 0.9216371741775566,
+                  "z": 0.3880527273116478
+                },
+                "range": 3.2,
+                "halfAngle": 1.121997376282069
+              },
+              "parryable": true,
+              "damage": 8,
+              "element": "physical"
+            },
+            {
+              "id": "3:1",
+              "index": 1,
+              "time": 495,
+              "area": {
+                "type": "cone",
+                "x": 7.612766427370173,
+                "z": 6.452579011845313,
+                "direction": {
+                  "x": 0.9216371741775566,
+                  "z": 0.3880527273116478
+                },
+                "range": 3.2,
+                "halfAngle": 1.121997376282069
+              },
+              "parryable": true,
+              "damage": 8,
+              "element": "physical"
+            }
+          ],
+          "recoverUntil": 561
+        },
+        "nextHit": null,
+        "events": []
+      },
+      "combat": [
+        {
+          "tick": 315,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 465,
+          "kind": "hit",
+          "enemyHitId": "3:0",
+          "damage": 8
+        },
+        {
+          "tick": 465,
+          "kind": "enemy-strike",
+          "enemyHitId": "3:0",
+          "hit": true,
+          "damage": 8
+        },
+        {
+          "tick": 495,
+          "kind": "hit",
+          "enemyHitId": "3:1",
+          "damage": 8
+        },
+        {
+          "tick": 495,
+          "kind": "enemy-strike",
+          "enemyHitId": "3:1",
+          "hit": true,
+          "damage": 8
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

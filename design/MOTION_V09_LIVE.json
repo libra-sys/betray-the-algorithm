@@ -1,0 +1,292 @@
+{
+  "a1-contact": {
+    "tick": 9,
+    "id": "light1",
+    "phase": "active",
+    "elapsed": 0.13333333333333333,
+    "models": {
+      "zero": {
+        "clipNames": [
+          "Idle",
+          "Run",
+          "Attack1",
+          "Attack2",
+          "Attack3",
+          "Thrust",
+          "Sweep",
+          "Heavy",
+          "DodgeAttack",
+          "Riposte",
+          "GuardCounter",
+          "SkillFollowup",
+          "Dodge",
+          "Guard",
+          "Parry",
+          "Skill",
+          "Ultimate",
+          "Feint",
+          "Hit",
+          "Victory",
+          "Defeat",
+          "DashAttack",
+          "DodgeCounter",
+          "StaggerPunish"
+        ],
+        "bones": 18,
+        "skinnedMeshes": 1,
+        "activeState": "attack1",
+        "activeClip": "Attack1"
+      },
+      "oracle": {
+        "clipNames": [
+          "Idle",
+          "Cast",
+          "Hit",
+          "Exposed",
+          "Slash",
+          "DoubleSlash",
+          "Lunge",
+          "Recover",
+          "Stagger",
+          "Defeat"
+        ],
+        "bones": 21,
+        "skinnedMeshes": 1,
+        "activeState": "hit",
+        "activeClip": "Hit"
+      }
+    }
+  },
+  "a2-contact": {
+    "tick": 33,
+    "id": "light2",
+    "phase": "active",
+    "elapsed": 0.16666666666666666,
+    "models": {
+      "zero": {
+        "clipNames": [
+          "Idle",
+          "Run",
+          "Attack1",
+          "Attack2",
+          "Attack3",
+          "Thrust",
+          "Sweep",
+          "Heavy",
+          "DodgeAttack",
+          "Riposte",
+          "GuardCounter",
+          "SkillFollowup",
+          "Dodge",
+          "Guard",
+          "Parry",
+          "Skill",
+          "Ultimate",
+          "Feint",
+          "Hit",
+          "Victory",
+          "Defeat",
+          "DashAttack",
+          "DodgeCounter",
+          "StaggerPunish"
+        ],
+        "bones": 18,
+        "skinnedMeshes": 1,
+        "activeState": "attack2",
+        "activeClip": "Attack2"
+      },
+      "oracle": {
+        "clipNames": [
+          "Idle",
+          "Cast",
+          "Hit",
+          "Exposed",
+          "Slash",
+          "DoubleSlash",
+          "Lunge",
+          "Recover",
+          "Stagger",
+          "Defeat"
+        ],
+        "bones": 21,
+        "skinnedMeshes": 1,
+        "activeState": "hit",
+        "activeClip": "Hit"
+      }
+    }
+  },
+  "a3-pre": {
+    "tick": 58,
+    "id": "light3",
+    "phase": "startup",
+    "elapsed": 0.15,
+    "models": {
+      "zero": {
+        "clipNames": [
+          "Idle",
+          "Run",
+          "Attack1",
+          "Attack2",
+          "Attack3",
+          "Thrust",
+          "Sweep",
+          "Heavy",
+          "DodgeAttack",
+          "Riposte",
+          "GuardCounter",
+          "SkillFollowup",
+          "Dodge",
+          "Guard",
+          "Parry",
+          "Skill",
+          "Ultimate",
+          "Feint",
+          "Hit",
+          "Victory",
+          "Defeat",
+          "DashAttack",
+          "DodgeCounter",
+          "StaggerPunish"
+        ],
+        "bones": 18,
+        "skinnedMeshes": 1,
+        "activeState": "attack3",
+        "activeClip": "Attack3"
+      },
+      "oracle": {
+        "clipNames": [
+          "Idle",
+          "Cast",
+          "Hit",
+          "Exposed",
+          "Slash",
+          "DoubleSlash",
+          "Lunge",
+          "Recover",
+          "Stagger",
+          "Defeat"
+        ],
+        "bones": 21,
+        "skinnedMeshes": 1,
+        "activeState": "idle",
+        "activeClip": "Idle"
+      }
+    }
+  },
+  "a3-contact": {
+    "tick": 64,
+    "id": "light3",
+    "phase": "active",
+    "elapsed": 0.24999999999999997,
+    "models": {
+      "zero": {
+        "clipNames": [
+          "Idle",
+          "Run",
+          "Attack1",
+          "Attack2",
+          "Attack3",
+          "Thrust",
+          "Sweep",
+          "Heavy",
+          "DodgeAttack",
+          "Riposte",
+          "GuardCounter",
+          "SkillFollowup",
+          "Dodge",
+          "Guard",
+          "Parry",
+          "Skill",
+          "Ultimate",
+          "Feint",
+          "Hit",
+          "Victory",
+          "Defeat",
+          "DashAttack",
+          "DodgeCounter",
+          "StaggerPunish"
+        ],
+        "bones": 18,
+        "skinnedMeshes": 1,
+        "activeState": "attack3",
+        "activeClip": "Attack3"
+      },
+      "oracle": {
+        "clipNames": [
+          "Idle",
+          "Cast",
+          "Hit",
+          "Exposed",
+          "Slash",
+          "DoubleSlash",
+          "Lunge",
+          "Recover",
+          "Stagger",
+          "Defeat"
+        ],
+        "bones": 21,
+        "skinnedMeshes": 1,
+        "activeState": "hit",
+        "activeClip": "Hit"
+      }
+    }
+  },
+  "a3-recover": {
+    "tick": 76,
+    "id": "light3",
+    "phase": "recovery",
+    "elapsed": 0.44999999999999996,
+    "models": {
+      "zero": {
+        "clipNames": [
+          "Idle",
+          "Run",
+          "Attack1",
+          "Attack2",
+          "Attack3",
+          "Thrust",
+          "Sweep",
+          "Heavy",
+          "DodgeAttack",
+          "Riposte",
+          "GuardCounter",
+          "SkillFollowup",
+          "Dodge",
+          "Guard",
+          "Parry",
+          "Skill",
+          "Ultimate",
+          "Feint",
+          "Hit",
+          "Victory",
+          "Defeat",
+          "DashAttack",
+          "DodgeCounter",
+          "StaggerPunish"
+        ],
+        "bones": 18,
+        "skinnedMeshes": 1,
+        "activeState": "attack3",
+        "activeClip": "Attack3"
+      },
+      "oracle": {
+        "clipNames": [
+          "Idle",
+          "Cast",
+          "Hit",
+          "Exposed",
+          "Slash",
+          "DoubleSlash",
+          "Lunge",
+          "Recover",
+          "Stagger",
+          "Defeat"
+        ],
+        "bones": 21,
+        "skinnedMeshes": 1,
+        "activeState": "idle",
+        "activeClip": "Idle"
+      }
+    }
+  }
+}

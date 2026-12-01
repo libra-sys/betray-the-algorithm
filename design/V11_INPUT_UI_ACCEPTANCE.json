@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-01",
+  "scope": "V11 first-use U guidance, touch flow, short action queues, authorization HUD, hitstop clock",
+  "runtime": {
+    "live_url": "http://127.0.0.1:8883/",
+    "touch_viewport_css_px": [844, 390],
+    "frozen_alpha03_checks": {
+      "owner": "root",
+      "cold_build": "passed",
+      "integration_tests": "166/166 passed",
+      "counted_as_this_agent_run": false
+    }
+  },
+  "ui_changes": [
+    "Target text responds to first U use, cast pending, active field position, recorded same-class samples, prediction lock, proof eligibility, core HP, and exit readiness.",
+    "Proof and sample seconds use ceiling while still active.",
+    "At 3/3 authorizations, the HUD shows core HP and hides the obsolete next-layer threshold of 0.",
+    "After core HP reaches 0, the target distinguishes exit-opening delay from an open exit and actual victory.",
+    "The frame accumulator is clamped at zero after a hitstop-triggering simulation step.",
+    "syncGameAudio receives the public current telegraph via game.enemyFrame?.nextHit.",
+    "DEV-only grounding() exposes explicit skin-foot samples without adding them to default snapshot or diagnostics."
+  ],
+  "first_use_keyboard_path": {
+    "input_boundary": "Real Playwright key events and visible start-button click; automatic production RAF continued.",
+    "fresh_target": "按U展开录痕场",
+    "cast_target": "等U展开",
+    "inside_field_target": "圈内按住L · 同类0/3",
+    "u_animation_end_target": "圈内按住L · 同类0/3",
+    "l_holds": 3,
+    "recorded_actions": ["attack", "attack", "attack"],
+    "all_recorded_inside_field": true,
+    "target_after_samples": "等锁定，再换行动避开整套",
+    "prediction_after_samples": "预测 · 等待先知锁定",
+    "timing_observations": {
+      "cast_move_elapsed_s_at_tick_12": 0.1,
+      "field_created_at_tick": 20,
+      "cast_move_elapsed_s_at_field_creation": 0.233,
+      "u_end_elapsed_s_in_session": 0.7667,
+      "absolute_ticks_are_duration": false,
+      "source_definition_s": {
+        "startup": 0.22,
+        "active": 0.14,
+        "recovery": 0.3,
+        "total": 0.66,
+        "legal_chain_after_recovery_55_percent": 0.525
+      },
+      "timing_note": "Do not call an absolute test tick such as 101 or a cumulative session elapsed value the U action duration."
+    }
+  },
+  "first_use_touch_path": {
+    "input_boundary": "Real Playwright pointer click on the visible U skill card, then pointer-down/hold/up on touch Feint; no hover was used.",
+    "viewport_css_px": [844, 390],
+    "fresh_target": "按U展开录痕场",
+    "cast_target": "等U展开",
+    "record_field_active": true,
+    "player_inside_field": true,
+    "target_before_feint": "圈内按住L · 同类0/3",
+    "touch_feint_hold_ms": 120,
+    "recorded_action": "attack",
+    "recorded_inside_field": true,
+    "sample_count_after_release": 1,
+    "target_after_release": "圈内按住L · 同类1/3",
+    "touches_after_release": 0,
+    "screenshot": "design/evidence/V11_touch-first-U-844x390.png"
+  },
+  "isolated_ui_fixtures": {
+    "fixture_api": "window.__learningTest.fixtureCampaignUi",
+    "all_returns_marked_fixture_only": true,
+    "campaign_completion_claim": false,
+    "states": [
+      {
+        "state": "fresh",
+        "fixture_only": true,
+        "target": "按U展开录痕场"
+      },
+      {
+        "state": "casting_before_field",
+        "fixture_only": true,
+        "target": "等U展开"
+      },
+      {
+        "state": "outside_record_circle",
+        "fixture_only": true,
+        "player_position": [0, 6],
+        "field_center": [0, 2],
+        "target": "回到青色录痕圈"
+      },
+      {
+        "state": "inside_circle_two_of_three",
+        "fixture_only": true,
+        "target": "圈内按住L · 同类2/3"
+      },
+      {
+        "state": "three_samples_awaiting_lock",
+        "fixture_only": true,
+        "target": "等锁定，再换行动避开整套"
+      },
+      {
+        "state": "current_layer_proof_eligible",
+        "fixture_only": true,
+        "authorizations": 2,
+        "boss_hp": 1200,
+        "next_layer_threshold": 1400,
+        "proof_seconds": 15,
+        "target": "凭证15s · 靠近P命中回写"
+      },
+      {
+        "state": "three_authorizations_core_alive_old_proof",
+        "fixture_only": true,
+        "authorizations": 3,
+        "boss_hp": 287,
+        "boss_max_hp": 4200,
+        "target": "三权齐备 · 击破核心 · 凭证仅加伤",
+        "counts": "核心 287/4200 · 权限 3/3",
+        "gate": "三锁芯已撤销 · 凭证仅用于伤害 · 核心 287/4200",
+        "next_zero_gate_shown": false
+      },
+      {
+        "state": "core_stopped_exit_not_open",
+        "fixture_only": true,
+        "authorizations": 3,
+        "boss_hp": 0,
+        "exit_passable": false,
+        "target": "核心停机 · 等出口开启"
+      },
+      {
+        "state": "exit_open_but_not_yet_completed",
+        "fixture_only": true,
+        "authorizations": 3,
+        "boss_hp": 0,
+        "exit_passable": true,
+        "target": "沿亮线走入中央出口"
+      },
+      {
+        "state": "synthetic_result_win_only",
+        "fixture_only": true,
+        "result": "win",
+        "target": "主线完成",
+        "represents_real_playthrough": false
+      }
+    ]
+  },
+  "short_tap_queue_checks": {
+    "keyboard_j": {
+      "browser_event": "Real Playwright short key press.",
+      "automatic_simulation": "Frozen by DEV manual(true) during isolated queue-consumption check.",
+      "attack_count_before": 0,
+      "after_tap_before_step": 0,
+      "after_one_advanceUsingKeys_step": 1,
+      "after_120_more_manual_steps": 1,
+      "result": "queued once, no loss, no repeat"
+    },
+    "touch_attack": {
+      "browser_event": "Real Playwright pointer click on exact touch Attack button at 844x390.",
+      "automatic_simulation": "Frozen by DEV manual(true) during isolated queue-consumption check.",
+      "attack_count_before": 0,
+      "after_pointer_release_before_step": 0,
+      "after_one_advanceUsingKeys_step": 1,
+      "after_120_more_manual_steps": 1,
+      "touches_after_release": 0,
+      "result": "queued once, no loss, no repeat"
+    },
+    "manual_boundary": "manual(true) freezes the automatic game clock; advanceUsingKeys(n) calls the real input() parser and step() n times. These counts verify input queue semantics, not real frame timing or human reaction latency."
+  },
+  "hitstop_queue_integration": {
+    "setup": "DEV manual steps generated a charged-heavy hitstop state at impact tick 57; the queue was then returned to the live browser loop.",
+    "browser_event": "Real Playwright j press, not a dispatched synthetic KeyboardEvent.",
+    "instrumented_hitstop_setter_to_post_press_sample_ms": 15.5,
+    "attack_count_before_next_live_step": 0,
+    "after_live_raf_wait_ms": 80,
+    "attack_count_after": 1,
+    "started_move": "light1",
+    "boundary": "Hybrid manual-state setup plus real key event and subsequent live RAF. Not a natural-flow measurement of 42ms hitstop duration."
+  },
+  "natural_raf_hitstop": {
+    "source": "design/HITSTOP_CLOCK_V11_QA.json",
+    "setup": "Real H held/released; continuous production RAF; no manual clock or game-state mutation.",
+    "nominal_hitstop_ms": 42,
+    "impact_move": "charged-heavy",
+    "impact_tick": 57,
+    "render_tick_hold_ms": 50.1,
+    "resume_tick": 58,
+    "includes_frame_quantization": true,
+    "extra_accumulator_debt_frame": false,
+    "errors": 0,
+    "passed": true
+  },
+  "source_check": {
+    "command": "npm run check",
+    "result": "passed",
+    "performed_by_this_agent": true,
+    "full_integration_suite_repeated": false
+  },
+  "responsive_ui_review_20261201": {
+    "frozen_alpha03_url": "http://127.0.0.1:8886/",
+    "current_source_preview_url": "http://127.0.0.1:8887/",
+    "frozen_copy_modified": false,
+    "fixtures_fixture_only": true,
+    "viewports_css_px": [[1024, 768], [1024, 600], [768, 1024]],
+    "states_per_viewport": ["firstU", "validCredential", "threeAuthCoreAlive"],
+    "pre_fix_findings": [
+      {
+        "state": "firstU",
+        "viewport_css_px": [1024, 600],
+        "readout_box": [16, 184, 430, 56],
+        "top_dpad_button_box": [66, 222, 48, 48],
+        "overlap_px": 18,
+        "screenshot": "design/evidence/V11_audit_1024x600-firstU.png"
+      },
+      {
+        "state": "firstU",
+        "viewport_css_px": [768, 1024],
+        "timer_box": [360, 8, 48, 32],
+        "battle_meta_box": [370, 5, 390, 48],
+        "horizontal_overlap_px": 38,
+        "screenshot": "design/evidence/V11_audit_768x1024-firstU.png"
+      },
+      {
+        "state": "threeAuthCoreAlive",
+        "fixture_only": true,
+        "authorizations": 3,
+        "boss_hp": 1,
+        "exit_passable": false,
+        "incorrect_freeze_chip": "出口已开启 · 前往场地后方中央"
+      }
+    ],
+    "fixes": {
+      "exit_guidance_uses_boss_hp_and_exit_passable": true,
+      "three_authorizations_core_alive_idle_cue": "三权齐备 · 击破裁决核心",
+      "core_down_exit_not_passable_cue": "核心停机 · 等待出口开启",
+      "core_down_exit_passable_cue": "出口已开启 · 前往场地后方中央",
+      "1024x600_dpad_y_after_fix": 244,
+      "1024x600_readout_bottom_y": 240,
+      "768x1024_timer_box_after_fix": [360, 64, 48, 32],
+      "768x1024_battle_meta_bottom_y": 53
+    },
+    "post_fix_fixture_screenshots": [
+      "design/evidence/V11_fixed_1024x768-firstU.png",
+      "design/evidence/V11_fixed_1024x768-validCredential.png",
+      "design/evidence/V11_fixed_1024x768-threeAuthCoreAlive.png",
+      "design/evidence/V11_fixed_1024x600-firstU.png",
+      "design/evidence/V11_fixed_1024x600-validCredential.png",
+      "design/evidence/V11_fixed_1024x600-threeAuthCoreAlive.png",
+      "design/evidence/V11_fixed_768x1024-firstU.png",
+      "design/evidence/V11_fixed_768x1024-validCredential.png",
+      "design/evidence/V11_fixed_768x1024-threeAuthCoreAlive.png"
+    ],
+    "core_exit_fixture_checks": {
+      "core_down_exit_passable_false": "核心停机 · 等待出口开启",
+      "core_down_exit_passable_true": "出口已开启 · 前往场地后方中央",
+      "three_authorizations_core_hp_1_idle": "三权齐备 · 击破裁决核心",
+      "attack_warning_priority": {
+        "fixture_and_manual_steps": true,
+        "tick": 90,
+        "phase": "warning",
+        "boss_hp": 1,
+        "visible_cue": "锁向裁断·直线执行 · 第1/1击\\n0.9s · 可振刀 / 闪避"
+      }
+    },
+    "input_and_pause_review": {
+      "paused_reading_details_open_close_stays_paused": true,
+      "paused_settings_open_close_stays_paused": true,
+      "held_key_blur_handler": "synthetic blur cleared KeyH and paused",
+      "real_tab_switch_focus_loss": "NOT_VERIFIED: browser tab selector did not trigger document blur; held G remained until real keyup",
+      "pointer_capture_leave_viewport_then_pointerup_clears": true,
+    "synthetic_pointercancel_clears_touch_and_pressed": true,
+    "audio_pause_lifecycle": {
+      "pause_calls_game_audio_immediately": true,
+      "start_home_and_direct_pause_modes_sync_audio": true,
+      "browser_button_flow": {
+        "start_audio_state": "running",
+        "pause_after_120ms": {"state": "suspended", "paused": true},
+        "resume_after_120ms": {"state": "running", "paused": false},
+        "home_click_audio_state": {"scene": "menu", "state": "running", "paused": false},
+        "restart_from_paused_audio_state": {"state": "running", "paused": false}
+      },
+      "background_visibility_boundary": "NOT_VERIFIED_HERE: root will rerun the trusted visibilitychange switch on alpha04; this browser-tool check used DEV pause transitions",
+      "charging_heavy_interrupt": {
+        "real_key": "H",
+        "manual_setup_charge_level": 0.4167,
+        "pause_retains_snapshot_until_next_step": true,
+        "real_keyup_while_paused_heavy_count": 0,
+        "after_resume_one_step": {"charging": false, "level": 0, "ticks": 0, "heavy_count": 0, "move_id": null},
+        "ghost_heavy_release": false
+      }
+    }
+    },
+    "settings_reload_review": {
+      "music_volume_persisted": true,
+      "sfx_volume_persisted": true,
+      "mute_persisted": true,
+      "portrait_visibility_persisted": true,
+    "soft_effects_persisted": true,
+    "soft_effects_storage_key": "betray-soft-effects",
+    "soft_button_click_then_reload": {"stored": "true", "pressed": true, "checkbox": true, "reduced_effects_class": true},
+    "soft_checkbox_set_standard_then_reload": {"stored": "false", "pressed": false, "checkbox": false, "reduced_effects_class": false},
+    "system_reduced_motion_used_when_no_saved_preference": true,
+      "original_preferences_restored": true
+    },
+    "source_check": {
+      "command": "npm run check",
+      "result": "passed",
+      "full_integration_suite_repeated": false
+    }
+  },
+  "trusted_multitouch_v11_20261201": {
+    "preview_url": "http://127.0.0.1:8887/",
+    "method": "Chrome touch emulation with trusted Input.dispatchTouchEvent; production RAF; game entered through a real touch on Start; no fixtures, manual clock, or advance hooks",
+    "viewports_css_px": [[844, 390], [390, 844]],
+    "move_and_guard": {
+      "snapshot": {"touches": 2, "playerMoving": true, "guarding": true},
+      "release_guard_finger_keeps_movement": true,
+      "cancel_remaining_finger_stops_movement": true
+    },
+    "move_and_charged_heavy": {
+      "release_only_h_starts_exactly_one_heavy": true,
+      "movement_finger_remains_active_until_canceled": true,
+      "cancel_remaining_finger_stops_movement": true
+    },
+    "trusted_touchcancel": {
+      "during_move_and_guard_clears_touches_and_held_state": true,
+      "during_heavy_charge_clears_touches_and_held_state": true,
+      "canceled_heavy_does_not_start": true
+    },
+    "screenshots": {
+      "evidence": [
+        "design/evidence/V11_multitouch_844x390-move-guard.png",
+        "design/evidence/V11_multitouch_844x390-move-heavy.png",
+        "design/evidence/V11_multitouch_390x844-default.png",
+        "design/evidence/V11_multitouch_390x844-move-guard.png",
+        "design/evidence/V11_multitouch_390x844-move-guard-repro.png"
+      ],
+      "visuals": [
+        "design/visuals/V11_multitouch_844x390-move-guard.png",
+        "design/visuals/V11_multitouch_844x390-move-heavy.png",
+        "design/visuals/V11_multitouch_390x844-default.png",
+        "design/visuals/V11_multitouch_390x844-move-guard.png",
+        "design/visuals/V11_multitouch_390x844-move-guard-repro.png"
+      ],
+      "portrait_camera_followup": "Root adjusted portrait camera distance after movement crop was observed; verified screenshot: design/visuals/v11-portrait-after-01-portrait-guard-forward.png"
+    }
+  },
+  "alpha07_menu_bottom_spacing_p3": {
+    "source_change": "At max-width 700px, campaign menu overlay bottom padding changed from 43px to 72px; button sizing, text sizing, and combat HUD untouched.",
+    "normal_menu_chrome_checks": {
+      "real_browser_click": "Trusted Input.dispatchMouseEvent on Start entered play.",
+      "390x844": {"action_bottom_y": 772, "effects_strip_top_y": 792, "vertical_gap_px": 20, "copy_and_actions_within_viewport": true, "start_reached_play": true},
+      "844x390": {"action_right_x": 284, "effects_strip_left_x": 558, "horizontal_gap_px": 274, "copy_and_actions_within_viewport": true, "start_reached_play": true}
+    },
+    "loading_state": {
+      "actual_glb_loading_screen_captured": true,
+      "viewport_css_px": [390, 844],
+      "copy_actions_and_effects_strip_visible": true,
+      "screenshot": "design/visuals/v11-alpha07-menu-loading-390x844.png"
+    },
+    "failure_state_after_css": {
+      "screenshot": "design/visuals/v11-alpha07-menu-failure-390x844.png",
+      "visual_inspection": "Failure copy, retry action, disabled entries, and effects strip are all visible within the viewport.",
+      "capture_owner_and_exact_rects": "DEFER_TO_INDEPENDENT_REVIEW_REPORT; not counted as this agent's model-failure validation"
+    },
+    "screenshots": [
+      "design/visuals/v11-alpha07-menu-390x844.png",
+      "design/visuals/v11-alpha07-menu-loading-390x844.png",
+      "design/visuals/v11-alpha07-menu-failure-390x844.png",
+      "design/visuals/v11-alpha07-menu-844x390.png"
+    ]
+  },
+  "post_alpha07_pre_alpha08_portrait_touch_safe_area": {
+    "phase": "Measured against the live current-source preview after alpha07 and before alpha08 freeze. Alpha08 contains this same CSS. Screenshot filename prefix alpha07 is retained but is not the candidate version.",
+    "css_change": "Portrait max-width 700px touch controls are bottom-aligned; for max-height 700px, the three right-side action buttons use an unchanged 48px horizontal layout. Landscape and desktop untouched.",
+    "real_chrome_touch_review": {
+      "method": "Chrome touch emulation, trusted Input.dispatchTouchEvent, normal production RAF; Start via trusted browser click; no manual clock, fixtures, or game-state writes",
+      "390x844": {"direction_group_y": [568, 710], "action_group_y": [554, 710], "skill_bar_top_y": 734, "gap_px": 24, "touch_skill_overlap": false},
+      "390x667": {"direction_group_y": [402, 544], "action_group_y": [496, 544], "skill_bar_top_y": 557, "gap_px": 13, "touch_skill_overlap": false}
+    },
+    "two_finger_checks": {
+      "move_and_guard": {"touches": 2, "guarding": true, "movement_changed_position": true},
+      "release_guard_keeps_move_contact": {"touches": 1, "guarding": false, "movement_continued": true},
+      "touch_cancel_clears_remaining_contact": true,
+      "move_and_heavy_charge": {"touches": 2, "charge_level_at_full_hold": 1},
+      "release_only_heavy": {"heavy_count_increment": 1, "move": "charged-heavy", "remaining_move_contact": true},
+      "touch_cancel_during_partial_heavy_charge": {"charge_before_cancel": ">0.8", "touches_after_cancel": 0, "charge_after_cancel": 0, "heavy_started": false}
+    },
+    "visual_boundary": "In the captured move+guard states the lower-edge controls leave the character bodies visible and do not intersect the skill bar. This does not assert that every transient warning or animation is always clear.",
+    "screenshots": [
+      "design/visuals/v11-alpha07-touch-safe-390x844-layout.png",
+      "design/visuals/v11-alpha07-touch-safe-390x844-move-guard.png",
+      "design/visuals/v11-alpha07-touch-safe-390x844-move-heavy.png",
+      "design/visuals/v11-alpha07-touch-safe-390x844-move-heavy-cancel.png",
+      "design/visuals/v11-alpha07-touch-safe-390x667-layout.png",
+      "design/visuals/v11-alpha07-touch-safe-390x667-move-guard.png",
+      "design/visuals/v11-alpha07-touch-safe-390x667-move-heavy.png",
+      "design/visuals/v11-alpha07-touch-safe-390x667-move-heavy-cancel.png"
+    ]
+  },
+  "post_alpha08_pre_freeze09_portrait_feedback_toasts": {
+    "phase": "Measured against current source after alpha08 and before freeze09.",
+    "method": "Real Chrome at 390x844 and 390x667 portrait CSS viewports; production RAF and trusted P/G key input; no fixtures, manual clock, or game-state writes.",
+    "long_rejection_feedback": {
+      "layout": "Reuses the protocol-card area at y=200 and hides the card while the rejection message is visible.",
+      "390x844": {"rect": [10, 200, 250, 247], "fully_visible": true},
+      "390x667": {"rect": [10, 200, 250, 247], "fully_visible": true}
+    },
+    "short_guard_feedback": {
+      "layout": "Displayed between the portrait touch-control groups.",
+      "390x844": {"rect_approx": [108, 682, 326, 710], "touch_group_overlap": false, "skill_bar_overlap": false},
+      "390x667": {"rect_approx": [105, 516, 225, 544], "touch_group_overlap": false, "skill_bar_overlap": false}
+    },
+    "hit_feedback_boundary": "A trusted J attempt did not produce a confirmed hit prompt; no hit-feedback claim is made. The short-prompt verification covers the real guard event.",
+    "screenshots": [
+      "design/visuals/v11-portrait-toast-390x844-reject.png",
+      "design/visuals/v11-portrait-toast-390x844-guard.png",
+      "design/visuals/v11-portrait-toast-390x667-reject.png",
+      "design/visuals/v11-portrait-toast-390x667-guard.png"
+    ],
+    "source_check": {"command": "npm run check", "result": "passed", "full_integration_suite_repeated": false}
+  },
+  "overall_objective_complete": false,
+  "demo_video_created": false
+}

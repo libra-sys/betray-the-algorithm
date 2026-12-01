@@ -1,0 +1,24 @@
+✔ world dossier rechecks ownership, thresholds, actual authorization, duplication and immutable settlement (1.6352ms)
+✔ dossier never wins a campaign; public review ending is composed only at actual exit (1.9651ms)
+✔ lesson victory cannot become a false memory of escaping the court (0.7343ms)
+✔ negated cooperation earns no trust and threats override friendly words (0.4031ms)
+✔ repeated live game actions are refused even after persistent memory is cleared (0.2076ms)
+✔ NPC proposals cannot bypass actual permissions, evidence or character ownership (0.135ms)
+✔ relationship and actual game progress jointly unlock clue delivery, and only applied callbacks set flags (0.9685ms)
+✔ persistent memories are isolated, bounded, versioned and never replay engine actions (0.6393ms)
+✔ offline fallback respects explicit refusal of clue delivery or review (1.3014ms)
+✔ broken JSON and provider failures visibly fall back without claiming model provenance (2.3398ms)
+✔ an aborted upstream request returns explicit cancellation provenance (0.3178ms)
+✔ model proposals remain model provenance for independent world rejection; false execution falls back explicitly (0.7881ms)
+✔ NPC server validates game snapshots, bounds messages and rejects unknown actions (0.2407ms)
+✔ offline mode stays explicit; cross-site prompts cannot enter the local API (38.1204ms)
+✔ OpenAI NPC mode keeps its key server-side and passes memories/game as quoted data (7.4815ms)
+✔ Ollama uses the local chat schema without a key; invalid model output falls back visibly (7.6737ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 302.2892

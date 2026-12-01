@@ -1,0 +1,731 @@
+{
+  "turning": [
+    {
+      "at": 2201,
+      "tick": 29,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": -2.8215926535897937,
+      "visual": 3.4615926535897934
+    },
+    {
+      "at": 2217.7,
+      "tick": 30,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999996,
+      "visual": 3.7615926535897932
+    },
+    {
+      "at": 2234.4,
+      "tick": 31,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999996,
+      "visual": 4.061592653589792
+    },
+    {
+      "at": 2251.1,
+      "tick": 32,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999996,
+      "visual": 4.361592653589793
+    },
+    {
+      "at": 2267.7,
+      "tick": 33,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999996,
+      "visual": 4.661592653589794
+    },
+    {
+      "at": 2284.3,
+      "tick": 34,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999996,
+      "visual": 4.9615926535897925
+    },
+    {
+      "at": 2301,
+      "tick": 35,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999999,
+      "visual": 5.261592653589793
+    },
+    {
+      "at": 2317.7,
+      "tick": 36,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999999,
+      "visual": 5.561592653589792
+    },
+    {
+      "at": 2334.3,
+      "tick": 37,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999999,
+      "visual": 5.861592653589793
+    },
+    {
+      "at": 2351.2,
+      "tick": 38,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999999,
+      "visual": 6.161592653589792
+    },
+    {
+      "at": 2367.7,
+      "tick": 39,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999999,
+      "visual": 6.4615926535897925
+    },
+    {
+      "at": 2384.5,
+      "tick": 40,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999999,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2401.1,
+      "tick": 41,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999999,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2417.7,
+      "tick": 42,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999999,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2434.3,
+      "tick": 43,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999999,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2451,
+      "tick": 44,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999999,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2467.6,
+      "tick": 45,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3199999999999999,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2484.3,
+      "tick": 46,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000003,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2501,
+      "tick": 47,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000003,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2517.6,
+      "tick": 48,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000003,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2534.4,
+      "tick": 49,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000003,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2550.9,
+      "tick": 49,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000003,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2567.7,
+      "tick": 51,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000003,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2584.3,
+      "tick": 52,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000003,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2601.1,
+      "tick": 53,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000003,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2617.7,
+      "tick": 54,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000003,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2634.5,
+      "tick": 55,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2651.1,
+      "tick": 56,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2667.6,
+      "tick": 57,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2684.3,
+      "tick": 58,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2701.1,
+      "tick": 59,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2717.7,
+      "tick": 60,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2734.3,
+      "tick": 61,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2751,
+      "tick": 62,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2767.7,
+      "tick": 63,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2784.4,
+      "tick": 64,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2801.1,
+      "tick": 65,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2817.7,
+      "tick": 66,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2834.4,
+      "tick": 67,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    },
+    {
+      "at": 2851,
+      "tick": 68,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 0.3200000000000002,
+      "visual": 6.6031853071795865
+    }
+  ],
+  "attack": [
+    {
+      "at": 2934.3,
+      "tick": 73,
+      "phase": "startup",
+      "move": "light1",
+      "elapsed": 0.016666666666666666,
+      "physical": 2.6285660171579113,
+      "visual": 7.036518640512918
+    },
+    {
+      "at": 2951,
+      "tick": 74,
+      "phase": "startup",
+      "move": "light1",
+      "elapsed": 0.03333333333333333,
+      "physical": 2.6285660171579113,
+      "visual": 7.469851973846255
+    },
+    {
+      "at": 2967.6,
+      "tick": 75,
+      "phase": "startup",
+      "move": "light1",
+      "elapsed": 0.05,
+      "physical": 2.6285660171579113,
+      "visual": 7.903185307179587
+    },
+    {
+      "at": 2984.3,
+      "tick": 76,
+      "phase": "startup",
+      "move": "light1",
+      "elapsed": 0.06666666666666667,
+      "physical": 2.6285660171579113,
+      "visual": 8.336518640512919
+    },
+    {
+      "at": 3001.2,
+      "tick": 77,
+      "phase": "startup",
+      "move": "light1",
+      "elapsed": 0.08333333333333333,
+      "physical": 2.6285660171579113,
+      "visual": 8.76985197384625
+    },
+    {
+      "at": 3017.7,
+      "tick": 78,
+      "phase": "startup",
+      "move": "light1",
+      "elapsed": 0.09999999999999999,
+      "physical": 2.6285660171579113,
+      "visual": 8.911751324337498
+    },
+    {
+      "at": 3034.5,
+      "tick": 79,
+      "phase": "startup",
+      "move": "light1",
+      "elapsed": 0.11666666666666665,
+      "physical": 2.6285660171579113,
+      "visual": 8.911751324337498
+    },
+    {
+      "at": 3051,
+      "tick": 80,
+      "phase": "active",
+      "move": "light1",
+      "elapsed": 0.13333333333333333,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3067.7,
+      "tick": 81,
+      "phase": "active",
+      "move": "light1",
+      "elapsed": 0.15,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3084.5,
+      "tick": 82,
+      "phase": "active",
+      "move": "light1",
+      "elapsed": 0.16666666666666666,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3101.1,
+      "tick": 83,
+      "phase": "active",
+      "move": "light1",
+      "elapsed": 0.18333333333333332,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3117.8,
+      "tick": 84,
+      "phase": "active",
+      "move": "light1",
+      "elapsed": 0.19999999999999998,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3134.4,
+      "tick": 85,
+      "phase": "active",
+      "move": "light1",
+      "elapsed": 0.21666666666666665,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3151,
+      "tick": 86,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.2333333333333333,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3167.8,
+      "tick": 87,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.24999999999999997,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3184.4,
+      "tick": 88,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.26666666666666666,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3201.2,
+      "tick": 89,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.2833333333333333,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3217.8,
+      "tick": 90,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.3,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3234.3,
+      "tick": 91,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.31666666666666665,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3251,
+      "tick": 92,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.3333333333333333,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3267.6,
+      "tick": 93,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.35,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3284.3,
+      "tick": 94,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.36666666666666664,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3301.1,
+      "tick": 95,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.3833333333333333,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3317.8,
+      "tick": 96,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.39999999999999997,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3334.5,
+      "tick": 97,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.41666666666666663,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3351,
+      "tick": 98,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.4333333333333333,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3367.8,
+      "tick": 99,
+      "phase": "recovery",
+      "move": "light1",
+      "elapsed": 0.44999999999999996,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3384.3,
+      "tick": 100,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3401,
+      "tick": 101,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3417.7,
+      "tick": 102,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3434.3,
+      "tick": 103,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3450.9,
+      "tick": 103,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3467.7,
+      "tick": 105,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3484.6,
+      "tick": 106,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3501,
+      "tick": 107,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3517.8,
+      "tick": 108,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3534.6,
+      "tick": 109,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3551.3,
+      "tick": 110,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3568.1,
+      "tick": 111,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    },
+    {
+      "at": 3584.4,
+      "tick": 112,
+      "phase": "idle",
+      "move": null,
+      "elapsed": 0,
+      "physical": 2.6285660171579113,
+      "visual": 2.6285660171579113
+    }
+  ],
+  "maxRunningTurnPerFrame": 0.3000000000000007,
+  "firstContactFacingError": 0,
+  "errors": [],
+  "boundary": "Actual continuous clock and keyboard movement/reversal/J; only rendered facing is smoothed, physical facing and contact are unchanged.",
+  "passed": true
+}

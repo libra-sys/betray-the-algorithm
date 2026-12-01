@@ -1,0 +1,57 @@
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Quaternius Universal Animation Library — Standard
+Author: Quaternius
+License: CC0 1.0 Universal
+Source: https://quaternius.itch.io/universal-animation-library
+Author: https://quaternius.com/
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Full supplied license: licenses/quaternius-universal-animation-standard-CC0-1.0.txt
+
+The shipped Walk and Run clips are retargeted derivatives of Walk_Loop and
+Jog_Fwd_Loop. ORACLE combat clips in v15/v16 also derive from Punch_Enter,
+Punch_Jab, Punch_Cross, Sword_Attack (non-RM), Spell_Simple_Enter and Jump_Land,
+with project-authored retargeting, support, mirroring and transition layers.
+CC0 applies to animation-library material, not to the user-supplied character
+meshes, textures, names or unrelated assets.
+
+ZERO / ORACLE character body models — AI-generated with Tencent Hunyuan3D
+The user supplied the two original GLBs and identifies Tencent Hunyuan3D as
+their generation service. Original files are preserved; optimization, skin
+repair, rigging and animation processing are subsequent project work.
+Official service: https://3d.hunyuan.tencent.com/
+Official web service agreement: https://rule.tencent.com/rule/202501080004
+The current agreement identifies output rights in section 5.3 and requires
+AI-generation notices in sections 3.3 and 3.6. Preserve existing required
+notices. Account-specific terms and input/third-party rights remain distinct.
+Project provenance: docs/HUNYUAN3D_ASSET_PROVENANCE.md
+These character art assets have not been relicensed as MIT or CC0. The MIT
+license for software and the CC0 animation library do not change their rights.
+
+
+Kenney Impact Sounds and Sci-Fi Sounds audio samples
+Source collections: https://kenney.nl/assets/impact-sounds and https://kenney.nl/assets/sci-fi-sounds
+Public mirrors: https://github.com/Boyquotes/kenney-impact-sounds-for-godot and https://github.com/Boyquotes/kenney-sci-fi-sounds-for-godot
+License: CC0 1.0 Universal. Commercial use is allowed; attribution is not required.
+Full license text: public/licenses/kenney-audio-CC0-1.0.txt
+Per-file source URLs and SHA-256 hashes: src/assets/audio/README.md

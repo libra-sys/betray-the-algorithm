@@ -1,0 +1,16 @@
+node_modules/
+dist/
+work/
+.playwright-mcp/
+.env
+.env.*
+!.env.example
+*.log
+*.gguf
+*.safetensors
+*.pem
+*.key
+*.mp4
+*.webm
+*.mov
+style-reference-user.png

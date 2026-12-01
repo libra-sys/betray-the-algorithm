@@ -1,0 +1,733 @@
+{
+  "candidate": "alpha04",
+  "url": "http://127.0.0.1:8888/",
+  "port": 9361,
+  "kind": "real normal-clock play from menu, no gameplay input until natural loss; no hp/result/tick/manual/fixture mutation",
+  "timeline": [
+    {
+      "wallSeconds": 0.012,
+      "tick": 0,
+      "elapsed": 0,
+      "hp": 120,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "idle",
+      "activeClip": "Idle",
+      "activeTime": 0,
+      "activeDuration": 2
+    },
+    {
+      "wallSeconds": 2.325,
+      "tick": 148,
+      "elapsed": 2.466666666666667,
+      "hp": 108,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.03333333333333366,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 4.814,
+      "tick": 298,
+      "elapsed": 4.966666666666667,
+      "hp": 100,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.033333333333333215,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 5.308,
+      "tick": 327,
+      "elapsed": 5.45,
+      "hp": 92,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.016666666666666607,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 8.145,
+      "tick": 497,
+      "elapsed": 8.283333333333333,
+      "hp": 83,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.05000000000000071,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 10.509,
+      "tick": 639,
+      "elapsed": 10.65,
+      "hp": 71,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.016666666666667496,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 11.024,
+      "tick": 670,
+      "elapsed": 11.166666666666666,
+      "hp": 66,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.049999999999998934,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 13.507,
+      "tick": 819,
+      "elapsed": 13.65,
+      "hp": 58,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.016666666666667496,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 13.999,
+      "tick": 849,
+      "elapsed": 14.15,
+      "hp": 50,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.016666666666667496,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 17.008,
+      "tick": 1029,
+      "elapsed": 17.15,
+      "hp": 34,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.01666666666666572,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 19.596,
+      "tick": 1185,
+      "elapsed": 19.75,
+      "hp": 22,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.01666666666666572,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 22.137,
+      "tick": 1337,
+      "elapsed": 22.28333333333333,
+      "hp": 14,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.04999999999999716,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 22.642,
+      "tick": 1367,
+      "elapsed": 22.78333333333333,
+      "hp": 6,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "hit",
+      "activeClip": "Hit",
+      "activeTime": 0.04999999999999716,
+      "activeDuration": 0.25
+    },
+    {
+      "wallSeconds": 25.292,
+      "tick": 1524,
+      "elapsed": 25.4,
+      "hp": 0,
+      "result": "lose",
+      "screen": "summary",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "defeat",
+      "activeClip": "Defeat",
+      "activeTime": 0.059099999994039365,
+      "activeDuration": 1
+    }
+  ],
+  "ending": [
+    {
+      "wallAfterLoss": 0.003,
+      "tick": 1524,
+      "elapsed": 25.4,
+      "hp": 0,
+      "result": "lose",
+      "screen": "summary",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "defeat",
+      "activeClip": "Defeat",
+      "activeTime": 0.06650000000000134,
+      "activeDuration": 1,
+      "grounding": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -0.000006167584511575328,
+          "maxWorldY": 0.1791538091819041,
+          "supportLow2": 0.004930489919465558,
+          "left": {
+            "count": 4139,
+            "min": 0.00009498573090527387,
+            "low2": 0.004930489919465558
+          },
+          "right": {
+            "count": 3734,
+            "min": -0.000006167584511575328,
+            "low2": 0.006150678333930753
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": -0.0000010693756580734952,
+          "maxWorldY": 0.22584037785725383,
+          "supportLow2": 0.015564736143191626,
+          "left": {
+            "count": 1867,
+            "min": 0.030661533505339702,
+            "low2": 0.03459178038473962
+          },
+          "right": {
+            "count": 2061,
+            "min": -0.0000010693756580734952,
+            "low2": 0.015564736143191626
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "wallAfterLoss": 0.42,
+      "tick": 1524,
+      "elapsed": 25.4,
+      "hp": 0,
+      "result": "lose",
+      "screen": "summary",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "defeat",
+      "activeClip": "Defeat",
+      "activeTime": 0.4831999999880807,
+      "activeDuration": 1,
+      "grounding": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -1.8222008426466152e-8,
+          "maxWorldY": 0.18722812907509817,
+          "supportLow2": 0.003801545132911686,
+          "left": {
+            "count": 4139,
+            "min": -1.8222008426466152e-8,
+            "low2": 0.003801545132911686
+          },
+          "right": {
+            "count": 3734,
+            "min": 0.0006945800864896125,
+            "low2": 0.006460526337484538
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 6.722534542653435e-10,
+          "maxWorldY": 0.20765947498857293,
+          "supportLow2": 0.0071564937594682946,
+          "left": {
+            "count": 1867,
+            "min": 0.006916262358067771,
+            "low2": 0.01129068096868727
+          },
+          "right": {
+            "count": 2061,
+            "min": 6.722534542653435e-10,
+            "low2": 0.0071564937594682946
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "wallAfterLoss": 0.94,
+      "tick": 1524,
+      "elapsed": 25.4,
+      "hp": 0,
+      "result": "lose",
+      "screen": "summary",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "defeat",
+      "activeClip": "Defeat",
+      "activeTime": 0.9997999999821197,
+      "activeDuration": 1,
+      "grounding": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -2.4868271612105142e-8,
+          "maxWorldY": 0.1965923800633972,
+          "supportLow2": 0.0029653315187094346,
+          "left": {
+            "count": 4139,
+            "min": -2.4868271612105142e-8,
+            "low2": 0.0029653315187094346
+          },
+          "right": {
+            "count": 3734,
+            "min": 0.00028457090381163626,
+            "low2": 0.006323798057003362
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 6.722534542653435e-10,
+          "maxWorldY": 0.20765947498857293,
+          "supportLow2": 0.0071564937594682946,
+          "left": {
+            "count": 1867,
+            "min": 0.006916262358067771,
+            "low2": 0.01129068096868727
+          },
+          "right": {
+            "count": 2061,
+            "min": 6.722534542653435e-10,
+            "low2": 0.0071564937594682946
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    {
+      "wallAfterLoss": 1.446,
+      "tick": 1524,
+      "elapsed": 25.4,
+      "hp": 0,
+      "result": "lose",
+      "screen": "summary",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "defeat",
+      "activeClip": "Defeat",
+      "activeTime": 1,
+      "activeDuration": 1,
+      "grounding": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -4.598214035228532e-9,
+          "maxWorldY": 0.19659602981461344,
+          "supportLow2": 0.002964984935616387,
+          "left": {
+            "count": 4139,
+            "min": -4.598214035228532e-9,
+            "low2": 0.002964984935616387
+          },
+          "right": {
+            "count": 3734,
+            "min": 0.0002845477437835361,
+            "low2": 0.006324662486410627
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 6.722534542653435e-10,
+          "maxWorldY": 0.20765947498857293,
+          "supportLow2": 0.0071564937594682946,
+          "left": {
+            "count": 1867,
+            "min": 0.006916262358067771,
+            "low2": 0.01129068096868727
+          },
+          "right": {
+            "count": 2061,
+            "min": 6.722534542653435e-10,
+            "low2": 0.0071564937594682946
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    }
+  ],
+  "controls": {
+    "restarted": {
+      "tick": 8,
+      "elapsed": 0.13333333333333333,
+      "hp": 120,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "activeState": "idle",
+      "activeClip": "Idle",
+      "activeTime": 0.11666666666666667,
+      "activeDuration": 2
+    },
+    "moved": {
+      "tick": 24,
+      "elapsed": 0.4,
+      "hp": 120,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": -0.2935954565750432,
+        "z": 1.1140469431230557
+      },
+      "activeState": "idle",
+      "activeClip": "Idle",
+      "activeTime": 0.03333333333333338,
+      "activeDuration": 2
+    },
+    "paused": {
+      "tick": 24,
+      "elapsed": 0.4,
+      "hp": 120,
+      "result": null,
+      "screen": "play",
+      "paused": true,
+      "position": {
+        "x": -0.2935954565750432,
+        "z": 1.1140469431230557
+      },
+      "activeState": "idle",
+      "activeClip": "Idle",
+      "activeTime": 0.03333333333333338,
+      "activeDuration": 2
+    },
+    "heldWhilePaused": {
+      "tick": 24,
+      "elapsed": 0.4,
+      "hp": 120,
+      "result": null,
+      "screen": "play",
+      "paused": true,
+      "position": {
+        "x": -0.2935954565750432,
+        "z": 1.1140469431230557
+      },
+      "activeState": "idle",
+      "activeClip": "Idle",
+      "activeTime": 0.03333333333333338,
+      "activeDuration": 2
+    },
+    "resumed": {
+      "tick": 40,
+      "elapsed": 0.6666666666666666,
+      "hp": 120,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "position": {
+        "x": 0.6556399615073977,
+        "z": 0.7994803825069383
+      },
+      "activeState": "idle",
+      "activeClip": "Idle",
+      "activeTime": 0.016666666666666607,
+      "activeDuration": 2
+    }
+  },
+  "naturalLoss": {
+    "tick": 1524,
+    "elapsed": 25.4,
+    "hp": 0,
+    "result": "lose",
+    "screen": "summary",
+    "paused": false,
+    "position": {
+      "x": 0,
+      "z": 2
+    },
+    "activeState": "defeat",
+    "activeClip": "Defeat",
+    "activeTime": 0.059099999994039365,
+    "activeDuration": 1
+  },
+  "frames": [
+    {
+      "name": "frame-00000.jpg",
+      "time": 1796069587.385447
+    },
+    {
+      "name": "frame-00001.jpg",
+      "time": 1796069587.418773
+    },
+    {
+      "name": "frame-00002.jpg",
+      "time": 1796069587.452194
+    },
+    {
+      "name": "frame-00003.jpg",
+      "time": 1796069587.485473
+    },
+    {
+      "name": "frame-00004.jpg",
+      "time": 1796069587.518805
+    },
+    {
+      "name": "frame-00005.jpg",
+      "time": 1796069587.68543
+    },
+    {
+      "name": "frame-00006.jpg",
+      "time": 1796069587.718776
+    },
+    {
+      "name": "frame-00007.jpg",
+      "time": 1796069587.752155
+    },
+    {
+      "name": "frame-00008.jpg",
+      "time": 1796069587.785427
+    },
+    {
+      "name": "frame-00009.jpg",
+      "time": 1796069587.818771
+    },
+    {
+      "name": "frame-00010.jpg",
+      "time": 1796069587.852129
+    },
+    {
+      "name": "frame-00011.jpg",
+      "time": 1796069587.885432
+    },
+    {
+      "name": "frame-00012.jpg",
+      "time": 1796069587.918822
+    },
+    {
+      "name": "frame-00013.jpg",
+      "time": 1796069587.95215
+    },
+    {
+      "name": "frame-00014.jpg",
+      "time": 1796069588.218772
+    },
+    {
+      "name": "frame-00015.jpg",
+      "time": 1796069588.252111
+    },
+    {
+      "name": "frame-00016.jpg",
+      "time": 1796069588.285439
+    },
+    {
+      "name": "frame-00017.jpg",
+      "time": 1796069588.352179
+    },
+    {
+      "name": "frame-00018.jpg",
+      "time": 1796069588.385445
+    },
+    {
+      "name": "frame-00019.jpg",
+      "time": 1796069588.418802
+    },
+    {
+      "name": "frame-00020.jpg",
+      "time": 1796069588.452106
+    },
+    {
+      "name": "frame-00021.jpg",
+      "time": 1796069588.485439
+    },
+    {
+      "name": "frame-00022.jpg",
+      "time": 1796069588.518799
+    },
+    {
+      "name": "frame-00023.jpg",
+      "time": 1796069588.735447
+    },
+    {
+      "name": "frame-00024.jpg",
+      "time": 1796069588.768767
+    },
+    {
+      "name": "frame-00025.jpg",
+      "time": 1796069588.802099
+    },
+    {
+      "name": "frame-00026.jpg",
+      "time": 1796069588.835431
+    },
+    {
+      "name": "frame-00027.jpg",
+      "time": 1796069588.868789
+    },
+    {
+      "name": "frame-00028.jpg",
+      "time": 1796069588.902105
+    },
+    {
+      "name": "frame-00029.jpg",
+      "time": 1796069588.935449
+    },
+    {
+      "name": "frame-00030.jpg",
+      "time": 1796069589.002114
+    },
+    {
+      "name": "frame-00031.jpg",
+      "time": 1796069588.968797
+    },
+    {
+      "name": "frame-00032.jpg",
+      "time": 1796069589.185426
+    },
+    {
+      "name": "frame-00033.jpg",
+      "time": 1796069589.218755
+    },
+    {
+      "name": "frame-00034.jpg",
+      "time": 1796069589.252176
+    },
+    {
+      "name": "frame-00035.jpg",
+      "time": 1796069589.28552
+    }
+  ],
+  "assertions": {
+    "lossWasNatural": true,
+    "endingTickFrozen": true,
+    "endingTimeAdvances": true,
+    "defeatFullyClamped": true,
+    "standPose": "standing bowed defeat, no claim of a collapse animation",
+    "restartClearsResult": true,
+    "inputWorksAfterRestart": true,
+    "pauseFreezesTick": true,
+    "pauseFreezesPosition": true,
+    "resumeRestoresInput": true
+  },
+  "errors": []
+}

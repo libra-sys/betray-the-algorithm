@@ -1,0 +1,229 @@
+{
+  "scope": "alpha04 frozen. UI fixtures are isolated and do not prove progression; defeat uses continuous actual clock without combat input.",
+  "fixtures": [
+    {
+      "f": {
+        "authorizations": 3,
+        "bossHp": 123
+      },
+      "v": {
+        "fixtureOnly": true,
+        "storyPhase": "revoke",
+        "result": null,
+        "exitPassable": false,
+        "target": "三权齐备 · 击破裁决核心",
+        "targetState": "core-fight",
+        "counts": "核心 123/4200 · 权限 3/3",
+        "gate": "三锁芯已撤销 · 凭证仅用于伤害 · 核心 123/4200",
+        "title": "同类有效记录 0/3 · 记录总数 0/12 · 凭证 0/3 · 当前层可回写凭证 无 · 授权 3/3 · 三锁芯已撤销；现有凭证仅用于伤害 · 记录时限12s / 凭证时限15s",
+        "chip": "三权齐备 · 击破裁决核心"
+      }
+    },
+    {
+      "f": {
+        "authorizations": 3,
+        "bossHp": 0,
+        "exitOpen": false
+      },
+      "v": {
+        "fixtureOnly": true,
+        "storyPhase": "escape",
+        "result": null,
+        "exitPassable": false,
+        "target": "核心停机 · 等出口开启",
+        "targetState": "exit-wait",
+        "counts": "核心 0/4200 · 权限 3/3",
+        "gate": "三锁芯已撤销 · 核心停机 · 等出口开启",
+        "title": "同类有效记录 0/3 · 记录总数 0/12 · 凭证 0/3 · 当前层可回写凭证 无 · 授权 3/3 · 三锁芯已撤销；现有凭证仅用于伤害 · 记录时限12s / 凭证时限15s",
+        "chip": "核心停机 · 等待出口开启"
+      }
+    },
+    {
+      "f": {
+        "authorizations": 3,
+        "bossHp": 0,
+        "exitOpen": true
+      },
+      "v": {
+        "fixtureOnly": true,
+        "storyPhase": "escape",
+        "result": null,
+        "exitPassable": true,
+        "target": "沿亮线走入中央出口",
+        "targetState": "escape",
+        "counts": "核心 0/4200 · 权限 3/3",
+        "gate": "三锁芯已撤销 · 核心停机 · 出口已开启",
+        "title": "同类有效记录 0/3 · 记录总数 0/12 · 凭证 0/3 · 当前层可回写凭证 无 · 授权 3/3 · 三锁芯已撤销；现有凭证仅用于伤害 · 记录时限12s / 凭证时限15s",
+        "chip": "出口已开启 · 前往场地后方中央"
+      }
+    }
+  ],
+  "defeatEarly": {
+    "screen": "summary",
+    "tick": 1524,
+    "result": "lose",
+    "hp": 0,
+    "model": {
+      "clipNames": [
+        "Idle",
+        "Run",
+        "Attack1",
+        "Attack2",
+        "Attack3",
+        "Thrust",
+        "Sweep",
+        "Heavy",
+        "DodgeAttack",
+        "Riposte",
+        "GuardCounter",
+        "SkillFollowup",
+        "Dodge",
+        "Guard",
+        "Parry",
+        "Skill",
+        "Ultimate",
+        "Feint",
+        "Hit",
+        "Victory",
+        "Defeat",
+        "DashAttack",
+        "DodgeCounter",
+        "StaggerPunish",
+        "ChargeHeavy",
+        "GuardMove",
+        "ChargedHeavy",
+        "GuardHeavy",
+        "RecordField",
+        "VeilField",
+        "ProofRewrite",
+        "RevokeVerdict"
+      ],
+      "bones": 18,
+      "skinnedMeshes": 1,
+      "gripCorrectiveVertices": 714,
+      "locomotion": {
+        "active": false,
+        "weight": 0,
+        "speed": 0,
+        "phase": 0,
+        "supportSamples": 0,
+        "maxSupportError": 0,
+        "unreachableSamples": 0,
+        "supportUnreachableSamples": 0,
+        "correctiveSteps": 0
+      },
+      "activeTime": 0.04740000000596112,
+      "activeDuration": 1,
+      "activeState": "defeat",
+      "activeClip": "Defeat"
+    },
+    "held": [],
+    "audio": {
+      "state": "running",
+      "scene": "defeat",
+      "paused": false,
+      "activeVoices": 14,
+      "musicVoices": 12,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    }
+  },
+  "defeatLater": {
+    "screen": "summary",
+    "tick": 1524,
+    "result": "lose",
+    "hp": 0,
+    "model": {
+      "clipNames": [
+        "Idle",
+        "Run",
+        "Attack1",
+        "Attack2",
+        "Attack3",
+        "Thrust",
+        "Sweep",
+        "Heavy",
+        "DodgeAttack",
+        "Riposte",
+        "GuardCounter",
+        "SkillFollowup",
+        "Dodge",
+        "Guard",
+        "Parry",
+        "Skill",
+        "Ultimate",
+        "Feint",
+        "Hit",
+        "Victory",
+        "Defeat",
+        "DashAttack",
+        "DodgeCounter",
+        "StaggerPunish",
+        "ChargeHeavy",
+        "GuardMove",
+        "ChargedHeavy",
+        "GuardHeavy",
+        "RecordField",
+        "VeilField",
+        "ProofRewrite",
+        "RevokeVerdict"
+      ],
+      "bones": 18,
+      "skinnedMeshes": 1,
+      "gripCorrectiveVertices": 714,
+      "locomotion": {
+        "active": false,
+        "weight": 0,
+        "speed": 0,
+        "phase": 0,
+        "supportSamples": 0,
+        "maxSupportError": 0,
+        "unreachableSamples": 0,
+        "supportUnreachableSamples": 0,
+        "correctiveSteps": 0
+      },
+      "activeTime": 1,
+      "activeDuration": 1,
+      "activeState": "defeat",
+      "activeClip": "Defeat"
+    },
+    "held": [],
+    "audio": {
+      "state": "running",
+      "scene": "defeat",
+      "paused": false,
+      "activeVoices": 10,
+      "musicVoices": 10,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    }
+  },
+  "wallSeconds": 26.698,
+  "buttons": [
+    {
+      "id": "start",
+      "text": "重新挑战主线 ↻"
+    },
+    {
+      "id": "home",
+      "text": "返回入口"
+    }
+  ],
+  "errors": []
+}

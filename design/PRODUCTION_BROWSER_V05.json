@@ -1,0 +1,21 @@
+{
+  "errors": [],
+  "httpRequests": [],
+  "dataRequests": 0,
+  "blobRequests": 0,
+  "hook": "undefined",
+  "models": "学习实验的护盾每阶段恢复。人物使用你生成的模型与自动初绑动作，衣料与关节仍需精修。",
+  "bossAfterKeyboard": "模拟壳 2368 / 2400",
+  "clock": "176.7",
+  "overlayDuring": "学习实验：亲自训练后，在相同陌生情境里比较策略。自由对抗：全程由你操作，用连段、佯攻与反击击败不断学习的 ORACLE。",
+  "pauseStable": true,
+  "layout390": {
+    "width": 390,
+    "scrollWidth": 375
+  },
+  "layout844": {
+    "width": 844,
+    "scrollWidth": 829
+  },
+  "passed": true
+}

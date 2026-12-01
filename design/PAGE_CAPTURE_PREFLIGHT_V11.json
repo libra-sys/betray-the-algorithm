@@ -1,0 +1,14 @@
+{
+  "candidate": "alpha06",
+  "preflightOnly": true,
+  "noFramesPersisted": true,
+  "noVideoRecorded": true,
+  "seconds": 4.024,
+  "frames": 202,
+  "averageFps": 50.19880715705765,
+  "p95GapSeconds": 0.033349037170410156,
+  "maximumGapSeconds": 0.05001521110534668,
+  "estimatedPayloadMegabytes": 57.34778308868408,
+  "errors": [],
+  "boundary": "Short live capture throughput counter, no frames/audio/video saved and no formal demo recorded. Does not measure later JPEG disk-write/encode overhead or prove final-film quality."
+}

@@ -1,0 +1,52 @@
+{
+  "label": "portrait-bias45-01",
+  "url": "http://127.0.0.1:8883/",
+  "viewport": [
+    390,
+    844
+  ],
+  "frames": [
+    {
+      "name": "default",
+      "tick": 19,
+      "hp": 120,
+      "player": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.22124838417818615,
+        "z": 0.01162496907408012
+      },
+      "yaw": 0.32,
+      "camera": [
+        2.719697990486927,
+        3.1037506923304425,
+        9.08465548211153
+      ],
+      "paused": false
+    },
+    {
+      "name": "guard-forward",
+      "tick": 56,
+      "hp": 120,
+      "player": {
+        "x": -0.23592492046208832,
+        "z": 1.2880734364381679
+      },
+      "boss": {
+        "x": 0.6685606009307361,
+        "z": 0.08075341020030224
+      },
+      "yaw": 0.32,
+      "camera": [
+        2.80271545561952,
+        3.1037506923304425,
+        8.783050550254806
+      ],
+      "paused": false
+    }
+  ],
+  "errors": [],
+  "boundary": "Actual normal-clock W+G at default yaw, desktop portrait viewport, not a physical phone."
+}

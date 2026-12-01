@@ -1,0 +1,21 @@
+{
+  "hook": "undefined",
+  "menu": "零被判定为不可泛化，180秒后即将归档。先知从真实行为学习反制；零要训练它的判断，再亲手推翻裁决。",
+  "rejected": "没有反证凭证：先录下习惯，再在冻结预测后改变行动，让整套反制落空。",
+  "samples": "证据 4 · 凭证 0 · 授权 0/3",
+  "phase": "第零号裁决庭 · 推翻预测",
+  "gate": "授权 0/3 · 下一锁芯 ≤ 4200护盾 · 证据 10s",
+  "noElementCopy": true,
+  "pauseStable": true,
+  "layout390": {
+    "width": 390,
+    "scrollWidth": 390
+  },
+  "layout844": {
+    "width": 844,
+    "scrollWidth": 844
+  },
+  "http": [],
+  "errors": [],
+  "passed": true
+}

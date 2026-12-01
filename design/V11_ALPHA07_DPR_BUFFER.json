@@ -1,0 +1,31 @@
+{
+  "candidate": "alpha07",
+  "dpr": 2,
+  "viewport": [
+    1920,
+    1080
+  ],
+  "buffer": [
+    2880,
+    1620
+  ],
+  "css": {
+    "x": 0,
+    "y": 0,
+    "width": 1920,
+    "height": 1080,
+    "top": 0,
+    "right": 1920,
+    "bottom": 1080,
+    "left": 0
+  },
+  "cameraYaw": 0.32,
+  "drawCalls": 99,
+  "models": {
+    "zero": "model",
+    "oracle": "model"
+  },
+  "screen": "play",
+  "errors": [],
+  "boundary": "Independent buffer dimensions only. Not an FPS comparison or hardware benchmark."
+}

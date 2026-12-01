@@ -1,0 +1,24 @@
+# Allowlist: no credentials, working evidence, local weights, or installed dependencies.
+**
+!package.json
+!package-lock.json
+!LICENSE
+!index.html
+!tsconfig.json
+!vite.config.ts
+!src/
+!src/**
+!public/
+!public/**
+!server/
+!server/**
+!scripts/
+!scripts/standalone.mjs
+!Dockerfile
+!.dockerignore
+**/.env*
+**/node_modules/**
+**/*.gguf
+**/*.safetensors
+**/*.pt
+**/*.pth

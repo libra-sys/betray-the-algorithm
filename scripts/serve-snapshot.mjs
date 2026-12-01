@@ -1,0 +1,10 @@
+import { createServer } from 'vite';
+import { readFile } from 'node:fs/promises';
+import { resolve, sep } from 'node:path';
+const root = resolve('work/v11', process.argv[2] ?? ''), allowed = resolve('work/v11') + sep;
+if (!root.startsWith(allowed)) throw Error('Snapshot must be inside the current task');
+const manifest = JSON.parse(await readFile(resolve(root, 'snapshot-manifest.json'), 'utf8'));
+if (!manifest.stable) throw Error('Unstable source snapshot cannot be served');
+const server = await createServer({ root, cacheDir: resolve(root, '.vite-cache'), server: { host: '127.0.0.1', port: Number(process.argv[3] ?? 8885), strictPort: true, fs: { allow: [root, resolve('node_modules')] } } });
+await server.listen(); server.printUrls();
+for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, async () => { await server.close(); process.exit(0); });

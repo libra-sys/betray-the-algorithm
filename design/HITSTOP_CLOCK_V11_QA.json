@@ -1,0 +1,749 @@
+{
+  "nominalHitstopMs": 42,
+  "actualRenderTickHoldMs": 50.09999999999991,
+  "firstImpact": {
+    "t": 2257.5,
+    "tick": 57,
+    "move": "charged-heavy",
+    "impact": 57
+  },
+  "resume": {
+    "t": 2307.6,
+    "tick": 58,
+    "move": "charged-heavy",
+    "impact": 57
+  },
+  "frames": [
+    {
+      "t": 1307.6,
+      "tick": 0,
+      "move": null
+    },
+    {
+      "t": 1391.2,
+      "tick": 6,
+      "move": null
+    },
+    {
+      "t": 1424.2,
+      "tick": 7,
+      "move": null
+    },
+    {
+      "t": 1440.9,
+      "tick": 8,
+      "move": null
+    },
+    {
+      "t": 1457.6,
+      "tick": 9,
+      "move": null
+    },
+    {
+      "t": 1474.5,
+      "tick": 10,
+      "move": null
+    },
+    {
+      "t": 1491.1,
+      "tick": 11,
+      "move": null
+    },
+    {
+      "t": 1507.5,
+      "tick": 12,
+      "move": null
+    },
+    {
+      "t": 1524.2,
+      "tick": 13,
+      "move": null
+    },
+    {
+      "t": 1541.2,
+      "tick": 15,
+      "move": null
+    },
+    {
+      "t": 1557.8,
+      "tick": 15,
+      "move": null
+    },
+    {
+      "t": 1574.4,
+      "tick": 16,
+      "move": null
+    },
+    {
+      "t": 1590.9,
+      "tick": 17,
+      "move": null
+    },
+    {
+      "t": 1607.6,
+      "tick": 18,
+      "move": null
+    },
+    {
+      "t": 1624.2,
+      "tick": 19,
+      "move": null
+    },
+    {
+      "t": 1641.2,
+      "tick": 21,
+      "move": null
+    },
+    {
+      "t": 1657.6,
+      "tick": 21,
+      "move": null
+    },
+    {
+      "t": 1674.2,
+      "tick": 22,
+      "move": null
+    },
+    {
+      "t": 1691.2,
+      "tick": 24,
+      "move": null
+    },
+    {
+      "t": 1707.7,
+      "tick": 24,
+      "move": null
+    },
+    {
+      "t": 1724.4,
+      "tick": 25,
+      "move": null
+    },
+    {
+      "t": 1741.3,
+      "tick": 27,
+      "move": null
+    },
+    {
+      "t": 1757.6,
+      "tick": 27,
+      "move": null
+    },
+    {
+      "t": 1774.4,
+      "tick": 28,
+      "move": null
+    },
+    {
+      "t": 1791.5,
+      "tick": 30,
+      "move": null
+    },
+    {
+      "t": 1807.6,
+      "tick": 30,
+      "move": null
+    },
+    {
+      "t": 1824.2,
+      "tick": 31,
+      "move": null
+    },
+    {
+      "t": 1840.9,
+      "tick": 32,
+      "move": null
+    },
+    {
+      "t": 1857.8,
+      "tick": 33,
+      "move": null
+    },
+    {
+      "t": 1874.3,
+      "tick": 34,
+      "move": null
+    },
+    {
+      "t": 1891.3,
+      "tick": 36,
+      "move": null
+    },
+    {
+      "t": 1907.8,
+      "tick": 36,
+      "move": null
+    },
+    {
+      "t": 1924.3,
+      "tick": 37,
+      "move": null
+    },
+    {
+      "t": 1941,
+      "tick": 38,
+      "move": null
+    },
+    {
+      "t": 1957.5,
+      "tick": 39,
+      "move": null
+    },
+    {
+      "t": 1974.2,
+      "tick": 40,
+      "move": null
+    },
+    {
+      "t": 1991.2,
+      "tick": 42,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2007.8,
+      "tick": 42,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2024.4,
+      "tick": 43,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2041.2,
+      "tick": 45,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2057.6,
+      "tick": 45,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2074.3,
+      "tick": 46,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2090.9,
+      "tick": 47,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2107.8,
+      "tick": 48,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2124.4,
+      "tick": 49,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2141.1,
+      "tick": 50,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2157.7,
+      "tick": 51,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2174.4,
+      "tick": 52,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2191.3,
+      "tick": 54,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2207.6,
+      "tick": 54,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2224.3,
+      "tick": 55,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2240.9,
+      "tick": 56,
+      "move": "charged-heavy"
+    },
+    {
+      "t": 2257.5,
+      "tick": 57,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2274.3,
+      "tick": 57,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2290.9,
+      "tick": 57,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2307.6,
+      "tick": 58,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2324.2,
+      "tick": 58,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2341,
+      "tick": 60,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2357.6,
+      "tick": 61,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2374.2,
+      "tick": 61,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2390.9,
+      "tick": 63,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2407.8,
+      "tick": 64,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2424.2,
+      "tick": 64,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2440.9,
+      "tick": 66,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2457.6,
+      "tick": 67,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2474.4,
+      "tick": 68,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2490.9,
+      "tick": 69,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2507.6,
+      "tick": 70,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2524.5,
+      "tick": 71,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2540.9,
+      "tick": 72,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2557.7,
+      "tick": 73,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2574.6,
+      "tick": 74,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2591.1,
+      "tick": 75,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2607.5,
+      "tick": 75,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2624.5,
+      "tick": 77,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2641,
+      "tick": 78,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2657.7,
+      "tick": 79,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2674.4,
+      "tick": 80,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2690.9,
+      "tick": 81,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2707.9,
+      "tick": 82,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2724.1,
+      "tick": 82,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2741.3,
+      "tick": 84,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2757.6,
+      "tick": 85,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2774.3,
+      "tick": 86,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2791.4,
+      "tick": 87,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2807.7,
+      "tick": 88,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2824.7,
+      "tick": 89,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2840.9,
+      "tick": 90,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2857.6,
+      "tick": 91,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2874.3,
+      "tick": 92,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2891.3,
+      "tick": 93,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2907.6,
+      "tick": 94,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2924.4,
+      "tick": 95,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2941,
+      "tick": 96,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2957.6,
+      "tick": 97,
+      "move": "charged-heavy",
+      "impact": 57
+    },
+    {
+      "t": 2974.3,
+      "tick": 98,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 2990.9,
+      "tick": 99,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3007.6,
+      "tick": 100,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3024.4,
+      "tick": 101,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3041.4,
+      "tick": 102,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3057.9,
+      "tick": 103,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3074.4,
+      "tick": 104,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3091.2,
+      "tick": 105,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3107.8,
+      "tick": 106,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3124.4,
+      "tick": 107,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3141.1,
+      "tick": 108,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3157.6,
+      "tick": 109,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3174.2,
+      "tick": 109,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3190.8,
+      "tick": 110,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3207.5,
+      "tick": 111,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3224.2,
+      "tick": 112,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3241.2,
+      "tick": 114,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3257.6,
+      "tick": 115,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3274.3,
+      "tick": 116,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3291.1,
+      "tick": 117,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3307.7,
+      "tick": 118,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3324.5,
+      "tick": 119,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3341,
+      "tick": 120,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3357.7,
+      "tick": 121,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3374.2,
+      "tick": 121,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3391,
+      "tick": 123,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3407.8,
+      "tick": 124,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3424.7,
+      "tick": 125,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3441.1,
+      "tick": 126,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3457.8,
+      "tick": 127,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3474.3,
+      "tick": 128,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3491,
+      "tick": 129,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3507.6,
+      "tick": 130,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3524.2,
+      "tick": 130,
+      "move": null,
+      "impact": 57
+    },
+    {
+      "t": 3541.1,
+      "tick": 132,
+      "move": null,
+      "impact": 57
+    }
+  ],
+  "errors": [],
+  "boundary": "Continuous production RAF and real held/released H, no manual clock or game state mutation. Hold includes frame quantization, not human reaction latency.",
+  "passed": true
+}

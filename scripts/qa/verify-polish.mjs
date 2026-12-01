@@ -1,0 +1,31 @@
+import{withBrowser,sleep}from'./browser-session.mjs';import{writeFile}from'node:fs/promises';import{resolve}from'node:path';
+await withBrowser(async({send,evaluate,key,capture,errors})=>{
+ await send('Page.addScriptToEvaluateOnNewDocument',{source:"try{localStorage.removeItem('betray-muted')}catch{}"});
+ await send('Page.navigate',{url:'http://127.0.0.1:8881/'});
+ let ready=false;for(let i=0;i<200;i++){ready=await evaluate("Boolean(window.__learningTest&&document.querySelector('.asset-note')?.textContent.includes('人物使用'))");if(ready)break;await sleep(150)}if(!ready)throw Error('UI unavailable');
+ await evaluate("localStorage.removeItem('betray-muted')");
+ const report={before:await evaluate('window.__learningTest.snapshot().audio')};
+ await send('Runtime.evaluate',{expression:"document.querySelector('#start').click()",userGesture:true});await sleep(280);
+ await evaluate('window.__learningTest.manual(true)');
+ report.started=await evaluate('({audio:window.__learningTest.snapshot().audio,screen:window.__learningTest.snapshot().screen})');
+ report.settingsVisible=await evaluate("(()=>{const b=document.querySelector('.settings-menu>summary').getBoundingClientRect();return b.width>0&&b.height>0})()");
+ await evaluate("document.querySelector('.settings-menu').open=true");await sleep(100);
+ report.settingsPaused=await evaluate('({paused:window.__learningTest.snapshot().paused,audio:window.__learningTest.snapshot().audio.state})');
+ const beforeTick=await evaluate('window.__learningTest.snapshot().game.tick');await evaluate('window.__learningTest.advanceUsingKeys(60)');report.settingsFrozen=beforeTick===await evaluate('window.__learningTest.snapshot().game.tick');
+ await evaluate("(()=>{for(const[id,v]of[['music-volume','42'],['sfx-volume','73']]){const x=document.getElementById(id);x.value=v;x.dispatchEvent(new Event('input',{bubbles:true}))}})()");
+ report.volumes=await evaluate('window.__learningTest.snapshot().audio.volumes');
+ await key('Escape');await key('Escape','keyUp');await sleep(100);
+ report.settingsClosed=await evaluate('({open:document.querySelector(".settings-menu").open,paused:window.__learningTest.snapshot().paused,audio:window.__learningTest.snapshot().audio.state})');
+ await key('Escape');await key('Escape','keyUp');await sleep(90);report.escapePause=await evaluate('({paused:window.__learningTest.snapshot().paused,audio:window.__learningTest.snapshot().audio.state})');
+ await evaluate("document.querySelector('#home').click()");await sleep(80);report.home=await evaluate('({screen:window.__learningTest.snapshot().screen,audio:window.__learningTest.snapshot().audio})');
+ await send('Runtime.evaluate',{expression:"document.querySelector('#start').click()",userGesture:true});await evaluate('window.__learningTest.manual(true)');
+ const loss=await evaluate("(()=>{const s=window.__learningTest.advance({moveX:0,moveZ:0},12000);return{result:s.game.result,hp:s.game.hp,screen:s.screen,held:s.heldKeys,auth:s.game.protocol.authorizations}})()");
+ report.loss=loss;await sleep(100);await capture(resolve('design/visuals/full-loss-screen.png'));
+ await evaluate("document.querySelector('#start').click();window.__learningTest.manual(true)");await sleep(100);
+ report.restarted=await evaluate('(()=>{const s=window.__learningTest.snapshot();return{hp:s.game.hp,boss:s.game.bossHp,auth:s.game.protocol.authorizations,evidence:s.game.protocol.evidence.length,audio:s.audio}})()');
+ report.chain=await evaluate("document.querySelector('.algorithm-chain').textContent");
+ for(const[width,height]of[[390,844],[844,390]]){await send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false});await sleep(60);report[`layout${width}`]=await evaluate('({width:innerWidth,scroll:document.documentElement.scrollWidth})')}
+ report.errors=errors;
+ report.passed=report.started.audio.state==='running'&&report.settingsVisible&&report.settingsPaused.paused&&report.settingsPaused.audio==='suspended'&&report.settingsFrozen&&!report.settingsClosed.open&&!report.settingsClosed.paused&&report.settingsClosed.audio==='running'&&report.escapePause.paused&&report.escapePause.audio==='suspended'&&report.home.screen==='menu'&&loss.result==='lose'&&report.restarted.hp===120&&report.restarted.boss===4200&&report.restarted.auth===0&&report.restarted.audio.activeVoices<=96&&report.volumes.music===.42&&report.volumes.sfx===.73&&report.chain.includes('Q-learning')&&report.layout390.scroll<=390&&report.layout844.scroll<=844&&errors.length===0;
+ await writeFile('design/POLISH_BROWSER.json',JSON.stringify(report,null,2));console.log(JSON.stringify(report));if(!report.passed)process.exitCode=1;
+});

@@ -1,0 +1,123 @@
+{
+  "cases": [
+    {
+      "name": "Escape closes details and resumes",
+      "state": {
+        "paused": false,
+        "tick": 0,
+        "details": false,
+        "settings": false,
+        "review": false,
+        "pauseClass": false,
+        "overlay": false
+      },
+      "wantPaused": false
+    },
+    {
+      "name": "closing outer reader keeps .settings-menu paused",
+      "state": {
+        "paused": true,
+        "tick": 0,
+        "details": false,
+        "settings": true,
+        "review": false,
+        "pauseClass": false,
+        "overlay": false
+      },
+      "wantPaused": true
+    },
+    {
+      "name": "closing last reader resumes",
+      "state": {
+        "paused": false,
+        "tick": 0,
+        "details": false,
+        "settings": false,
+        "review": false,
+        "pauseClass": false,
+        "overlay": false
+      },
+      "wantPaused": false
+    },
+    {
+      "name": "closing outer reader keeps .protocol-details paused",
+      "state": {
+        "paused": true,
+        "tick": 0,
+        "details": true,
+        "settings": false,
+        "review": false,
+        "pauseClass": false,
+        "overlay": false
+      },
+      "wantPaused": true
+    },
+    {
+      "name": "closing last reader resumes",
+      "state": {
+        "paused": false,
+        "tick": 0,
+        "details": false,
+        "settings": false,
+        "review": false,
+        "pauseClass": false,
+        "overlay": false
+      },
+      "wantPaused": false
+    },
+    {
+      "name": "original manual pause is preserved",
+      "state": {
+        "paused": true,
+        "tick": 0,
+        "details": false,
+        "settings": false,
+        "review": false,
+        "pauseClass": true,
+        "overlay": true
+      },
+      "wantPaused": true
+    },
+    {
+      "name": "enter algorithm view from details stays paused",
+      "state": {
+        "paused": true,
+        "tick": 0,
+        "details": false,
+        "settings": false,
+        "review": true,
+        "pauseClass": false,
+        "overlay": false
+      },
+      "wantPaused": true
+    },
+    {
+      "name": "Escape returns from algorithm view and resumes",
+      "state": {
+        "paused": false,
+        "tick": 0,
+        "details": false,
+        "settings": false,
+        "review": false,
+        "pauseClass": false,
+        "overlay": false
+      },
+      "wantPaused": false
+    },
+    {
+      "name": "restart clears reader and resume ownership",
+      "state": {
+        "paused": false,
+        "tick": 0,
+        "details": false,
+        "settings": false,
+        "review": false,
+        "pauseClass": false,
+        "overlay": false
+      },
+      "wantPaused": false
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,111 @@
+{
+  "candidate": "alpha05",
+  "cases": [
+    {
+      "name": "back",
+      "tick": 171,
+      "hp": 120,
+      "player": {
+        "x": 3.334405542530859,
+        "z": 9.7
+      },
+      "camera": [
+        4.389893910050245,
+        4.116639906378545,
+        9.45
+      ],
+      "target": [
+        2.9232517695141103,
+        1.05,
+        8.359310554078116
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "paused": false
+    },
+    {
+      "name": "corner",
+      "tick": 328,
+      "hp": 120,
+      "player": {
+        "x": 9.7,
+        "z": 7.036669786783582
+      },
+      "camera": [
+        9.45,
+        3.2368140919568624,
+        9.45
+      ],
+      "target": [
+        8.726852477301632,
+        1.05,
+        6.803626752783851
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "paused": false
+    },
+    {
+      "name": "orbited",
+      "tick": 372,
+      "hp": 120,
+      "player": {
+        "x": 9.7,
+        "z": 7.036669786783582
+      },
+      "camera": [
+        9.45,
+        3.460540355332572,
+        4.851894933445175
+      ],
+      "target": [
+        8.79998897424897,
+        1.05,
+        7.127341574953523
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "paused": false
+    },
+    {
+      "name": "zoom",
+      "tick": 401,
+      "hp": 120,
+      "player": {
+        "x": 9.7,
+        "z": 7.036669786783582
+      },
+      "camera": [
+        9.45,
+        3.789458616018113,
+        5.291269938748092
+      ],
+      "target": [
+        8.799999966618936,
+        1.05,
+        7.092665196608868
+      ],
+      "safety": {
+        "mode": "court",
+        "targetZMin": -8.8,
+        "positionClamped": true,
+        "closeFraming": true
+      },
+      "paused": false
+    }
+  ],
+  "errors": [],
+  "boundary": "Actual WASD, right drag and wheel at a naturally reached court boundary. Screenshots require visual inspection; this is not a subjective human camera comfort test."
+}

@@ -1,0 +1,62 @@
+{
+  "candidate": "alpha05",
+  "recording": false,
+  "actualKeyboard": true,
+  "decision": {
+    "moveX": 0,
+    "moveZ": 0,
+    "command": "attack",
+    "tick": 228,
+    "hp": 120,
+    "bossHp": 3959,
+    "authorizations": 1,
+    "result": null,
+    "screen": "play",
+    "paused": false,
+    "yaw": 0.32
+  },
+  "pausedTick": [
+    228,
+    228
+  ],
+  "audioDuringReview": {
+    "state": "suspended",
+    "scene": "combat",
+    "paused": true,
+    "activeVoices": 18,
+    "musicVoices": 10,
+    "voiceLimit": 96,
+    "dropped": 0,
+    "volumes": {
+      "master": 0.9,
+      "music": 0.85,
+      "sfx": 0.9,
+      "ui": 0.75
+    },
+    "unlockFailure": null,
+    "disposed": false
+  },
+  "resumed": {
+    "tick": 240,
+    "paused": false,
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 15,
+      "musicVoices": 8,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    }
+  },
+  "errors": [],
+  "boundary": "Normal-clock first authorization via actual keys; static screenshot to plan 07:00 capture, not a recorded video."
+}

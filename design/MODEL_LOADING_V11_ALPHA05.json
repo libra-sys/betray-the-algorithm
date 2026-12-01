@@ -1,0 +1,41 @@
+{
+  "candidate": "alpha05",
+  "boundary": "Native CDP request interception delays only development GLB requests to inspect the startup/loading UX, not a measurement of normal file startup or internet speed. No gameplay state or time injection.",
+  "requests": [
+    {
+      "url": "http://127.0.0.1:8889/src/assets/models/zero-rigged.glb",
+      "type": "XHR"
+    },
+    {
+      "url": "http://127.0.0.1:8889/src/assets/models/oracle-rigged.glb",
+      "type": "XHR"
+    }
+  ],
+  "before": {
+    "screen": "menu",
+    "models": {
+      "zero": "loading",
+      "oracle": "loading"
+    },
+    "disabled": false
+  },
+  "early": {
+    "screen": "play",
+    "models": {
+      "zero": "loading",
+      "oracle": "loading"
+    },
+    "tick": 29,
+    "assetText": "按实际记录诱发先知承诺，再在锁定后改变行动。人物模型载入中。",
+    "assetVisibility": "none"
+  },
+  "after": {
+    "screen": "play",
+    "models": {
+      "zero": "model",
+      "oracle": "model"
+    },
+    "tick": 133
+  },
+  "errors": []
+}

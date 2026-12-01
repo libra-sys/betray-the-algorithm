@@ -1,0 +1,254 @@
+{
+  "candidate": "alpha10",
+  "boundary": "Real reachable mouse/keyboard reading flows and natural idle defeat, no fixture/manual/state mutation, no video",
+  "cases": [
+    {
+      "width": 390,
+      "height": 844,
+      "detail": {
+        "tick": 25,
+        "frozen": true,
+        "paused": true,
+        "audio": "suspended",
+        "details": true,
+        "settings": false,
+        "review": false
+      },
+      "nested": {
+        "tick": 25,
+        "frozen": true,
+        "paused": true,
+        "audio": "suspended",
+        "details": true,
+        "settings": true,
+        "review": false
+      },
+      "settingsClosed": {
+        "tick": 25,
+        "frozen": true,
+        "paused": true,
+        "audio": "suspended",
+        "details": true,
+        "settings": false,
+        "review": false
+      },
+      "detailsClosed": {
+        "tick": 44,
+        "frozen": false,
+        "paused": false,
+        "audio": "running",
+        "details": false,
+        "settings": false,
+        "review": false
+      },
+      "manualRetained": {
+        "tick": 44,
+        "frozen": true,
+        "paused": true,
+        "audio": "suspended",
+        "details": false,
+        "settings": false,
+        "review": false
+      },
+      "resumed": {
+        "tick": 65,
+        "frozen": false,
+        "paused": false,
+        "audio": "running",
+        "details": false,
+        "settings": false,
+        "review": false
+      },
+      "review": {
+        "tick": 66,
+        "frozen": true,
+        "paused": true,
+        "audio": "suspended",
+        "details": false,
+        "settings": false,
+        "review": true
+      },
+      "reviewClosed": {
+        "tick": 87,
+        "frozen": false,
+        "paused": false,
+        "audio": "running",
+        "details": false,
+        "settings": false,
+        "review": false
+      },
+      "restarted": {
+        "tick": 22,
+        "frozen": false,
+        "paused": false,
+        "audio": "running",
+        "details": false,
+        "settings": false,
+        "review": false
+      }
+    },
+    {
+      "width": 390,
+      "height": 667,
+      "detail": {
+        "tick": 14,
+        "frozen": true,
+        "paused": true,
+        "audio": "suspended",
+        "details": true,
+        "settings": false,
+        "review": false
+      },
+      "nested": {
+        "tick": 14,
+        "frozen": true,
+        "paused": true,
+        "audio": "suspended",
+        "details": true,
+        "settings": true,
+        "review": false
+      },
+      "settingsClosed": {
+        "tick": 14,
+        "frozen": true,
+        "paused": true,
+        "audio": "suspended",
+        "details": true,
+        "settings": false,
+        "review": false
+      },
+      "detailsClosed": {
+        "tick": 33,
+        "frozen": false,
+        "paused": false,
+        "audio": "running",
+        "details": false,
+        "settings": false,
+        "review": false
+      },
+      "manualRetained": {
+        "tick": 33,
+        "frozen": true,
+        "paused": true,
+        "audio": "suspended",
+        "details": false,
+        "settings": false,
+        "review": false
+      },
+      "resumed": {
+        "tick": 54,
+        "frozen": false,
+        "paused": false,
+        "audio": "running",
+        "details": false,
+        "settings": false,
+        "review": false
+      },
+      "review": {
+        "tick": 56,
+        "frozen": true,
+        "paused": true,
+        "audio": "suspended",
+        "details": false,
+        "settings": false,
+        "review": true
+      },
+      "reviewClosed": {
+        "tick": 78,
+        "frozen": false,
+        "paused": false,
+        "audio": "running",
+        "details": false,
+        "settings": false,
+        "review": false
+      },
+      "restarted": {
+        "tick": 21,
+        "frozen": false,
+        "paused": false,
+        "audio": "running",
+        "details": false,
+        "settings": false,
+        "review": false
+      }
+    }
+  ],
+  "summary": {
+    "390x667": {
+      "screen": "summary",
+      "result": "lose",
+      "hp": 0,
+      "text": "不可泛化 · 主线结算\n\n先知完成了判定。\n\n零的护盾耗尽，裁决尚未撤销。重新录下习惯，再改变它。用时 25.4 秒，造成伤害 0，承受伤害 120，先知完成 9 次真实 Q 更新。\n\n零的选择由真实行动、锁定预测和成功反证共同决定；本次只证明模型有明确的情境边界。\n\n录痕证据 0 条 · 反证凭证 0 张 · 授权 0/3\n用时 25.4秒 · 造成伤害 0 · 承受伤害 120\n重新挑战主线 ↻\n返回入口",
+      "overflow": false,
+      "buttons": [
+        {
+          "id": "start",
+          "rect": {
+            "x": 20,
+            "y": 436.140625,
+            "width": 140.28125,
+            "height": 50,
+            "top": 436.140625,
+            "right": 160.28125,
+            "bottom": 486.140625,
+            "left": 20
+          },
+          "hit": true
+        },
+        {
+          "id": "home",
+          "rect": {
+            "x": 166.28125,
+            "y": 436.140625,
+            "width": 95.609375,
+            "height": 50,
+            "top": 436.140625,
+            "right": 261.890625,
+            "bottom": 486.140625,
+            "left": 166.28125
+          },
+          "hit": true
+        }
+      ]
+    },
+    "390x844": {
+      "screen": "summary",
+      "result": "lose",
+      "hp": 0,
+      "text": "不可泛化 · 主线结算\n\n先知完成了判定。\n\n零的护盾耗尽，裁决尚未撤销。重新录下习惯，再改变它。用时 25.4 秒，造成伤害 0，承受伤害 120，先知完成 9 次真实 Q 更新。\n\n零的选择由真实行动、锁定预测和成功反证共同决定；本次只证明模型有明确的情境边界。\n\n录痕证据 0 条 · 反证凭证 0 张 · 授权 0/3\n用时 25.4秒 · 造成伤害 0 · 承受伤害 120\n重新挑战主线 ↻\n返回入口",
+      "overflow": false,
+      "buttons": [
+        {
+          "id": "start",
+          "rect": {
+            "x": 20,
+            "y": 524.640625,
+            "width": 140.28125,
+            "height": 50,
+            "top": 524.640625,
+            "right": 160.28125,
+            "bottom": 574.640625,
+            "left": 20
+          },
+          "hit": true
+        },
+        {
+          "id": "home",
+          "rect": {
+            "x": 166.28125,
+            "y": 524.640625,
+            "width": 95.609375,
+            "height": 50,
+            "top": 524.640625,
+            "right": 261.890625,
+            "bottom": 574.640625,
+            "left": 166.28125
+          },
+          "hit": true
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "passed": true
+}

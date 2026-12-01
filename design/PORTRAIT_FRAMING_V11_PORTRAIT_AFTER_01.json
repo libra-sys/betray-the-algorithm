@@ -1,0 +1,52 @@
+{
+  "label": "portrait-after-01",
+  "url": "http://127.0.0.1:8883/",
+  "viewport": [
+    390,
+    844
+  ],
+  "frames": [
+    {
+      "name": "default",
+      "tick": 20,
+      "hp": 120,
+      "player": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.2328434908516246,
+        "z": 0.01291516764123741
+      },
+      "yaw": 0.32,
+      "camera": [
+        2.6735659082715917,
+        3.1037506923304425,
+        9.45
+      ],
+      "paused": false
+    },
+    {
+      "name": "guard-forward",
+      "tick": 55,
+      "hp": 120,
+      "player": {
+        "x": -0.23592492046208832,
+        "z": 1.2880734364381679
+      },
+      "boss": {
+        "x": 0.657376305417988,
+        "z": 0.0765887712840586
+      },
+      "yaw": 0.32,
+      "camera": [
+        2.5865857735792783,
+        3.1037506923304425,
+        9.142377491008293
+      ],
+      "paused": false
+    }
+  ],
+  "errors": [],
+  "boundary": "Actual normal-clock W+G at default yaw, desktop portrait viewport, not a physical phone."
+}

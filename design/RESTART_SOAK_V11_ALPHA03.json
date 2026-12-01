@@ -1,0 +1,191 @@
+{
+  "viewport": [
+    1920,
+    1080
+  ],
+  "baseline": {
+    "cycle": 0,
+    "heap": 9955500,
+    "nodes": 650,
+    "documents": 1,
+    "screen": "menu",
+    "hp": 120,
+    "held": [],
+    "touches": 0,
+    "audio": {
+      "state": "running",
+      "scene": "menu",
+      "paused": false,
+      "activeVoices": 10,
+      "musicVoices": 10,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "geometries": 106,
+    "textures": 26,
+    "programs": 28
+  },
+  "samples": [
+    {
+      "cycle": 4,
+      "heap": 10119308,
+      "nodes": 651,
+      "documents": 1,
+      "screen": "menu",
+      "hp": 120,
+      "held": [],
+      "touches": 0,
+      "audio": {
+        "state": "running",
+        "scene": "menu",
+        "paused": false,
+        "activeVoices": 10,
+        "musicVoices": 10,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "geometries": 109,
+      "textures": 26,
+      "programs": 28
+    },
+    {
+      "cycle": 8,
+      "heap": 10096692,
+      "nodes": 651,
+      "documents": 1,
+      "screen": "menu",
+      "hp": 120,
+      "held": [],
+      "touches": 0,
+      "audio": {
+        "state": "running",
+        "scene": "menu",
+        "paused": false,
+        "activeVoices": 10,
+        "musicVoices": 10,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "geometries": 109,
+      "textures": 26,
+      "programs": 28
+    },
+    {
+      "cycle": 12,
+      "heap": 10192452,
+      "nodes": 651,
+      "documents": 1,
+      "screen": "menu",
+      "hp": 120,
+      "held": [],
+      "touches": 0,
+      "audio": {
+        "state": "running",
+        "scene": "menu",
+        "paused": false,
+        "activeVoices": 10,
+        "musicVoices": 10,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "geometries": 109,
+      "textures": 26,
+      "programs": 28
+    },
+    {
+      "cycle": 16,
+      "heap": 10225536,
+      "nodes": 651,
+      "documents": 1,
+      "screen": "menu",
+      "hp": 120,
+      "held": [],
+      "touches": 0,
+      "audio": {
+        "state": "running",
+        "scene": "menu",
+        "paused": false,
+        "activeVoices": 10,
+        "musicVoices": 10,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "geometries": 109,
+      "textures": 26,
+      "programs": 28
+    },
+    {
+      "cycle": 20,
+      "heap": 10316144,
+      "nodes": 651,
+      "documents": 1,
+      "screen": "menu",
+      "hp": 120,
+      "held": [],
+      "touches": 0,
+      "audio": {
+        "state": "running",
+        "scene": "menu",
+        "paused": false,
+        "activeVoices": 10,
+        "musicVoices": 10,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "geometries": 109,
+      "textures": 26,
+      "programs": 28
+    }
+  ],
+  "errors": [],
+  "boundary": "Continuous game clock/actual J-U-O-G-D keys; menu restart uses real button handlers. GC is explicit only for menu heap diagnostics. GPU API counts are not total GPU memory or a human endurance test.",
+  "passed": true
+}

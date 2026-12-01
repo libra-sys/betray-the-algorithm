@@ -1,0 +1,116 @@
+{
+  "realElapsedSeconds": 93.655,
+  "observations": [
+    {
+      "wallSeconds": 0.013,
+      "moveX": 0,
+      "moveZ": -1,
+      "command": "skill",
+      "tick": 0,
+      "hp": 120,
+      "bossHp": 4200,
+      "authorizations": 0,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 3.852,
+      "moveX": 0,
+      "moveZ": 0,
+      "command": "attack",
+      "tick": 229,
+      "hp": 120,
+      "bossHp": 3959,
+      "authorizations": 1,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 37.044,
+      "moveX": 0,
+      "moveZ": 0,
+      "command": "attack",
+      "tick": 2165,
+      "hp": 96,
+      "bossHp": 2539,
+      "authorizations": 2,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 64.127,
+      "moveX": 0.8291951199012045,
+      "moveZ": -0.5589592589196701,
+      "command": "ultimate",
+      "tick": 3735,
+      "hp": 84,
+      "bossHp": 1197,
+      "authorizations": 3,
+      "result": null,
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    },
+    {
+      "wallSeconds": 93.465,
+      "moveX": 0,
+      "moveZ": 0,
+      "tick": 5448,
+      "hp": 51,
+      "bossHp": 0,
+      "authorizations": 3,
+      "result": "win",
+      "screen": "play",
+      "paused": false,
+      "yaw": 0.32
+    }
+  ],
+  "outcome": {
+    "result": "win",
+    "tick": 5448,
+    "hp": 51,
+    "bossHp": 0,
+    "authorizations": 3,
+    "position": {
+      "x": -0.0035045754185477063,
+      "z": -12.047907543101736
+    },
+    "damage": 4200,
+    "proofs": 16,
+    "counts": {
+      "attack": 89,
+      "dodge": 22,
+      "feint": 0,
+      "heavy": 9,
+      "skill": 10,
+      "frost": 0,
+      "thermal": 15,
+      "ultimate": 13,
+      "parry": 0,
+      "guard": 0
+    },
+    "moves": [
+      "skill",
+      "skill-follow",
+      "light1",
+      "light2",
+      "thermal-burst",
+      "arc-counter",
+      "field-ultimate",
+      "light3",
+      "ultimate",
+      "dodge-follow",
+      "stagger-punish",
+      "heavy",
+      "dodge-counter"
+    ]
+  },
+  "errors": [],
+  "boundary": "Actual continuous game clock and CDP keyboard inputs; no manual advance, health/permission/result writes, or video capture. Automated developer practice, not a human playtest."
+}

@@ -1,0 +1,37 @@
+{
+  "candidate": "alpha11",
+  "scope": "Actual cold standalone file390x667. Public mouse/key home-start, no diagnostic mutation or video.",
+  "first": {
+    "noDev": true,
+    "buffer": [
+      390,
+      667
+    ],
+    "css": [
+      390,
+      667
+    ],
+    "overlayHidden": true,
+    "clock": "179.7"
+  },
+  "reopened": {
+    "noDev": true,
+    "buffer": [
+      390,
+      667
+    ],
+    "css": [
+      390,
+      667
+    ],
+    "overlayHidden": true,
+    "clock": "179.8"
+  },
+  "j": {
+    "text": "J连段第1击 · 4",
+    "kind": "attack",
+    "hidden": false
+  },
+  "errors": [],
+  "passed": true
+}

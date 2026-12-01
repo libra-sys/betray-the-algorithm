@@ -1,0 +1,649 @@
+{
+  "guardA": {
+    "tick": 27,
+    "hp": 120,
+    "charge": 0,
+    "charging": false,
+    "position": {
+      "x": 0.37020181305215194,
+      "z": 1.877319041359714
+    },
+    "playerFacing": {
+      "x": -0.035907832337040264,
+      "z": -0.9993551058441913
+    },
+    "model": {
+      "clipNames": [
+        "Idle",
+        "Run",
+        "Attack1",
+        "Attack2",
+        "Attack3",
+        "Thrust",
+        "Sweep",
+        "Heavy",
+        "DodgeAttack",
+        "Riposte",
+        "GuardCounter",
+        "SkillFollowup",
+        "Dodge",
+        "Guard",
+        "Parry",
+        "Skill",
+        "Ultimate",
+        "Feint",
+        "Hit",
+        "Victory",
+        "Defeat",
+        "DashAttack",
+        "DodgeCounter",
+        "StaggerPunish",
+        "ChargeHeavy",
+        "GuardMove"
+      ],
+      "bones": 18,
+      "skinnedMeshes": 1,
+      "gripCorrectiveVertices": 714,
+      "activeState": "guard-move",
+      "activeClip": "GuardMove"
+    },
+    "feedback": {
+      "time": 0.45,
+      "consumedEvents": 0,
+      "missedImpacts": 0,
+      "spawned": 0,
+      "lastKey": "",
+      "lastKind": null,
+      "cameraOffset": [
+        0,
+        0,
+        0
+      ],
+      "poolSize": 12,
+      "active": []
+    },
+    "effects": [
+      "guard-volume"
+    ],
+    "log": []
+  },
+  "guardB": {
+    "tick": 69,
+    "hp": 120,
+    "charge": 0,
+    "charging": false,
+    "position": {
+      "x": 1.5662384398360276,
+      "z": 1.4809651749834056
+    },
+    "playerFacing": {
+      "x": -0.44592464027381207,
+      "z": -0.8950705085057105
+    },
+    "model": {
+      "clipNames": [
+        "Idle",
+        "Run",
+        "Attack1",
+        "Attack2",
+        "Attack3",
+        "Thrust",
+        "Sweep",
+        "Heavy",
+        "DodgeAttack",
+        "Riposte",
+        "GuardCounter",
+        "SkillFollowup",
+        "Dodge",
+        "Guard",
+        "Parry",
+        "Skill",
+        "Ultimate",
+        "Feint",
+        "Hit",
+        "Victory",
+        "Defeat",
+        "DashAttack",
+        "DodgeCounter",
+        "StaggerPunish",
+        "ChargeHeavy",
+        "GuardMove"
+      ],
+      "bones": 18,
+      "skinnedMeshes": 1,
+      "gripCorrectiveVertices": 714,
+      "activeState": "guard-move",
+      "activeClip": "GuardMove"
+    },
+    "feedback": {
+      "time": 1.15,
+      "consumedEvents": 0,
+      "missedImpacts": 0,
+      "spawned": 0,
+      "lastKey": "",
+      "lastKind": null,
+      "cameraOffset": [
+        0,
+        0,
+        0
+      ],
+      "poolSize": 12,
+      "active": []
+    },
+    "effects": [
+      "guard-volume"
+    ],
+    "log": []
+  },
+  "chargePartial": {
+    "tick": 25,
+    "hp": 120,
+    "charge": 0.4871794871794871,
+    "charging": true,
+    "position": {
+      "x": 0,
+      "z": 2
+    },
+    "playerFacing": {
+      "x": 0.13951442959927307,
+      "z": -0.9902200381398011
+    },
+    "model": {
+      "clipNames": [
+        "Idle",
+        "Run",
+        "Attack1",
+        "Attack2",
+        "Attack3",
+        "Thrust",
+        "Sweep",
+        "Heavy",
+        "DodgeAttack",
+        "Riposte",
+        "GuardCounter",
+        "SkillFollowup",
+        "Dodge",
+        "Guard",
+        "Parry",
+        "Skill",
+        "Ultimate",
+        "Feint",
+        "Hit",
+        "Victory",
+        "Defeat",
+        "DashAttack",
+        "DodgeCounter",
+        "StaggerPunish",
+        "ChargeHeavy",
+        "GuardMove"
+      ],
+      "bones": 18,
+      "skinnedMeshes": 1,
+      "gripCorrectiveVertices": 714,
+      "activeState": "heavy-charge",
+      "activeClip": "ChargeHeavy"
+    },
+    "feedback": {
+      "time": 0.4166666666666667,
+      "consumedEvents": 0,
+      "missedImpacts": 0,
+      "spawned": 0,
+      "lastKey": "",
+      "lastKind": null,
+      "cameraOffset": [
+        0,
+        0,
+        0
+      ],
+      "poolSize": 12,
+      "active": []
+    },
+    "effects": [
+      "held-heavy-charge"
+    ],
+    "log": []
+  },
+  "chargeFull": {
+    "tick": 69,
+    "hp": 120,
+    "charge": 1,
+    "charging": true,
+    "position": {
+      "x": 0,
+      "z": 2
+    },
+    "playerFacing": {
+      "x": 0.3861335359091668,
+      "z": -0.9224428938673029
+    },
+    "model": {
+      "clipNames": [
+        "Idle",
+        "Run",
+        "Attack1",
+        "Attack2",
+        "Attack3",
+        "Thrust",
+        "Sweep",
+        "Heavy",
+        "DodgeAttack",
+        "Riposte",
+        "GuardCounter",
+        "SkillFollowup",
+        "Dodge",
+        "Guard",
+        "Parry",
+        "Skill",
+        "Ultimate",
+        "Feint",
+        "Hit",
+        "Victory",
+        "Defeat",
+        "DashAttack",
+        "DodgeCounter",
+        "StaggerPunish",
+        "ChargeHeavy",
+        "GuardMove"
+      ],
+      "bones": 18,
+      "skinnedMeshes": 1,
+      "gripCorrectiveVertices": 714,
+      "activeState": "heavy-charge",
+      "activeClip": "ChargeHeavy"
+    },
+    "feedback": {
+      "time": 1.15,
+      "consumedEvents": 0,
+      "missedImpacts": 0,
+      "spawned": 0,
+      "lastKey": "",
+      "lastKind": null,
+      "cameraOffset": [
+        0,
+        0,
+        0
+      ],
+      "poolSize": 12,
+      "active": []
+    },
+    "effects": [
+      "held-heavy-ready"
+    ],
+    "log": []
+  },
+  "chargeImpact": {
+    "tick": 110,
+    "hp": 120,
+    "charge": 0,
+    "charging": false,
+    "position": {
+      "x": 0,
+      "z": 2
+    },
+    "playerFacing": {
+      "x": 0.4907481192351318,
+      "z": -0.8713014882732503
+    },
+    "model": {
+      "clipNames": [
+        "Idle",
+        "Run",
+        "Attack1",
+        "Attack2",
+        "Attack3",
+        "Thrust",
+        "Sweep",
+        "Heavy",
+        "DodgeAttack",
+        "Riposte",
+        "GuardCounter",
+        "SkillFollowup",
+        "Dodge",
+        "Guard",
+        "Parry",
+        "Skill",
+        "Ultimate",
+        "Feint",
+        "Hit",
+        "Victory",
+        "Defeat",
+        "DashAttack",
+        "DodgeCounter",
+        "StaggerPunish",
+        "ChargeHeavy",
+        "GuardMove"
+      ],
+      "bones": 18,
+      "skinnedMeshes": 1,
+      "gripCorrectiveVertices": 714,
+      "activeState": "heavy-strike",
+      "activeClip": "Heavy"
+    },
+    "feedback": {
+      "time": 1.8333333333333333,
+      "consumedEvents": 2,
+      "missedImpacts": 0,
+      "spawned": 1,
+      "lastKey": "105:1",
+      "lastKind": "impact",
+      "cameraOffset": [
+        -0.014014835938667099,
+        -0.007611635171590419,
+        -0.0022748983862910317
+      ],
+      "poolSize": 12,
+      "active": [
+        {
+          "kind": "impact",
+          "key": "105:1",
+          "age": 0.08333,
+          "position": [
+            0.8543017237724712,
+            1.05,
+            0.5036752386953771
+          ]
+        }
+      ]
+    },
+    "effects": [
+      "overhead-cut",
+      "heavy-ground-wave",
+      "charged-ring",
+      "contact-impact"
+    ],
+    "log": [
+      {
+        "tick": 89,
+        "kind": "move-start",
+        "moveId": "charged-heavy"
+      },
+      {
+        "tick": 105,
+        "kind": "impact",
+        "moveId": "charged-heavy",
+        "hit": true,
+        "damage": 35
+      }
+    ]
+  },
+  "afterHitWhileHolding": {
+    "tick": 160,
+    "hp": 108,
+    "charge": 0.05128205128205128,
+    "charging": true,
+    "position": {
+      "x": 0,
+      "z": 2
+    },
+    "playerFacing": {
+      "x": 0.49581470804799715,
+      "z": -0.8684283362968296
+    },
+    "model": {
+      "clipNames": [
+        "Idle",
+        "Run",
+        "Attack1",
+        "Attack2",
+        "Attack3",
+        "Thrust",
+        "Sweep",
+        "Heavy",
+        "DodgeAttack",
+        "Riposte",
+        "GuardCounter",
+        "SkillFollowup",
+        "Dodge",
+        "Guard",
+        "Parry",
+        "Skill",
+        "Ultimate",
+        "Feint",
+        "Hit",
+        "Victory",
+        "Defeat",
+        "DashAttack",
+        "DodgeCounter",
+        "StaggerPunish",
+        "ChargeHeavy",
+        "GuardMove"
+      ],
+      "bones": 18,
+      "skinnedMeshes": 1,
+      "gripCorrectiveVertices": 714,
+      "activeState": "hit",
+      "activeClip": "Hit"
+    },
+    "feedback": {
+      "time": 2.6666666666666665,
+      "consumedEvents": 2,
+      "missedImpacts": 0,
+      "spawned": 1,
+      "lastKey": "147:0",
+      "lastKind": "damage",
+      "cameraOffset": [
+        0,
+        0,
+        0
+      ],
+      "poolSize": 12,
+      "active": [
+        {
+          "kind": "damage",
+          "key": "147:0",
+          "age": 0.21667,
+          "position": [
+            0.13882811825343924,
+            1.05,
+            1.7568400658368877
+          ]
+        }
+      ]
+    },
+    "effects": [
+      "held-heavy-charge",
+      "contact-damage"
+    ],
+    "log": [
+      {
+        "tick": 147,
+        "kind": "hit",
+        "enemyHitId": "1:0",
+        "damage": 12
+      },
+      {
+        "tick": 147,
+        "kind": "enemy-strike",
+        "enemyHitId": "1:0",
+        "hit": true,
+        "damage": 12
+      }
+    ]
+  },
+  "releaseAfterHit": {
+    "tick": 202,
+    "hp": 108,
+    "charge": 0,
+    "charging": false,
+    "position": {
+      "x": 0,
+      "z": 2
+    },
+    "playerFacing": {
+      "x": 0.49581470804799715,
+      "z": -0.8684283362968296
+    },
+    "model": {
+      "clipNames": [
+        "Idle",
+        "Run",
+        "Attack1",
+        "Attack2",
+        "Attack3",
+        "Thrust",
+        "Sweep",
+        "Heavy",
+        "DodgeAttack",
+        "Riposte",
+        "GuardCounter",
+        "SkillFollowup",
+        "Dodge",
+        "Guard",
+        "Parry",
+        "Skill",
+        "Ultimate",
+        "Feint",
+        "Hit",
+        "Victory",
+        "Defeat",
+        "DashAttack",
+        "DodgeCounter",
+        "StaggerPunish",
+        "ChargeHeavy",
+        "GuardMove"
+      ],
+      "bones": 18,
+      "skinnedMeshes": 1,
+      "gripCorrectiveVertices": 714,
+      "activeState": "heavy-strike",
+      "activeClip": "Heavy"
+    },
+    "feedback": {
+      "time": 3.3666666666666667,
+      "consumedEvents": 4,
+      "missedImpacts": 0,
+      "spawned": 2,
+      "lastKey": "196:3",
+      "lastKind": "impact",
+      "cameraOffset": [
+        -0.00567485120156043,
+        -0.0030353371439034464,
+        0.0015849046407984753
+      ],
+      "poolSize": 12,
+      "active": [
+        {
+          "kind": "impact",
+          "key": "196:3",
+          "age": 0.1,
+          "position": [
+            0.3074051189897583,
+            1.05,
+            1.4615744314959656
+          ]
+        }
+      ]
+    },
+    "effects": [
+      "overhead-cut",
+      "heavy-ground-wave",
+      "charged-ring",
+      "contact-impact"
+    ],
+    "log": [
+      {
+        "tick": 147,
+        "kind": "hit",
+        "enemyHitId": "1:0",
+        "damage": 12
+      },
+      {
+        "tick": 147,
+        "kind": "enemy-strike",
+        "enemyHitId": "1:0",
+        "hit": true,
+        "damage": 12
+      },
+      {
+        "tick": 180,
+        "kind": "move-start",
+        "moveId": "charged-heavy"
+      },
+      {
+        "tick": 196,
+        "kind": "impact",
+        "moveId": "charged-heavy",
+        "hit": true,
+        "damage": 35
+      }
+    ]
+  },
+  "unsuccessfulFImmediateJ": {
+    "tick": 34,
+    "hp": 120,
+    "charge": 0,
+    "charging": false,
+    "position": {
+      "x": 0,
+      "z": 2
+    },
+    "playerFacing": {
+      "x": 0.023330356255650844,
+      "z": -0.9997278101948472
+    },
+    "model": {
+      "clipNames": [
+        "Idle",
+        "Run",
+        "Attack1",
+        "Attack2",
+        "Attack3",
+        "Thrust",
+        "Sweep",
+        "Heavy",
+        "DodgeAttack",
+        "Riposte",
+        "GuardCounter",
+        "SkillFollowup",
+        "Dodge",
+        "Guard",
+        "Parry",
+        "Skill",
+        "Ultimate",
+        "Feint",
+        "Hit",
+        "Victory",
+        "Defeat",
+        "DashAttack",
+        "DodgeCounter",
+        "StaggerPunish",
+        "ChargeHeavy",
+        "GuardMove"
+      ],
+      "bones": 18,
+      "skinnedMeshes": 1,
+      "gripCorrectiveVertices": 714,
+      "activeState": "idle",
+      "activeClip": "Idle"
+    },
+    "feedback": {
+      "time": 0.5666666666666667,
+      "consumedEvents": 2,
+      "missedImpacts": 0,
+      "spawned": 0,
+      "lastKey": "",
+      "lastKind": null,
+      "cameraOffset": [
+        0,
+        0,
+        0
+      ],
+      "poolSize": 12,
+      "active": []
+    },
+    "effects": [],
+    "log": [
+      {
+        "tick": 5,
+        "kind": "move-start",
+        "moveId": "parry"
+      },
+      {
+        "tick": 25,
+        "kind": "move-end",
+        "moveId": "parry"
+      }
+    ]
+  },
+  "errors": []
+}

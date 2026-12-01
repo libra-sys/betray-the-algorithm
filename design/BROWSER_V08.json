@@ -1,0 +1,126 @@
+{
+  "noProof": {
+    "move": null,
+    "proofs": 0,
+    "count": 0
+  },
+  "trained": {
+    "fields": [
+      {
+        "id": "protocol-field-1",
+        "owner": "player",
+        "kind": "record",
+        "x": 0,
+        "z": 2,
+        "radius": 2.8,
+        "createdAt": 15,
+        "expiresAt": 495
+      }
+    ],
+    "evidence": 3,
+    "forecast": null,
+    "graphics": {
+      "fieldCapacity": 8,
+      "eventCapacity": 10,
+      "activeFields": 1,
+      "activeEvents": [],
+      "spawned": 0,
+      "dropped": 0,
+      "seen": 0,
+      "tick": 112,
+      "disposed": false
+    },
+    "legacyElements": 0
+  },
+  "outcome": {
+    "result": "win",
+    "tick": 5793,
+    "hp": 76,
+    "boss": 0,
+    "auth": 3,
+    "proofEvents": 18,
+    "position": {
+      "x": 0.061284900298983425,
+      "z": -12.034100756117057
+    },
+    "updates": 28,
+    "court": {
+      "name": "第零号裁决庭",
+      "terminals": [
+        "证据",
+        "偏见",
+        "自主"
+      ],
+      "memoryWell": "flat-inlay",
+      "surface": "2048px-original-panel-atlas",
+      "archiveShell": "layered-semicircle",
+      "exterior": "open-sky-city-landing",
+      "instancedBoxes": 616,
+      "staticBatches": 18,
+      "stagePaths": 3,
+      "stages": [
+        {
+          "name": "证据",
+          "state": "complete"
+        },
+        {
+          "name": "偏见",
+          "state": "complete"
+        },
+        {
+          "name": "自主",
+          "state": "complete"
+        }
+      ],
+      "collisionObjects": 0,
+      "exit": "open-rear-boundary",
+      "gateProgress": 0.1200833333532018
+    },
+    "milestones": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "ending": {
+    "screen": "summary",
+    "overlay": true,
+    "presentation": {
+      "phase": "victory",
+      "unlockProgress": 1,
+      "victoryProgress": 1,
+      "paused": false,
+      "clockSource": "presentation-only-real-time",
+      "reduced": false
+    }
+  },
+  "lesson": {
+    "result": "win",
+    "updates": 30,
+    "report": {
+      "before": {
+        "attempts": 8,
+        "hits": 2,
+        "successRate": 0.25,
+        "evades": 6,
+        "seed": 6120707,
+        "policyUpdatesBefore": 15,
+        "policyUpdatesAfter": 15,
+        "unseenPositions": 8
+      },
+      "after": {
+        "attempts": 8,
+        "hits": 4,
+        "successRate": 0.5,
+        "evades": 4,
+        "seed": 6120707,
+        "policyUpdatesBefore": 30,
+        "policyUpdatesAfter": 30,
+        "unseenPositions": 8
+      }
+    }
+  },
+  "errors": [],
+  "passed": true
+}

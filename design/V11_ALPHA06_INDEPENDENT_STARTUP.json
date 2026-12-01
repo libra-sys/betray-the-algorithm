@@ -1,0 +1,172 @@
+{
+  "candidate": "alpha06",
+  "boundary": "Independent native Fetch interception for GLBs only; explicit delayed/failed asset diagnostic, not normal offline speed. Real mouse menu actions, no model/game mutation.",
+  "loading": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "loading",
+      "oracle": "loading"
+    },
+    "start": true,
+    "lesson": true,
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retry": false,
+    "note": "按实际记录诱发先知承诺，再在锁定后改变行动。人物模型载入中。"
+  },
+  "blockedStart": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "loading",
+      "oracle": "loading"
+    },
+    "start": true,
+    "lesson": true,
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retry": false,
+    "note": "按实际记录诱发先知承诺，再在锁定后改变行动。人物模型载入中。"
+  },
+  "blockedLesson": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "loading",
+      "oracle": "loading"
+    },
+    "start": true,
+    "lesson": true,
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retry": false,
+    "note": "按实际记录诱发先知承诺，再在锁定后改变行动。人物模型载入中。"
+  },
+  "ready": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "model",
+      "oracle": "model"
+    },
+    "start": false,
+    "lesson": false,
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retry": false,
+    "note": "按实际记录诱发先知承诺，再在锁定后改变行动。人物使用ZERO / ORACLE正式战斗模型。"
+  },
+  "playing": {
+    "screen": "play",
+    "tick": 19,
+    "models": {
+      "zero": "model",
+      "oracle": "model"
+    },
+    "start": false,
+    "lesson": false,
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retry": false,
+    "note": "按实际记录诱发先知承诺，再在锁定后改变行动。人物使用ZERO / ORACLE正式战斗模型。"
+  },
+  "failure": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "failed",
+      "oracle": "model"
+    },
+    "start": true,
+    "lesson": true,
+    "readiness": "角色模型加载失败：ZERO（零）。开始入口已锁定。",
+    "retry": true,
+    "note": "按实际记录诱发先知承诺，再在锁定后改变行动。人物模型加载失败，请重新加载重试。"
+  },
+  "reloaded": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "model",
+      "oracle": "model"
+    },
+    "start": false,
+    "lesson": false,
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retry": false,
+    "note": "按实际记录诱发先知承诺，再在锁定后改变行动。人物使用ZERO / ORACLE正式战斗模型。"
+  },
+  "retryPlaying": {
+    "screen": "play",
+    "tick": 10,
+    "models": {
+      "zero": "model",
+      "oracle": "model"
+    },
+    "start": false,
+    "lesson": false,
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "retry": false,
+    "note": "按实际记录诱发先知承诺，再在锁定后改变行动。人物使用ZERO / ORACLE正式战斗模型。"
+  },
+  "requests": [
+    {
+      "mode": "delay",
+      "url": "http://127.0.0.1:8890/src/assets/models/zero-rigged.glb?import&url",
+      "type": "Script"
+    },
+    {
+      "mode": "delay",
+      "url": "http://127.0.0.1:8890/src/assets/models/oracle-rigged.glb?import&url",
+      "type": "Script"
+    },
+    {
+      "mode": "delay",
+      "url": "http://127.0.0.1:8890/src/assets/models/zero-rigged.glb",
+      "type": "XHR"
+    },
+    {
+      "mode": "delay",
+      "url": "http://127.0.0.1:8890/src/assets/models/oracle-rigged.glb",
+      "type": "XHR"
+    },
+    {
+      "mode": "failure",
+      "url": "http://127.0.0.1:8890/src/assets/models/zero-rigged.glb?import&url",
+      "type": "Script"
+    },
+    {
+      "mode": "failure",
+      "url": "http://127.0.0.1:8890/src/assets/models/oracle-rigged.glb?import&url",
+      "type": "Script"
+    },
+    {
+      "mode": "failure",
+      "url": "http://127.0.0.1:8890/src/assets/models/zero-rigged.glb",
+      "type": "XHR"
+    },
+    {
+      "mode": "failure",
+      "url": "http://127.0.0.1:8890/src/assets/models/oracle-rigged.glb",
+      "type": "XHR"
+    },
+    {
+      "mode": "continue",
+      "url": "http://127.0.0.1:8890/src/assets/models/zero-rigged.glb?import&url",
+      "type": "Script"
+    },
+    {
+      "mode": "continue",
+      "url": "http://127.0.0.1:8890/src/assets/models/oracle-rigged.glb?import&url",
+      "type": "Script"
+    },
+    {
+      "mode": "continue",
+      "url": "http://127.0.0.1:8890/src/assets/models/zero-rigged.glb",
+      "type": "XHR"
+    },
+    {
+      "mode": "continue",
+      "url": "http://127.0.0.1:8890/src/assets/models/oracle-rigged.glb",
+      "type": "XHR"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

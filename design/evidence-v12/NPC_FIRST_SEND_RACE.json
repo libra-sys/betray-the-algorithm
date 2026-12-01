@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "case": "Immediate first send waits for delayed real status then receives real model",
+      "calls": {
+        "status": 1,
+        "chat": 1
+      },
+      "source": "真实模型对话 · openai / qwen3-npc"
+    },
+    {
+      "case": "Status wait cancelled by [data-cancel-npc]; no late model call or action"
+    },
+    {
+      "case": "Status wait cancelled by [data-npc-role=\"zero\"]; no late model call or action"
+    },
+    {
+      "case": "Status wait cancelled by [data-close-npc]; no late model call or action"
+    },
+    {
+      "case": "Status timeout explicitly falls back offline",
+      "source": "离线规则对话 · 配置检查失败或超时，已回退"
+    }
+  ],
+  "errors": [],
+  "evidence": "Status transport delayed; all successful status/chat responses use actual local API and model. No fake model response."
+}

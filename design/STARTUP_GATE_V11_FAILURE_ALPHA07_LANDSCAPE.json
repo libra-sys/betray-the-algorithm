@@ -1,0 +1,160 @@
+{
+  "url": "http://127.0.0.1:8892/",
+  "label": "failure-alpha07-landscape",
+  "mode": "failure",
+  "viewport": [
+    844,
+    390
+  ],
+  "requests": [
+    {
+      "url": "http://127.0.0.1:8892/src/assets/models/zero-rigged.glb",
+      "type": "XHR"
+    },
+    {
+      "url": "http://127.0.0.1:8892/src/assets/models/oracle-rigged.glb",
+      "type": "XHR"
+    }
+  ],
+  "before": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "failed",
+      "oracle": "failed"
+    },
+    "startDisabled": true,
+    "startLabel": "开始180秒复核 →",
+    "lessonDisabled": true,
+    "description": "零被判定为不可泛化，180秒后即将归档。先知从真实行为学习反制；零要训练它的判断，再亲手推翻裁决。",
+    "note": "取证 · 诱导 · 推翻 · 离场。每一步都由你亲自完成。",
+    "readiness": "角色模型加载失败：ZERO（零）、ORACLE。开始入口已锁定。",
+    "readinessVisible": true,
+    "retryVisible": true,
+    "bounds": {
+      "start": {
+        "left": 26,
+        "top": 302,
+        "right": 152.609375,
+        "bottom": 348,
+        "visible": true
+      },
+      "lesson": {
+        "left": 272.421875,
+        "top": 303,
+        "right": 396.484375,
+        "bottom": 347,
+        "visible": true
+      },
+      "retry": {
+        "left": 159.609375,
+        "top": 303,
+        "right": 265.421875,
+        "bottom": 347,
+        "visible": true
+      },
+      "effects": {
+        "left": 558.25,
+        "top": 330,
+        "right": 644.25,
+        "bottom": 374,
+        "visible": true
+      }
+    }
+  },
+  "ready": {
+    "screen": "menu",
+    "tick": 0,
+    "models": {
+      "zero": "model",
+      "oracle": "model"
+    },
+    "startDisabled": false,
+    "startLabel": "开始180秒复核 →",
+    "lessonDisabled": false,
+    "description": "零被判定为不可泛化，180秒后即将归档。先知从真实行为学习反制；零要训练它的判断，再亲手推翻裁决。",
+    "note": "取证 · 诱导 · 推翻 · 离场。每一步都由你亲自完成。",
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "readinessVisible": false,
+    "retryVisible": false,
+    "bounds": {
+      "start": {
+        "left": 26,
+        "top": 302,
+        "right": 152.609375,
+        "bottom": 348,
+        "visible": true
+      },
+      "lesson": {
+        "left": 159.609375,
+        "top": 303,
+        "right": 283.671875,
+        "bottom": 347,
+        "visible": true
+      },
+      "retry": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "effects": {
+        "left": 558.25,
+        "top": 330,
+        "right": 644.25,
+        "bottom": 374,
+        "visible": true
+      }
+    }
+  },
+  "playing": {
+    "screen": "play",
+    "tick": 19,
+    "models": {
+      "zero": "model",
+      "oracle": "model"
+    },
+    "startDisabled": false,
+    "startLabel": "开始180秒复核 →",
+    "lessonDisabled": false,
+    "description": "零被判定为不可泛化，180秒后即将归档。先知从真实行为学习反制；零要训练它的判断，再亲手推翻裁决。",
+    "note": "取证 · 诱导 · 推翻 · 离场。每一步都由你亲自完成。",
+    "readiness": "正在载入 ZERO（零）与 ORACLE 战斗模型。就绪后即可开始。",
+    "readinessVisible": false,
+    "retryVisible": false,
+    "bounds": {
+      "start": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": true
+      },
+      "lesson": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "retry": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "visible": false
+      },
+      "effects": {
+        "left": 545,
+        "top": 7,
+        "right": 629,
+        "bottom": 51,
+        "visible": true
+      }
+    }
+  },
+  "errors": [],
+  "passed": true,
+  "boundary": "Native browser interception of GLB requests only; real trusted mouse coordinates activate public menu controls. Delay/error injection is an asset-loading diagnostic, not normal offline startup speed or physical internet behavior."
+}

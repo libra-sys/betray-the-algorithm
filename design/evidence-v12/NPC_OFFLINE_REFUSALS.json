@@ -1,0 +1,53 @@
+{
+  "evidence": "Targeted browser module checks with explicit test state; no natural play or model response claimed.",
+  "results": [
+    {
+      "role": "archivist",
+      "message": "不要交付出口线索。",
+      "dialogue": "我保管着出口线索。交付需要信任至少48、警戒不高于65；现在对你的信任是60。说清你的打算，也用行动证明它。",
+      "action": "none",
+      "source": "offline",
+      "reason": "offline_selected"
+    },
+    {
+      "role": "archivist",
+      "message": "我不需要你的线索。",
+      "dialogue": "我保管着出口线索。交付需要信任至少48、警戒不高于65；现在对你的信任是60。说清你的打算，也用行动证明它。",
+      "action": "none",
+      "source": "offline",
+      "reason": "offline_selected"
+    },
+    {
+      "role": "archivist",
+      "message": "别给我路线。",
+      "dialogue": "我保管着出口线索。交付需要信任至少48、警戒不高于65；现在对你的信任是60。说清你的打算，也用行动证明它。",
+      "action": "none",
+      "source": "offline",
+      "reason": "offline_selected"
+    },
+    {
+      "role": "oracle",
+      "message": "不要登记公开复核。",
+      "dialogue": "当前你实际夺回1份权限。我会记住它们，但对白不能代替下一次反证。",
+      "action": "none",
+      "source": "offline",
+      "reason": "offline_selected"
+    },
+    {
+      "role": "oracle",
+      "message": "我不想接受复核。",
+      "dialogue": "当前你实际夺回1份权限。我会记住它们，但对白不能代替下一次反证。",
+      "action": "none",
+      "source": "offline",
+      "reason": "offline_selected"
+    },
+    {
+      "role": "zero",
+      "message": "我不接受先知替我安排，我愿意承担自己的选择。",
+      "dialogue": "把这句承诺写进记录。等它锁定我的习惯，再用真正的下一步给出另一个答案。",
+      "action": "pledge_change",
+      "source": "offline",
+      "reason": "offline_selected"
+    }
+  ]
+}

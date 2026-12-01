@@ -1,0 +1,38 @@
+{
+  "chargeHold": {
+    "action": "",
+    "state": "第零号裁决庭：U展开录痕区，在区内重复L佯攻或J攻击三次，等先知承诺预测后再改变行动。",
+    "health": "体力 100 · 实验护盾 120",
+    "defense": "",
+    "clock": "179.0"
+  },
+  "chargeRelease": {
+    "action": "",
+    "state": "第零号裁决庭：U展开录痕区，在区内重复L佯攻或J攻击三次，等先知承诺预测后再改变行动。",
+    "health": "体力 71 · 实验护盾 120",
+    "defense": "",
+    "clock": "178.5"
+  },
+  "guardMoveA": {
+    "action": "",
+    "state": "第零号裁决庭：U展开录痕区，在区内重复L佯攻或J攻击三次，等先知承诺预测后再改变行动。",
+    "health": "体力 97 · 实验护盾 120",
+    "defense": "",
+    "clock": "179.6"
+  },
+  "guardMoveB": {
+    "action": "",
+    "state": "第零号裁决庭：U展开录痕区，在区内重复L佯攻或J攻击三次，等先知承诺预测后再改变行动。",
+    "health": "体力 88 · 实验护盾 120",
+    "defense": "",
+    "clock": "178.9"
+  },
+  "backCameraAttack": {
+    "action": "",
+    "state": "第零号裁决庭：U展开录痕区，在区内重复L佯攻或J攻击三次，等先知承诺预测后再改变行动。",
+    "health": "体力 89 · 实验护盾 120",
+    "defense": "",
+    "clock": "178.9"
+  },
+  "errors": []
+}

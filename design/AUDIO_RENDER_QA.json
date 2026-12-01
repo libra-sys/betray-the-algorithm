@@ -1,0 +1,51 @@
+{
+  "metrics": [
+    {
+      "scene": "menu",
+      "rate": 44100,
+      "seconds": 8,
+      "channels": 2,
+      "peak": 0.11784949898719788,
+      "rms": 0.009755872611506606,
+      "invalid": 0
+    },
+    {
+      "scene": "combat",
+      "rate": 44100,
+      "seconds": 8,
+      "channels": 2,
+      "peak": 0.1185356080532074,
+      "rms": 0.011678482061246468,
+      "invalid": 0
+    },
+    {
+      "scene": "core-break",
+      "rate": 44100,
+      "seconds": 8,
+      "channels": 2,
+      "peak": 0.1343802511692047,
+      "rms": 0.011912985423614176,
+      "invalid": 0
+    },
+    {
+      "scene": "victory",
+      "rate": 44100,
+      "seconds": 8,
+      "channels": 2,
+      "peak": 0.1158209815621376,
+      "rms": 0.011563159589053157,
+      "invalid": 0
+    },
+    {
+      "scene": "defeat",
+      "rate": 44100,
+      "seconds": 8,
+      "channels": 2,
+      "peak": 0.12258220463991165,
+      "rms": 0.010462440011668597,
+      "invalid": 0
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

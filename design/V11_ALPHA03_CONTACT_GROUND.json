@@ -1,0 +1,3041 @@
+{
+  "version": "v11 ongoing iteration, not frozen; normal continuous game clock with automated key timing",
+  "routes": {
+    "JH": {
+      "seen": true,
+      "tick": 49,
+      "hp": 120,
+      "move": "thrust",
+      "position": {
+        "x": 0.1926851276440866,
+        "z": 1.1208683593540822
+      },
+      "boss": {
+        "x": 0.5953851616319804,
+        "z": -0.023654098641553524
+      },
+      "daze": 8.4,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 16,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 23,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 38,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 38,
+          "kind": "move-start",
+          "moveId": "thrust"
+        },
+        {
+          "tick": 49,
+          "kind": "impact",
+          "moveId": "thrust",
+          "hit": true,
+          "damage": 16
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "heavy-thrust",
+          "activeClip": "Thrust"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 23,
+        "musicVoices": 21,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -3.851798456523583e-9,
+          "maxWorldY": 0.21668684370740976,
+          "supportLow2": 0.009081813386260254,
+          "left": {
+            "count": 4139,
+            "min": 0.02139441319298197,
+            "low2": 0.026589434271571007
+          },
+          "right": {
+            "count": 3734,
+            "min": -3.851798456523583e-9,
+            "low2": 0.009081813386260254
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 3.412240955015435e-10,
+          "maxWorldY": 0.1938981535519796,
+          "supportLow2": 0.0009073955896638498,
+          "left": {
+            "count": 1867,
+            "min": 3.412240955015435e-10,
+            "low2": 0.0013881954741740727
+          },
+          "right": {
+            "count": 2061,
+            "min": 0.000014081942656089976,
+            "low2": 0.0009073955896638498
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "JJH": {
+      "seen": true,
+      "tick": 71,
+      "hp": 120,
+      "move": "sweep",
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.8053658717303456,
+        "z": 0.1666834148077672
+      },
+      "daze": 13.02,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 7,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 14,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 29,
+          "kind": "cancel",
+          "moveId": "light1",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 29,
+          "kind": "move-start",
+          "moveId": "light2"
+        },
+        {
+          "tick": 38,
+          "kind": "impact",
+          "moveId": "light2",
+          "hit": true,
+          "damage": 6
+        },
+        {
+          "tick": 55,
+          "kind": "cancel",
+          "moveId": "light2",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 55,
+          "kind": "move-start",
+          "moveId": "sweep"
+        },
+        {
+          "tick": 71,
+          "kind": "impact",
+          "moveId": "sweep",
+          "hit": true,
+          "damage": 21
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "heavy-sweep",
+          "activeClip": "Sweep"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 18,
+        "musicVoices": 15,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -5.300447601663816e-9,
+          "maxWorldY": 0.21470574231666423,
+          "supportLow2": 0.008778375162560314,
+          "left": {
+            "count": 4139,
+            "min": 0.02268549333279408,
+            "low2": 0.028230111441665772
+          },
+          "right": {
+            "count": 3734,
+            "min": -5.300447601663816e-9,
+            "low2": 0.008778375162560314
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 3.412229852785189e-10,
+          "maxWorldY": 0.19389815355197848,
+          "supportLow2": 0.0009073955896627396,
+          "left": {
+            "count": 1867,
+            "min": 3.412229852785189e-10,
+            "low2": 0.0013881954741729625
+          },
+          "right": {
+            "count": 2061,
+            "min": 0.000014081942654979725,
+            "low2": 0.0009073955896627396
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "KJ-during-dodge": {
+      "seen": true,
+      "tick": 18,
+      "hp": 120,
+      "move": "dash-attack",
+      "position": {
+        "x": 0.05432824558242377,
+        "z": 0.6199805492280712
+      },
+      "boss": {
+        "x": 0.2301646537979281,
+        "z": -0.12805272527787798
+      },
+      "daze": 5.46,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 14,
+          "kind": "move-start",
+          "moveId": "dash-attack"
+        },
+        {
+          "tick": 18,
+          "kind": "impact",
+          "moveId": "dash-attack",
+          "hit": true,
+          "damage": 13
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "dash-attack",
+          "activeClip": "DashAttack"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 26,
+        "musicVoices": 23,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": 0.00027279484022361977,
+          "maxWorldY": 0.21562890294495252,
+          "supportLow2": 0.00863493946820263,
+          "left": {
+            "count": 4139,
+            "min": 0.0168300472779616,
+            "low2": 0.02180263713850069
+          },
+          "right": {
+            "count": 3734,
+            "min": 0.00027279484022361977,
+            "low2": 0.00863493946820263
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 3.4122309635503147e-10,
+          "maxWorldY": 0.19389815355197862,
+          "supportLow2": 0.0009073955896628509,
+          "left": {
+            "count": 1867,
+            "min": 3.4122309635503147e-10,
+            "low2": 0.0013881954741730737
+          },
+          "right": {
+            "count": 2061,
+            "min": 0.000014081942655090802,
+            "low2": 0.0009073955896628509
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "KJ-after-dodge": {
+      "seen": true,
+      "tick": 30,
+      "hp": 120,
+      "move": "dodge-follow",
+      "position": {
+        "x": -0.28304713987662455,
+        "z": -0.04482548334110538
+      },
+      "boss": {
+        "x": 0.4850222779057918,
+        "z": -0.06809760592591406
+      },
+      "daze": 5.46,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 25,
+          "kind": "move-start",
+          "moveId": "dodge-follow"
+        },
+        {
+          "tick": 30,
+          "kind": "impact",
+          "moveId": "dodge-follow",
+          "hit": true,
+          "damage": 13
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "dodge-attack",
+          "activeClip": "DodgeAttack"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 24,
+        "musicVoices": 22,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -5.8256089535148846e-9,
+          "maxWorldY": 0.21447066138290788,
+          "supportLow2": 0.00882633959113552,
+          "left": {
+            "count": 4139,
+            "min": 0.0231297466082018,
+            "low2": 0.028501296239581024
+          },
+          "right": {
+            "count": 3734,
+            "min": -5.8256089535148846e-9,
+            "low2": 0.00882633959113552
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 3.4122309624661125e-10,
+          "maxWorldY": 0.1938981535519786,
+          "supportLow2": 0.0009073955896628506,
+          "left": {
+            "count": 1867,
+            "min": 3.4122309624661125e-10,
+            "low2": 0.0013881954741730735
+          },
+          "right": {
+            "count": 2061,
+            "min": 0.00001408194265509072,
+            "low2": 0.0009073955896628506
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "UJ": {
+      "seen": true,
+      "tick": 45,
+      "hp": 120,
+      "move": "skill-follow",
+      "position": {
+        "x": 0.1712756690169659,
+        "z": 1.218549652759185
+      },
+      "boss": {
+        "x": 0.5382060754192399,
+        "z": -0.0028816264291235075
+      },
+      "daze": 15.96,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 6,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 19,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 20
+        },
+        {
+          "tick": 38,
+          "kind": "cancel",
+          "moveId": "skill",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 38,
+          "kind": "move-start",
+          "moveId": "skill-follow"
+        },
+        {
+          "tick": 45,
+          "kind": "impact",
+          "moveId": "skill-follow",
+          "hit": true,
+          "damage": 18
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "skill-followup",
+          "activeClip": "SkillFollowup"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 21,
+        "musicVoices": 19,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -3.6674857386577962e-9,
+          "maxWorldY": 0.21250939525897822,
+          "supportLow2": 0.008368290476474404,
+          "left": {
+            "count": 4139,
+            "min": 0.02169216725843708,
+            "low2": 0.027037407694829173
+          },
+          "right": {
+            "count": 3734,
+            "min": -3.6674857386577962e-9,
+            "low2": 0.008368290476474404
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 3.412234293406237e-10,
+          "maxWorldY": 0.19389815355197895,
+          "supportLow2": 0.0009073955896631839,
+          "left": {
+            "count": 1867,
+            "min": 3.412234293406237e-10,
+            "low2": 0.0013881954741734065
+          },
+          "right": {
+            "count": 2061,
+            "min": 0.000014081942655423815,
+            "low2": 0.0009073955896631839
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "OH": {
+      "seen": true,
+      "tick": 68,
+      "hp": 120,
+      "move": "frost-shatter",
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.7731600256661685,
+        "z": 0.15298101518488844
+      },
+      "daze": 10.08,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 7,
+          "kind": "move-start",
+          "moveId": "frost-field"
+        },
+        {
+          "tick": 23,
+          "kind": "impact",
+          "moveId": "frost-field",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 48,
+          "kind": "move-end",
+          "moveId": "frost-field"
+        },
+        {
+          "tick": 52,
+          "kind": "move-start",
+          "moveId": "frost-shatter"
+        },
+        {
+          "tick": 68,
+          "kind": "impact",
+          "moveId": "frost-shatter",
+          "hit": true,
+          "damage": 24
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "heavy-strike",
+          "activeClip": "Heavy"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 18,
+        "musicVoices": 15,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -0.0002617951238046215,
+          "maxWorldY": 0.21830578110477403,
+          "supportLow2": 0.009219051669990359,
+          "left": {
+            "count": 4139,
+            "min": 0.026552966592074116,
+            "low2": 0.0316606828161789
+          },
+          "right": {
+            "count": 3734,
+            "min": -0.0002617951238046215,
+            "low2": 0.009219051669990359
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 3.41221319971087e-10,
+          "maxWorldY": 0.19389815355197684,
+          "supportLow2": 0.0009073955896610743,
+          "left": {
+            "count": 1867,
+            "min": 3.41221319971087e-10,
+            "low2": 0.0013881954741712971
+          },
+          "right": {
+            "count": 2061,
+            "min": 0.000014081942653314445,
+            "low2": 0.0009073955896610743
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "FJ": {
+      "seen": true,
+      "tick": 153,
+      "hp": 120,
+      "move": "riposte",
+      "position": {
+        "x": 0.14874441241439917,
+        "z": 1.7394714991109512
+      },
+      "boss": {
+        "x": 0.9931298420259104,
+        "z": 0.2605153045322649
+      },
+      "daze": 41.34,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 141,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 147,
+          "kind": "parry",
+          "enemyHitId": "1:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 148,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 148,
+          "kind": "move-start",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 153,
+          "kind": "impact",
+          "moveId": "riposte",
+          "hit": true,
+          "damage": 27
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "parry-counter",
+          "activeClip": "Riposte"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 26,
+        "musicVoices": 22,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -3.972393539108943e-9,
+          "maxWorldY": 0.21668684343101755,
+          "supportLow2": 0.009081813224317075,
+          "left": {
+            "count": 4139,
+            "min": 0.02139441306657024,
+            "low2": 0.026589434149716665
+          },
+          "right": {
+            "count": 3734,
+            "min": -3.972393539108943e-9,
+            "low2": 0.009081813224317075
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 4.470665414474731e-10,
+          "maxWorldY": 0.19389815365782212,
+          "supportLow2": 0.000907395695506296,
+          "left": {
+            "count": 1867,
+            "min": 4.470665414474731e-10,
+            "low2": 0.0013881955800165188
+          },
+          "right": {
+            "count": 2061,
+            "min": 0.000014082048498535922,
+            "low2": 0.000907395695506296
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "GJ": {
+      "seen": true,
+      "tick": 156,
+      "hp": 117,
+      "move": "guard-counter",
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.6649918791562827,
+        "z": 0.835254820212618
+      },
+      "daze": 13.14,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 147,
+          "kind": "guard",
+          "enemyHitId": "1:0",
+          "damage": 3,
+          "hit": true
+        },
+        {
+          "tick": 147,
+          "kind": "hit",
+          "enemyHitId": "1:0",
+          "damage": 3
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": true,
+          "damage": 3
+        },
+        {
+          "tick": 148,
+          "kind": "move-start",
+          "moveId": "guard-counter"
+        },
+        {
+          "tick": 155,
+          "kind": "impact",
+          "moveId": "guard-counter",
+          "hit": true,
+          "damage": 17
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "hit",
+          "activeClip": "Hit"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "enemy-lunge",
+          "activeClip": "Lunge"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 26,
+        "musicVoices": 21,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -5.740850503310746e-17,
+          "maxWorldY": 0.17849415345465186,
+          "supportLow2": 0.004982155735333506,
+          "left": {
+            "count": 4139,
+            "min": 0.00008797240384478543,
+            "low2": 0.004982155735333506
+          },
+          "right": {
+            "count": 3734,
+            "min": -5.740850503310746e-17,
+            "low2": 0.0062116474417318835
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": -1.4369206068065576e-9,
+          "maxWorldY": 0.2100325379753399,
+          "supportLow2": 0.008361014352028915,
+          "left": {
+            "count": 1867,
+            "min": 0.010553675500082129,
+            "low2": 0.014305674659865363
+          },
+          "right": {
+            "count": 2061,
+            "min": -1.4369206068065576e-9,
+            "low2": 0.008361014352028915
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "GH": {
+      "seen": true,
+      "tick": 165,
+      "hp": 117,
+      "move": "guard-heavy",
+      "position": {
+        "x": 0,
+        "z": 2
+      },
+      "boss": {
+        "x": 0.4462332372431975,
+        "z": 1.2184144973328532
+      },
+      "daze": 17.759999999999998,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 147,
+          "kind": "guard",
+          "enemyHitId": "1:0",
+          "damage": 3,
+          "hit": true
+        },
+        {
+          "tick": 147,
+          "kind": "hit",
+          "enemyHitId": "1:0",
+          "damage": 3
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": true,
+          "damage": 3
+        },
+        {
+          "tick": 150,
+          "kind": "move-start",
+          "moveId": "guard-heavy"
+        },
+        {
+          "tick": 165,
+          "kind": "impact",
+          "moveId": "guard-heavy",
+          "hit": true,
+          "damage": 28
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "guard-heavy-strike",
+          "activeClip": "GuardHeavy"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 22,
+        "musicVoices": 19,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -0.0001935390278844729,
+          "maxWorldY": 0.18500077440884635,
+          "supportLow2": 0.005646495674763327,
+          "left": {
+            "count": 4139,
+            "min": 0.0027790901883250115,
+            "low2": 0.007291425060046001
+          },
+          "right": {
+            "count": 3734,
+            "min": -0.0001935390278844729,
+            "low2": 0.005646495674763327
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 4.5080177573731187e-10,
+          "maxWorldY": 0.19389815366155727,
+          "supportLow2": 0.0009073956992415301,
+          "left": {
+            "count": 1867,
+            "min": 4.5080177573731187e-10,
+            "low2": 0.001388195583751753
+          },
+          "right": {
+            "count": 2061,
+            "min": 0.000014082052233770211,
+            "low2": 0.0009073956992415301
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "perfect-KJ": {
+      "seen": true,
+      "tick": 153,
+      "hp": 120,
+      "move": "dodge-counter",
+      "position": {
+        "x": 0.06120230353682288,
+        "z": 0.6034128483289724
+      },
+      "boss": {
+        "x": 0.8108309737650061,
+        "z": 0.5798150354657944
+      },
+      "daze": 34,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 147,
+          "kind": "perfect-dodge",
+          "enemyHitId": "1:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 148,
+          "kind": "move-start",
+          "moveId": "dodge-counter"
+        },
+        {
+          "tick": 153,
+          "kind": "impact",
+          "moveId": "dodge-counter",
+          "hit": true,
+          "damage": 34
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "dodge-counter",
+          "activeClip": "DodgeCounter"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 26,
+        "musicVoices": 22,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -4.281913212834856e-9,
+          "maxWorldY": 0.2150435913990439,
+          "supportLow2": 0.008939465842376017,
+          "left": {
+            "count": 4139,
+            "min": 0.023377712074678134,
+            "low2": 0.028807312728164478
+          },
+          "right": {
+            "count": 3734,
+            "min": -4.281913212834856e-9,
+            "low2": 0.008939465842376017
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": -0.00032473175820686224,
+          "maxWorldY": 0.19357342145375842,
+          "supportLow2": 0.0005826634902328923,
+          "left": {
+            "count": 1867,
+            "min": -0.00032473175820686224,
+            "low2": 0.0010634633747431152
+          },
+          "right": {
+            "count": 2061,
+            "min": -0.00031065015677486776,
+            "low2": 0.0005826634902328923
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "record-perfect-KJ": {
+      "seen": true,
+      "tick": 154,
+      "hp": 120,
+      "move": "arc-counter",
+      "position": {
+        "x": 0.18180519329243094,
+        "z": 0.18392991364096367
+      },
+      "boss": {
+        "x": 0.7743712001128252,
+        "z": 0.6436749816525003
+      },
+      "daze": 42.4,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 7,
+          "kind": "move-start",
+          "moveId": "skill"
+        },
+        {
+          "tick": 20,
+          "kind": "impact",
+          "moveId": "skill",
+          "hit": true,
+          "damage": 20
+        },
+        {
+          "tick": 46,
+          "kind": "move-end",
+          "moveId": "skill"
+        },
+        {
+          "tick": 147,
+          "kind": "perfect-dodge",
+          "enemyHitId": "1:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 149,
+          "kind": "move-start",
+          "moveId": "arc-counter"
+        },
+        {
+          "tick": 154,
+          "kind": "impact",
+          "moveId": "arc-counter",
+          "hit": true,
+          "damage": 38
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "dodge-counter",
+          "activeClip": "DodgeCounter"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "hit",
+          "activeClip": "Hit"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 26,
+        "musicVoices": 22,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -8.284086323862017e-8,
+          "maxWorldY": 0.21504328169794504,
+          "supportLow2": 0.00893934516365178,
+          "left": {
+            "count": 4139,
+            "min": 0.023377510302929064,
+            "low2": 0.028807088901062195
+          },
+          "right": {
+            "count": 3734,
+            "min": -8.284086323862017e-8,
+            "low2": 0.00893934516365178
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": -0.0014827552373796427,
+          "maxWorldY": 0.2008455670427417,
+          "supportLow2": 0.002678767972542509,
+          "left": {
+            "count": 1867,
+            "min": 0.006590643914781113,
+            "low2": 0.008136240624337425
+          },
+          "right": {
+            "count": 2061,
+            "min": -0.0014827552373796427,
+            "low2": 0.002678767972542509
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "stagger-H": {
+      "seen": true,
+      "tick": 440,
+      "hp": 120,
+      "move": "stagger-punish",
+      "position": {
+        "x": 0.4649697248551776,
+        "z": 1.0670967259947073
+      },
+      "boss": {
+        "x": 1.0230160817544691,
+        "z": 0.158729352946935
+      },
+      "daze": 0,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 140,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 147,
+          "kind": "parry",
+          "enemyHitId": "1:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 157,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 157,
+          "kind": "move-start",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 162,
+          "kind": "impact",
+          "moveId": "riposte",
+          "hit": true,
+          "damage": 27
+        },
+        {
+          "tick": 190,
+          "kind": "move-end",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 277,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 282,
+          "kind": "parry",
+          "enemyHitId": "2:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 282,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 295,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 295,
+          "kind": "move-start",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 300,
+          "kind": "impact",
+          "moveId": "riposte",
+          "hit": true,
+          "damage": 27
+        },
+        {
+          "tick": 328,
+          "kind": "move-end",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 404,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 411,
+          "kind": "parry",
+          "enemyHitId": "3:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 411,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 411,
+          "kind": "enemy-strike",
+          "enemyHitId": "3:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 423,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 423,
+          "kind": "move-start",
+          "moveId": "stagger-punish"
+        },
+        {
+          "tick": 440,
+          "kind": "impact",
+          "moveId": "stagger-punish",
+          "hit": true,
+          "damage": 75
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "stagger-punish",
+          "activeClip": "StaggerPunish"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "enemy-stagger",
+          "activeClip": "Stagger"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 18,
+        "musicVoices": 15,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -3.893578556736412e-9,
+          "maxWorldY": 0.21865058898193102,
+          "supportLow2": 0.009510941269470424,
+          "left": {
+            "count": 4139,
+            "min": 0.026966032268164068,
+            "low2": 0.03208588232042661
+          },
+          "right": {
+            "count": 3734,
+            "min": -3.893578556736412e-9,
+            "low2": 0.009510941269470424
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 4.6485168145316e-17,
+          "maxWorldY": 0.1938981532107556,
+          "supportLow2": 0.000907395248439801,
+          "left": {
+            "count": 1867,
+            "min": 4.6485168145316e-17,
+            "low2": 0.0013881951329500239
+          },
+          "right": {
+            "count": 2061,
+            "min": 0.00001408160143204096,
+            "low2": 0.000907395248439801
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "I-normal": {
+      "seen": true,
+      "tick": 513,
+      "hp": 120,
+      "move": "ultimate",
+      "position": {
+        "x": 0.4649697248551776,
+        "z": 1.0670967259947073
+      },
+      "boss": {
+        "x": 1.0230160817544691,
+        "z": 0.158729352946935
+      },
+      "daze": 0,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 140,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 147,
+          "kind": "parry",
+          "enemyHitId": "1:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 157,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 157,
+          "kind": "move-start",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 162,
+          "kind": "impact",
+          "moveId": "riposte",
+          "hit": true,
+          "damage": 27
+        },
+        {
+          "tick": 190,
+          "kind": "move-end",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 277,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 282,
+          "kind": "parry",
+          "enemyHitId": "2:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 282,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 295,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 295,
+          "kind": "move-start",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 300,
+          "kind": "impact",
+          "moveId": "riposte",
+          "hit": true,
+          "damage": 27
+        },
+        {
+          "tick": 328,
+          "kind": "move-end",
+          "moveId": "riposte"
+        },
+        {
+          "tick": 404,
+          "kind": "move-start",
+          "moveId": "parry"
+        },
+        {
+          "tick": 411,
+          "kind": "parry",
+          "enemyHitId": "3:0",
+          "damage": 0,
+          "hit": false
+        },
+        {
+          "tick": 411,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 411,
+          "kind": "enemy-strike",
+          "enemyHitId": "3:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 423,
+          "kind": "cancel",
+          "moveId": "parry",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 423,
+          "kind": "move-start",
+          "moveId": "stagger-punish"
+        },
+        {
+          "tick": 440,
+          "kind": "impact",
+          "moveId": "stagger-punish",
+          "hit": true,
+          "damage": 75
+        },
+        {
+          "tick": 475,
+          "kind": "move-end",
+          "moveId": "stagger-punish"
+        },
+        {
+          "tick": 476,
+          "kind": "move-start",
+          "moveId": "ultimate"
+        },
+        {
+          "tick": 513,
+          "kind": "impact",
+          "moveId": "ultimate",
+          "hit": true,
+          "damage": 117
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "protocol-revoke",
+          "activeClip": "RevokeVerdict"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "enemy-stagger",
+          "activeClip": "Stagger"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 26,
+        "musicVoices": 23,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -5.7074830001058174e-9,
+          "maxWorldY": 0.2185596949930973,
+          "supportLow2": 0.00947798295508713,
+          "left": {
+            "count": 4139,
+            "min": 0.02680023003844325,
+            "low2": 0.03190680094764176
+          },
+          "right": {
+            "count": 3734,
+            "min": -5.7074830001058174e-9,
+            "low2": 0.00947798295508713
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": 4.6485168145316e-17,
+          "maxWorldY": 0.1938981532107556,
+          "supportLow2": 0.000907395248439801,
+          "left": {
+            "count": 1867,
+            "min": 4.6485168145316e-17,
+            "low2": 0.0013881951329500239
+          },
+          "right": {
+            "count": 2061,
+            "min": 0.00001408160143204096,
+            "low2": 0.000907395248439801
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    },
+    "I-with-proof": {
+      "seen": true,
+      "tick": 420,
+      "hp": 108,
+      "move": "field-ultimate",
+      "position": {
+        "x": 0.12896715331092526,
+        "z": 1.2540387469376226
+      },
+      "boss": {
+        "x": 0.8897751086818827,
+        "z": 0.06415693444812817
+      },
+      "daze": 0,
+      "proofs": [],
+      "combat": [
+        {
+          "tick": 147,
+          "kind": "hit",
+          "enemyHitId": "1:0",
+          "damage": 12
+        },
+        {
+          "tick": 147,
+          "kind": "enemy-strike",
+          "enemyHitId": "1:0",
+          "hit": true,
+          "damage": 12
+        },
+        {
+          "tick": 159,
+          "kind": "move-start",
+          "moveId": "feint"
+        },
+        {
+          "tick": 175,
+          "kind": "move-end",
+          "moveId": "feint"
+        },
+        {
+          "tick": 187,
+          "kind": "move-start",
+          "moveId": "feint"
+        },
+        {
+          "tick": 203,
+          "kind": "move-end",
+          "moveId": "feint"
+        },
+        {
+          "tick": 215,
+          "kind": "move-start",
+          "moveId": "feint"
+        },
+        {
+          "tick": 231,
+          "kind": "move-end",
+          "moveId": "feint"
+        },
+        {
+          "tick": 243,
+          "kind": "move-start",
+          "moveId": "feint"
+        },
+        {
+          "tick": 259,
+          "kind": "move-end",
+          "moveId": "feint"
+        },
+        {
+          "tick": 271,
+          "kind": "move-start",
+          "moveId": "feint"
+        },
+        {
+          "tick": 287,
+          "kind": "move-end",
+          "moveId": "feint"
+        },
+        {
+          "tick": 297,
+          "kind": "perfect-dodge",
+          "enemyHitId": "2:0",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 297,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:0",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 327,
+          "kind": "perfect-dodge",
+          "enemyHitId": "2:1",
+          "reason": "真实攻击执行时完成极限闪避；新按J触发反击"
+        },
+        {
+          "tick": 327,
+          "kind": "enemy-strike",
+          "enemyHitId": "2:1",
+          "hit": false,
+          "damage": 0
+        },
+        {
+          "tick": 328,
+          "kind": "move-start",
+          "moveId": "arc-counter"
+        },
+        {
+          "tick": 333,
+          "kind": "impact",
+          "moveId": "arc-counter",
+          "hit": true,
+          "damage": 38
+        },
+        {
+          "tick": 355,
+          "kind": "cancel",
+          "moveId": "arc-counter",
+          "reason": "合法派生衔接"
+        },
+        {
+          "tick": 355,
+          "kind": "move-start",
+          "moveId": "light1"
+        },
+        {
+          "tick": 362,
+          "kind": "impact",
+          "moveId": "light1",
+          "hit": true,
+          "damage": 4
+        },
+        {
+          "tick": 382,
+          "kind": "move-end",
+          "moveId": "light1"
+        },
+        {
+          "tick": 383,
+          "kind": "move-start",
+          "moveId": "field-ultimate"
+        },
+        {
+          "tick": 420,
+          "kind": "stagger",
+          "reason": "实际攻击与成功防御积累失衡，H可接一次派生"
+        },
+        {
+          "tick": 420,
+          "kind": "impact",
+          "moveId": "field-ultimate",
+          "hit": true,
+          "damage": 90
+        }
+      ],
+      "models": {
+        "zero": {
+          "clipNames": [
+            "Idle",
+            "Run",
+            "Attack1",
+            "Attack2",
+            "Attack3",
+            "Thrust",
+            "Sweep",
+            "Heavy",
+            "DodgeAttack",
+            "Riposte",
+            "GuardCounter",
+            "SkillFollowup",
+            "Dodge",
+            "Guard",
+            "Parry",
+            "Skill",
+            "Ultimate",
+            "Feint",
+            "Hit",
+            "Victory",
+            "Defeat",
+            "DashAttack",
+            "DodgeCounter",
+            "StaggerPunish",
+            "ChargeHeavy",
+            "GuardMove",
+            "ChargedHeavy",
+            "GuardHeavy",
+            "RecordField",
+            "VeilField",
+            "ProofRewrite",
+            "RevokeVerdict"
+          ],
+          "bones": 18,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 714,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "protocol-revoke",
+          "activeClip": "RevokeVerdict"
+        },
+        "oracle": {
+          "clipNames": [
+            "Idle",
+            "Cast",
+            "Hit",
+            "Exposed",
+            "Slash",
+            "DoubleSlash",
+            "Lunge",
+            "Recover",
+            "Stagger",
+            "Defeat",
+            "AuditCast",
+            "DeleteLine",
+            "SealArchive",
+            "DoubleInquiry"
+          ],
+          "bones": 21,
+          "skinnedMeshes": 1,
+          "gripCorrectiveVertices": 0,
+          "locomotion": {
+            "active": false,
+            "weight": 0,
+            "speed": 0,
+            "phase": 0,
+            "supportSamples": 0,
+            "maxSupportError": 0,
+            "unreachableSamples": 0,
+            "supportUnreachableSamples": 0,
+            "correctiveSteps": 0
+          },
+          "activeState": "enemy-stagger",
+          "activeClip": "Stagger"
+        }
+      },
+      "audio": {
+        "state": "running",
+        "scene": "combat",
+        "paused": false,
+        "activeVoices": 27,
+        "musicVoices": 18,
+        "voiceLimit": 96,
+        "dropped": 0,
+        "volumes": {
+          "master": 0.9,
+          "music": 0.85,
+          "sfx": 0.9,
+          "ui": 0.75
+        },
+        "unlockFailure": null,
+        "disposed": false
+      },
+      "ground": {
+        "zero": {
+          "footVertices": 7873,
+          "minWorldY": -5.7074830001600275e-9,
+          "maxWorldY": 0.21855969499309727,
+          "supportLow2": 0.009477982955087129,
+          "left": {
+            "count": 4139,
+            "min": 0.026800230038443246,
+            "low2": 0.03190680094764175
+          },
+          "right": {
+            "count": 3734,
+            "min": -5.7074830001600275e-9,
+            "low2": 0.009477982955087129
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        },
+        "oracle": {
+          "footVertices": 3928,
+          "minWorldY": -0.0007090484655661902,
+          "maxWorldY": 0.2052644574738342,
+          "supportLow2": 0.005315689551081879,
+          "left": {
+            "count": 1867,
+            "min": 0.010712034623035079,
+            "low2": 0.013002047406707185
+          },
+          "right": {
+            "count": 2061,
+            "min": -0.0007090484655661902,
+            "low2": 0.005315689551081879
+          },
+          "below5mm": 0,
+          "below2cm": 0,
+          "nonfinite": 0
+        }
+      }
+    }
+  },
+  "proofPrepared": {
+    "tick": 327,
+    "proofs": [
+      {
+        "id": "proof-1",
+        "planId": 2,
+        "issuedAt": 327,
+        "expiresAt": 1227,
+        "predictedAction": "attack",
+        "actualAction": "dodge",
+        "authorizationTarget": 1
+      }
+    ]
+  },
+  "errors": []
+}

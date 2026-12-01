@@ -1,0 +1,1241 @@
+[
+  {
+    "nodes": 20,
+    "animations": {
+      "Run": [
+        {
+          "node": "Root",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Hips",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Spine",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Chest",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Neck",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Head",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftUpperArm",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0.21709848940372467,
+            0.003256721480283886,
+            0.00019038747996091843,
+            0.01269155740737915
+          ]
+        },
+        {
+          "node": "LeftForearm",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftHand",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightUpperArm",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0.217117290943861,
+            0.0032570037292316556,
+            0.00018688850104808807,
+            0.012458264827728271
+          ]
+        },
+        {
+          "node": "RightForearm",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightHand",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftThigh",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0.2763567268848419,
+            0,
+            0,
+            0.009745478630065918
+          ]
+        },
+        {
+          "node": "LeftShin",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0.15651972591876984,
+            0,
+            0,
+            0.012325167655944824
+          ]
+        },
+        {
+          "node": "LeftFoot",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightThigh",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0.2763567268848419,
+            0,
+            0,
+            0.009745478630065918
+          ]
+        },
+        {
+          "node": "RightShin",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0.1590065062046051,
+            0,
+            0,
+            0.012722492218017578
+          ]
+        },
+        {
+          "node": "RightFoot",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "Attack1": [
+        {
+          "node": "Root",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Spine",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Neck",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftForearm",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftHand",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftFoot",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightShin",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightFoot",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightUpperArm",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.21055123582482338,
+            0.605178028345108,
+            0.609076201915741,
+            0.10423672199249268
+          ]
+        },
+        {
+          "node": "RightForearm",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.2546982280910015,
+            0.021829324308782816,
+            0.107369065284729,
+            0.04760688543319702
+          ]
+        },
+        {
+          "node": "RightHand",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.16105398535728455,
+            0.16238440200686455,
+            0.9893477857112885,
+            0.2201058268547058
+          ]
+        },
+        {
+          "node": "LeftUpperArm",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.12959876656532288,
+            0.18935637921094894,
+            0.16516394540667534,
+            0.03785020112991333
+          ]
+        },
+        {
+          "node": "Chest",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.05561452405527234,
+            0.4154788553714752,
+            0.057201044633984566,
+            0.027969062328338623
+          ]
+        },
+        {
+          "node": "Hips",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.020626282319426537,
+            0.19495466351509094,
+            0.012315299361944199,
+            0.006929636001586914
+          ]
+        },
+        {
+          "node": "LeftThigh",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.11963889002799988,
+            0.004189071711152792,
+            0.03474120795726776,
+            0.007799386978149414
+          ]
+        },
+        {
+          "node": "RightThigh",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.0699000135064125,
+            0.002447499893605709,
+            0.034907158464193344,
+            0.0030599236488342285
+          ]
+        },
+        {
+          "node": "LeftShin",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.0998334139585495,
+            0,
+            0,
+            0.004995822906494141
+          ]
+        },
+        {
+          "node": "Head",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.009963730350136757,
+            0.08489343523979187,
+            0.0008489626925438643,
+            0.003660142421722412
+          ]
+        },
+        {
+          "node": "Hips",
+          "path": "translation",
+          "frames": 25,
+          "componentRanges": [
+            0.022808359935879707,
+            0.01714569330215454,
+            0.04572946950793266
+          ]
+        }
+      ],
+      "Attack2": [
+        {
+          "node": "Root",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Spine",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Neck",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftForearm",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftHand",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftShin",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftFoot",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightFoot",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightUpperArm",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.23790887370705605,
+            0.7124924957752228,
+            0.5557484775781631,
+            0.1365986466407776
+          ]
+        },
+        {
+          "node": "RightForearm",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.23561568185687065,
+            0.020268617663532495,
+            0.10774833336472511,
+            0.04170393943786621
+          ]
+        },
+        {
+          "node": "RightHand",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.17526527121663094,
+            0.16438385844230652,
+            1.0988436341285706,
+            0.2407470941543579
+          ]
+        },
+        {
+          "node": "LeftUpperArm",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.18130072951316833,
+            0.17797181755304337,
+            0.20829584822058678,
+            0.04716682434082031
+          ]
+        },
+        {
+          "node": "Chest",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.06437316839583218,
+            0.4433552026748657,
+            0.07710430398583412,
+            0.03136277198791504
+          ]
+        },
+        {
+          "node": "Hips",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.022908298298716545,
+            0.20976005494594574,
+            0.011752680875360966,
+            0.008160054683685303
+          ]
+        },
+        {
+          "node": "RightThigh",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.12459837645292282,
+            0.004362724721431732,
+            0.03471982851624489,
+            0.008409976959228516
+          ]
+        },
+        {
+          "node": "LeftThigh",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.07486977428197861,
+            0.0029963890556246042,
+            0.03987691551446915,
+            0.0036088228225708008
+          ]
+        },
+        {
+          "node": "RightShin",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.10480716824531555,
+            0,
+            0,
+            0.005507409572601318
+          ]
+        },
+        {
+          "node": "Head",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.009959361515939236,
+            0.11487145535647869,
+            0.0009123520958382869,
+            0.004097044467926025
+          ]
+        },
+        {
+          "node": "Hips",
+          "path": "translation",
+          "frames": 25,
+          "componentRanges": [
+            0.022880714386701584,
+            0.02060878276824951,
+            0.05720178410410881
+          ]
+        }
+      ],
+      "Attack3": [
+        {
+          "node": "Root",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Neck",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftHand",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftFoot",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightFoot",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightUpperArm",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.44806715101003647,
+            0.31779762357473373,
+            0.2737434059381485,
+            0.1810566782951355
+          ]
+        },
+        {
+          "node": "RightForearm",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.4039587862789631,
+            0,
+            0,
+            0.10314762592315674
+          ]
+        },
+        {
+          "node": "RightHand",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.53741854429245,
+            0.04051119106588885,
+            0.3363187611103058,
+            0.05974316596984863
+          ]
+        },
+        {
+          "node": "LeftUpperArm",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.2969202399253845,
+            0.06058414961444214,
+            0.17799436673521996,
+            0.07703548669815063
+          ]
+        },
+        {
+          "node": "LeftForearm",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.1586799956858158,
+            0,
+            0,
+            0.01913350820541382
+          ]
+        },
+        {
+          "node": "Chest",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.2136230766773224,
+            0.21629327535629272,
+            0.03859138023108244,
+            0.015828192234039307
+          ]
+        },
+        {
+          "node": "Spine",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.06995268724858761,
+            0.052454568445682526,
+            0.0013742538867518306,
+            0.0016273856163024902
+          ]
+        },
+        {
+          "node": "Hips",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.08486496284604073,
+            0.099856898188591,
+            0.0027805832942249253,
+            0.0029099583625793457
+          ]
+        },
+        {
+          "node": "LeftThigh",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.19842104613780975,
+            0.009929328225553036,
+            0.04898291453719139,
+            0.021158277988433838
+          ]
+        },
+        {
+          "node": "RightThigh",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.0848117396235466,
+            0.0038191063795238733,
+            0.04482240602374077,
+            0.004619002342224121
+          ]
+        },
+        {
+          "node": "LeftShin",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.18885889649391174,
+            0,
+            0,
+            0.017995774745941162
+          ]
+        },
+        {
+          "node": "RightShin",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.06994284689426422,
+            0,
+            0,
+            0.0024489760398864746
+          ]
+        },
+        {
+          "node": "Head",
+          "path": "rotation",
+          "frames": 25,
+          "componentRanges": [
+            0.049939192831516266,
+            0.08990853279829025,
+            0.002998150303028524,
+            0.0020486116409301758
+          ]
+        },
+        {
+          "node": "Hips",
+          "path": "translation",
+          "frames": 25,
+          "componentRanges": [
+            0.009168443270027637,
+            0.03208953142166138,
+            0.10887526907026768
+          ]
+        }
+      ],
+      "Heavy": [
+        {
+          "node": "Root",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Hips",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Spine",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Chest",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0.08941810391843319,
+            0.0248438511043787,
+            0.000901336403330788,
+            0.0021117329597473145
+          ]
+        },
+        {
+          "node": "Neck",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Head",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftUpperArm",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0.33809565752744675,
+            0.029911444464232773,
+            0.06790853757411242,
+            0.07683408260345459
+          ]
+        },
+        {
+          "node": "LeftForearm",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0.09949393942952156,
+            0,
+            0,
+            0.008975684642791748
+          ]
+        },
+        {
+          "node": "LeftHand",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightUpperArm",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0.562897078692913,
+            0.023798960202839226,
+            0.04795678053051233,
+            0.20233029127120972
+          ]
+        },
+        {
+          "node": "RightForearm",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0.6566506214439869,
+            0,
+            0,
+            0.2817791700363159
+          ]
+        },
+        {
+          "node": "RightHand",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0.2033947929739952,
+            0,
+            0,
+            0.007802307605743408
+          ]
+        },
+        {
+          "node": "LeftThigh",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftShin",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftFoot",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightThigh",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightShin",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightFoot",
+          "path": "rotation",
+          "frames": 14,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "Guard": [
+        {
+          "node": "Root",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Hips",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Spine",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Chest",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Neck",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "Head",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftUpperArm",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftForearm",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftHand",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightUpperArm",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightForearm",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightHand",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftThigh",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftShin",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "LeftFoot",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightThigh",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightShin",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "RightFoot",
+          "path": "rotation",
+          "frames": 13,
+          "componentRanges": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "nodes": 23,
+    "animations": {}
+  }
+]

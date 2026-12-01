@@ -1,0 +1,283 @@
+{
+  "candidate": "alpha05",
+  "boundary": "Independent native browser lifecycle; trusted visibility event through target activation is not OS AltTab. WEBGL diagnostic is not physical GPU fault. No video.",
+  "before": {
+    "screen": "play",
+    "tick": 18,
+    "paused": false,
+    "held": [
+      "KeyH"
+    ],
+    "touches": 0,
+    "charging": true,
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 28,
+      "musicVoices": 26,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "drawCalls": 101,
+    "visibility": "visible",
+    "hasFocus": true
+  },
+  "hidden": {
+    "screen": "play",
+    "tick": 18,
+    "paused": true,
+    "held": [],
+    "touches": 0,
+    "charging": true,
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 28,
+      "musicVoices": 26,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "drawCalls": 101,
+    "visibility": "hidden",
+    "hasFocus": true
+  },
+  "hiddenLater": {
+    "screen": "play",
+    "tick": 18,
+    "paused": true,
+    "held": [],
+    "touches": 0,
+    "charging": true,
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 28,
+      "musicVoices": 26,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "drawCalls": 101,
+    "visibility": "hidden",
+    "hasFocus": true
+  },
+  "visible": {
+    "screen": "play",
+    "tick": 18,
+    "paused": true,
+    "held": [],
+    "touches": 0,
+    "charging": true,
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 28,
+      "musicVoices": 26,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "drawCalls": 101,
+    "visibility": "visible",
+    "hasFocus": true
+  },
+  "resumed": {
+    "screen": "play",
+    "tick": 32,
+    "paused": false,
+    "held": [],
+    "touches": 0,
+    "charging": false,
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 23,
+      "musicVoices": 23,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "drawCalls": 99,
+    "visibility": "visible",
+    "hasFocus": true
+  },
+  "visibilityEvents": [
+    {
+      "type": "visibilitychange",
+      "trusted": true,
+      "state": "hidden"
+    },
+    {
+      "type": "visibilitychange",
+      "trusted": true,
+      "state": "visible"
+    }
+  ],
+  "lost": {
+    "screen": "play",
+    "tick": 34,
+    "paused": true,
+    "held": [],
+    "touches": 0,
+    "charging": false,
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 23,
+      "musicVoices": 23,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "drawCalls": 103,
+    "visibility": "visible",
+    "hasFocus": true
+  },
+  "lostLater": {
+    "screen": "play",
+    "tick": 34,
+    "paused": true,
+    "held": [],
+    "touches": 0,
+    "charging": false,
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 23,
+      "musicVoices": 23,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "drawCalls": 103,
+    "visibility": "visible",
+    "hasFocus": true
+  },
+  "restored": {
+    "screen": "play",
+    "tick": 34,
+    "paused": true,
+    "held": [],
+    "touches": 0,
+    "charging": false,
+    "audio": {
+      "state": "suspended",
+      "scene": "combat",
+      "paused": true,
+      "activeVoices": 23,
+      "musicVoices": 23,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "drawCalls": 103,
+    "visibility": "visible",
+    "hasFocus": true
+  },
+  "contextResumed": {
+    "screen": "play",
+    "tick": 59,
+    "paused": false,
+    "held": [],
+    "touches": 0,
+    "charging": false,
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 19,
+      "musicVoices": 19,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.85,
+        "sfx": 0.9,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "drawCalls": 101,
+    "visibility": "visible",
+    "hasFocus": true
+  },
+  "contextEvents": [
+    {
+      "type": "webglcontextlost",
+      "trusted": true
+    },
+    {
+      "type": "webglcontextrestored",
+      "trusted": true
+    }
+  ],
+  "errors": [],
+  "backgroundPassed": true,
+  "contextPassed": true
+}

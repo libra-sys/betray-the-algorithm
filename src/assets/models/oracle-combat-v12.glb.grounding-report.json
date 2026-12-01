@@ -1,0 +1,8 @@
+{
+  "input": "work/animation-v12/oracle-ungrounded.glb",
+  "output": "src/assets/models/oracle-combat-v12.glb",
+  "sha256": "f2e099ccff83ab0efd02890ba48a2f17641425172d9ba2c3a2ea6f8f056296f9",
+  "bytes": 7855392,
+  "touched": [],
+  "method": "append Root Y only; source mesh/UV/skin/image untouched; no XZ root motion"
+}

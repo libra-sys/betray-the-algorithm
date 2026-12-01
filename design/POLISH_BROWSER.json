@@ -1,0 +1,121 @@
+{
+  "before": {
+    "state": "locked",
+    "scene": "menu",
+    "paused": false,
+    "activeVoices": 0,
+    "musicVoices": 0,
+    "voiceLimit": 96,
+    "dropped": 0,
+    "volumes": {
+      "master": 0.9,
+      "music": 0.42,
+      "sfx": 0.73,
+      "ui": 0.75
+    },
+    "unlockFailure": null,
+    "disposed": false
+  },
+  "started": {
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 25,
+      "musicVoices": 25,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.42,
+        "sfx": 0.73,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    },
+    "screen": "play"
+  },
+  "settingsVisible": true,
+  "settingsPaused": {
+    "paused": true,
+    "audio": "suspended"
+  },
+  "settingsFrozen": true,
+  "volumes": {
+    "master": 0.9,
+    "music": 0.42,
+    "sfx": 0.73,
+    "ui": 0.75
+  },
+  "settingsClosed": {
+    "open": false,
+    "paused": false,
+    "audio": "running"
+  },
+  "escapePause": {
+    "paused": true,
+    "audio": "suspended"
+  },
+  "home": {
+    "screen": "menu",
+    "audio": {
+      "state": "running",
+      "scene": "menu",
+      "paused": false,
+      "activeVoices": 12,
+      "musicVoices": 12,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.42,
+        "sfx": 0.73,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    }
+  },
+  "loss": {
+    "result": "lose",
+    "hp": 0,
+    "screen": "summary",
+    "held": [],
+    "auth": 0
+  },
+  "restarted": {
+    "hp": 120,
+    "boss": 4200,
+    "auth": 0,
+    "evidence": 0,
+    "audio": {
+      "state": "running",
+      "scene": "combat",
+      "paused": false,
+      "activeVoices": 34,
+      "musicVoices": 34,
+      "voiceLimit": 96,
+      "dropped": 0,
+      "volumes": {
+        "master": 0.9,
+        "music": 0.42,
+        "sfx": 0.73,
+        "ui": 0.75
+      },
+      "unlockFailure": null,
+      "disposed": false
+    }
+  },
+  "chain": "ORACLE 如何作出反制真实行为记录等待U场内的真实佯攻、攻击或移动记录→频率预测至少3条可观测样本，主类占比达到60%→Q-learning 选反制等待Q-learning选择反制→实际结果与Q更新0次更新 · 等待已执行反制的真实反馈预测百分比是记录中的行为占比，不是准确率；Q值是长期回报估计，不是概率。",
+  "layout390": {
+    "width": 390,
+    "scroll": 390
+  },
+  "layout844": {
+    "width": 844,
+    "scroll": 844
+  },
+  "errors": [],
+  "passed": true
+}

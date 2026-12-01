@@ -1,0 +1,16 @@
+{
+  "scope": "alpha04 actual file. Mouse setting interactions; no DEV fixture.",
+  "noDev": true,
+  "settings": {
+    "open": true,
+    "clockFrozen": true,
+    "soft": true,
+    "effects": "特效：柔和"
+  },
+  "resumed": true,
+  "reloaded": {
+    "soft": true,
+    "effects": "特效：柔和"
+  },
+  "errors": []
+}

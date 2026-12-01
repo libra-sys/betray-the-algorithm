@@ -1,0 +1,126 @@
+{
+  "metrics": [
+    {
+      "cue": "hit",
+      "peak": 0.0885399580001831,
+      "rms": 0.003181601171647276,
+      "invalid": 0,
+      "nonzero": 9696
+    },
+    {
+      "cue": "heavy-hit",
+      "peak": 0.08148772269487381,
+      "rms": 0.005101511042704309,
+      "invalid": 0,
+      "nonzero": 17560
+    },
+    {
+      "cue": "ultimate-hit",
+      "peak": 0.1119956374168396,
+      "rms": 0.007778297812114033,
+      "invalid": 0,
+      "nonzero": 33808
+    },
+    {
+      "cue": "miss",
+      "peak": 0.03719108924269676,
+      "rms": 0.0010548798372114613,
+      "invalid": 0,
+      "nonzero": 11168
+    },
+    {
+      "cue": "dodge",
+      "peak": 0.039279673248529434,
+      "rms": 0.0018245361424087984,
+      "invalid": 0,
+      "nonzero": 15902
+    },
+    {
+      "cue": "parry",
+      "peak": 0.11371136456727982,
+      "rms": 0.007400895477518412,
+      "invalid": 0,
+      "nonzero": 34188
+    },
+    {
+      "cue": "guard",
+      "peak": 0.053689856082201004,
+      "rms": 0.002442191625198413,
+      "invalid": 0,
+      "nonzero": 14036
+    },
+    {
+      "cue": "proof",
+      "peak": 0.05459456890821457,
+      "rms": 0.007104772256574898,
+      "invalid": 0,
+      "nonzero": 45298
+    },
+    {
+      "cue": "verdict",
+      "peak": 0.10779278725385666,
+      "rms": 0.007580197133424765,
+      "invalid": 0,
+      "nonzero": 31410
+    },
+    {
+      "cue": "ui",
+      "peak": 0.03710933402180672,
+      "rms": 0.0015701112700797566,
+      "invalid": 0,
+      "nonzero": 11622
+    },
+    {
+      "cue": "hurt",
+      "peak": 0.05691928789019585,
+      "rms": 0.0030611276627908225,
+      "invalid": 0,
+      "nonzero": 20014
+    },
+    {
+      "cue": "stagger",
+      "peak": 0.06647968292236328,
+      "rms": 0.004103673070479813,
+      "invalid": 0,
+      "nonzero": 33808
+    },
+    {
+      "cue": "charge-ready",
+      "peak": 0.028844960033893585,
+      "rms": 0.0021076431336423855,
+      "invalid": 0,
+      "nonzero": 24194
+    },
+    {
+      "cue": "record",
+      "peak": 0.03668695315718651,
+      "rms": 0.002321688908340876,
+      "invalid": 0,
+      "nonzero": 23752
+    },
+    {
+      "cue": "veil",
+      "peak": 0.03945686295628548,
+      "rms": 0.002087503099563067,
+      "invalid": 0,
+      "nonzero": 21758
+    },
+    {
+      "cue": "warning",
+      "peak": 0.0455341637134552,
+      "rms": 0.002551384429828515,
+      "invalid": 0,
+      "nonzero": 18100
+    },
+    {
+      "cue": "danger",
+      "peak": 0.04991598799824715,
+      "rms": 0.0028308645128688,
+      "invalid": 0,
+      "nonzero": 17414
+    }
+  ],
+  "errors": [],
+  "boundary": "Actual production synthesis functions rendered in browser OfflineAudioContext. No demo recording or microphone capture; not subjective human listening.",
+  "passed": true
+}
