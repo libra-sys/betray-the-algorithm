@@ -3,7 +3,8 @@ import {spawn} from 'node:child_process';
 import {readFile,writeFile,mkdir,access} from 'node:fs/promises';
 import {resolve,join} from 'node:path';
 const folder=resolve(process.argv[2]??'work/v11/recording-0700-take01');
-const report=JSON.parse(await readFile(join(folder,'recording-report.json'),'utf8'));
+const reportName=process.argv[4]??'recording-report.json';if(!/^[a-z0-9-]+\.json$/.test(reportName))throw Error('Use a local recording report basename');
+const report=JSON.parse(await readFile(join(folder,reportName),'utf8'));
 const revision=process.argv[3]??'initial';if(!/^[a-z0-9-]+$/.test(revision))throw Error('Use a short explicit QC revision label');
 const suffix=revision==='initial'?'':`-${revision}`,output=join(folder,`media-qc${suffix}.json`),pictures=join(folder,`qc-stills${suffix}`);
 try{await access(output);throw Error('Existing QC is protected; inspect it or choose another take');}catch(e){if(e.code!=='ENOENT')throw e;}
