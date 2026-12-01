@@ -599,7 +599,7 @@ body:has(.game-ui-v12.presentation-paused),body:has(.game-ui-v12[data-screen=sum
 .game-ui-v12[data-screen=menu][data-campaign=true] .battle-meta .v12-guide-open{display:none!important}
 .game-ui-v12[data-screen=menu][data-campaign=true] .battle-meta button,.game-ui-v12[data-screen=menu][data-campaign=true] .settings-menu>summary{background:transparent;border:0;border-left:1px solid #6a8b9177;border-radius:0;color:#e7f0ea;font-size:11px}
 .game-ui-v12[data-screen=menu][data-campaign=true] .settings-popover{top:auto;bottom:calc(100% + 10px)}
-.game-ui-v12[data-screen=menu][data-campaign=true]:after{content:'ZERO // 第零号裁决庭     V1.2  ·  DEV';position:absolute;left:24px;bottom:20px;font:10px Consolas,monospace;color:#a4b4b8;letter-spacing:1px;z-index:4}
+.game-ui-v12[data-screen=menu][data-campaign=true]:after{content:'ZERO // 第零号裁决庭     V1.2  ·  DEMO';position:absolute;left:24px;bottom:20px;font:10px Consolas,monospace;color:#a4b4b8;letter-spacing:1px;z-index:4}
 /* Battle HUD: corner anchors, thin bars, no desktop d-pad or full-width button strip. */
 .learning-shell.game-ui-v12.combat-focus .stage-heading{display:none!important}
 .learning-shell.game-ui-v12.combat-focus .arena-hud{top:24px;left:24px;right:24px;bottom:auto;display:block;pointer-events:none}

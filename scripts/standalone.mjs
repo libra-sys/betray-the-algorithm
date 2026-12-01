@@ -21,5 +21,8 @@ for (const match of [...html.matchAll(/<link\b[^>]*href="([^"]+\.css)"[^>]*>/g)]
   html = html.replace(match[0], () => `<style>${css}</style>`);
 }
 if (/<(?:script|link)\b[^>]*(?:src|href)="\.\/?assets\//.test(html)) throw new Error('Unbundled asset remains');
+// The source checkout may use CRLF on Windows and LF on Linux. Keep the
+// distributable byte-identical across both without changing rendered content.
+html = html.replace(/\r\n?/g, '\n');
 await writeFile(resolve(dist, '背叛算法.html'), html);
 console.log(`Standalone HTML ready (${Math.round(Buffer.byteLength(html) / 1024)} KB).`);
